@@ -32,12 +32,11 @@ agents claims with answers I already had, hid them among real catalog entries, a
 
 ## How it works
 
-```mermaid
-flowchart LR
-  C[Claim] --> A1[Agent 1 searches] --> Q[Script finds<br/>each quote] --> V[Checker agent judges<br/>what it supports] --> S[Answer key<br/>and score]
-  C --> A2[Agent 2 searches] --> Q
-  V -. they differ .-> T[Third agent decides] -.-> S
-```
+1. Two agents search for each claim, separately.
+2. A script looks for every quote in the paper it is credited to.
+3. A checker agent judges what each quote supports.
+4. If the two agents differ, a third one decides.
+5. Only then is the answer key opened and the answers scored.
 
 ## Limits
 
@@ -51,7 +50,7 @@ flowchart LR
 
 ## Where to look
 
-| | |
+| File or folder | What it is |
 |---|---|
 | [`src/conjcheck/m2guard.py`](src/conjcheck/m2guard.py) | the guard that confines each agent |
 | [`src/conjcheck/m2tool.py`](src/conjcheck/m2tool.py) | the one search tool the agents can use |
