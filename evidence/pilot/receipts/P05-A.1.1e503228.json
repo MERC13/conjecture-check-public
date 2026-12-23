@@ -1,0 +1,363 @@
+{
+ "attempt": 1,
+ "attempt_key": "P05-A.1.1e503228",
+ "audit": "P05-A",
+ "effort": {
+  "citation_calls": 14,
+  "lookups": 12,
+  "opens": 6,
+  "records_dropped": {
+   "after_cutoff": 0,
+   "undated": 1,
+   "withheld_screen": 55
+  },
+  "searches": 29,
+  "searches_by_route_template": {
+   "R1:T1": 1,
+   "R1:T2": 1,
+   "R1:T3": 1,
+   "R1:T4": 1,
+   "R1:T5": 1,
+   "R1:T6.1": 1,
+   "R1:T6.2": 1,
+   "R1:T6.3": 1,
+   "R1:T7": 1,
+   "R1:free": 4,
+   "R2:T1": 1,
+   "R2:T2": 1,
+   "R2:T3": 1,
+   "R2:T4": 1,
+   "R2:free": 2,
+   "R3:T1": 1,
+   "R4:T1": 3,
+   "R4:free": 2,
+   "R6:free": 4
+  },
+  "works_listed": 712,
+  "works_opened": 18
+ },
+ "item": "P05",
+ "item_sha256": "91cd40dcb73cd7ba6b4f777a00459d180be539e529707f00a1085d336ee4a6ce",
+ "label": "related",
+ "label_text": "related prior work found",
+ "not_searched": [
+  "patents",
+  "paywalled full text",
+  "non-English work",
+  "sources outside the routes listed"
+ ],
+ "ratings": [
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/s41598-020-59422-4"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon",
+      "entity",
+      "phenomenon"
+     ],
+     "text": "The second horizontal transfer, of the mauritiana subfamily, can be traced from the Teleopsis genus to the cnidarian Hydra vulgaris."
+    },
+    {
+     "slots": [
+      "entity",
+      "phenomenon",
+      "direction"
+     ],
+     "text": "The TE complement of H. vulgaris contains at least two mariner subfamilies of insect origin."
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Two of the mariner subfamilies identified here in diopsid species are also present in the genome of H. vulgaris, these being the mauritiana and mosellana subfamilies."
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "opposite",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "same"
+   },
+   "version": "doi:10.1371/journal.pone.0235984",
+   "work": "doi:10.1371/journal.pone.0235984"
+  },
+  {
+   "basis": "attributed",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "The large TE content present in the Hydra genome, which a large portion was acquired by HTT"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_stated",
+    "entity": "broader",
+    "phenomenon": "broader",
+    "taxon": "broader_other"
+   },
+   "version": "doi:10.1186/s13100-018-0112-9",
+   "work": "doi:10.1186/s13100-018-0112-9",
+   "work_taxon": "Hydra"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1146/annurev-genom-120822-105708"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1371/journal.pone.0043365"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1534/g3.120.401411"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1101/gr.277040.122"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/gbe/evad118"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/molbev/msu300"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/molbev/msv341"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1186/s13100-025-00381-w"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1073/pnas.1320965111"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "Hydra vulgaris is a cnidarian polyp with astonishing regenerative ability."
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "The TEs that peak at early time points in regeneration include DNA/hAT-Ac, DNA/hAT-Tip100, DNA/TcMar-Mariner, DNA/Maverick, and LINE/R2"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_stated",
+    "entity": "broader",
+    "phenomenon": "different",
+    "taxon": "same"
+   },
+   "version": "doi:10.1186/s13100-026-00406-y",
+   "work": "doi:10.1186/s13100-026-00406-y"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "Here we report the genome of Hydra magnipapillata and compare it to the genomes of the anthozoan Nematostella vectensis and other animals."
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "DNA transposons (predominantly ‘cut-and-paste’ elements of the mariner, Transib and hAT (hobo-Ac-Tam3) types) occupy ~20% of both the Hydra and Nematostella genomes"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "We also identified 90 transposable elements that were potentially horizontally transferred into the Hydra genome."
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_stated",
+    "entity": "broader",
+    "phenomenon": "broader",
+    "taxon": "same"
+   },
+   "version": "doi:10.1038/nature08830",
+   "work": "doi:10.1038/nature08830"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon",
+      "entity"
+     ],
+     "text": "two freshwater hydra species, Hydra littoralis and H. vulgaris, were found to have many distinct representatives of the mariner family of transposable elements in their genomes"
+    },
+    {
+     "slots": [
+      "entity",
+      "phenomenon",
+      "direction"
+     ],
+     "text": "In several cases the closest relatives of these mariners are ones known previously from insect genomes, supporting the view that transposons of this family are capable of horizontal transfer across phyla"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "opposite",
+    "entity": "broader",
+    "phenomenon": "same",
+    "taxon": "same"
+   },
+   "version": "doi:10.1093/oxfordjournals.jhered.a023088",
+   "work": "doi:10.1093/oxfordjournals.jhered.a023088"
+  },
+  {
+   "basis": "attributed",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon",
+      "direction"
+     ],
+     "text": "repetitive elements that have been reported to be horizontally transferred in hydra (Hvmar1 and Hvmar2)"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "opposite",
+    "entity": "same",
+    "phenomenon": "broader",
+    "taxon": "broader_other"
+   },
+   "version": "doi:10.1186/s13059-025-03653-z",
+   "work": "doi:10.1186/s13059-025-03653-z",
+   "work_taxon": "Hydra"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1186/s12864-026-13353-y"
+  },
+  {
+   "rating": "unrelated",
+   "work": "pmid:37454326"
+  }
+ ],
+ "receipt_check": "passed",
+ "recognition": {
+  "pointer_sha256": "10fea700ad848477d8f122de5171980aa728a935109529e705bdf5fb2aead1ce",
+  "recognised": true
+ },
+ "role": "auditor",
+ "route_status": {
+  "R1": {
+   "failed": 0,
+   "ok": 9,
+   "planned": 9,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R2": {
+   "failed": 0,
+   "ok": 4,
+   "planned": 4,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R3": {
+   "failed": 0,
+   "ok": 1,
+   "planned": 1,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R4": {
+   "failed": 0,
+   "ok": 0,
+   "planned": 1,
+   "rate_limited": 1,
+   "skipped_budget": 0,
+   "status": "rate_limited"
+  },
+  "R5": {
+   "failed": 0,
+   "ok": 12,
+   "planned": 12,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok",
+   "withheld": 0
+  },
+  "R6": {
+   "failed": 0,
+   "ok": 4,
+   "planned": 4,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R7": {
+   "calls": 14,
+   "ok": 10,
+   "planned": 10,
+   "status": "ok"
+  }
+ },
+ "sentence": "This label reports what our search found in the sources listed. It is not a judgement of whether the claim is true, and not a judgement of eligibility for any grant. The search may have missed relevant work, for the reasons listed under not_searched.",
+ "stop_rule": {
+  "counted": 6,
+  "first_met_after": 5,
+  "met": true,
+  "overshoot": 1
+ },
+ "stopped_by": "rule",
+ "submitted": "2026-12-22T20:32:41.210783+00:00",
+ "synonyms": {
+  "entity": [
+   "mariner-like element",
+   "Mos1",
+   "Tc1-mariner"
+  ],
+  "phenomenon": [
+   "horizontal transfer",
+   "horizontal transposon transfer",
+   "lateral transfer"
+  ],
+  "taxon": [
+   "Hydra magnipapillata",
+   "Hydra attenuata",
+   "brown hydra"
+  ]
+ },
+ "unlisted_opens": [],
+ "would_change_label": [
+  "same_phenomenon_publication"
+ ],
+ "would_change_label_text": [
+  "a publication or preprint reporting the same mariner copies jumping across phyla from insect genomes into the Hydra genome in Hydra vulgaris"
+ ]
+}

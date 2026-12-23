@@ -1,0 +1,114 @@
+{
+ "claim": "Chloroplast transcripts in some Cladophora algae and close relatives may omit short frameshifting insertions present in the genes, so the mRNAs could have intact reading frames.",
+ "data_inputs": [
+  "PRJDB3979",
+  "PRJEB21674",
+  "PRJEB49064",
+  "PRJNA1014254",
+  "PRJNA1164467",
+  "PRJNA1185439"
+ ],
+ "key_numbers": [
+  "Unnamed relatives in reactor biofilms, 43 sites chosen where RNA lacked insertions: about 94% of DNA versus 1.5% of RNA reads carried them, pooled.",
+  "Unnamed marine relative, sites chosen where RNA lacked insertions: 92% of DNA reads versus 5.3% of RNA reads carried them (9.6% by another count)."
+ ],
+ "lineage": [
+  {
+   "name": "cellular organisms",
+   "rank": "cellular root",
+   "taxid": 131567
+  },
+  {
+   "name": "Eukaryota",
+   "rank": "domain",
+   "taxid": 2759
+  },
+  {
+   "name": "Viridiplantae",
+   "rank": "kingdom",
+   "taxid": 33090
+  },
+  {
+   "name": "Chlorophyta",
+   "rank": "phylum",
+   "taxid": 3041
+  },
+  {
+   "name": "core chlorophytes",
+   "rank": "clade",
+   "taxid": 2692248
+  },
+  {
+   "name": "Ulvophyceae",
+   "rank": "class",
+   "taxid": 33103
+  },
+  {
+   "name": "TCBD clade",
+   "rank": "clade",
+   "taxid": 2546214
+  },
+  {
+   "name": "Cladophorales",
+   "rank": "order",
+   "taxid": 3183
+  },
+  {
+   "name": "Cladophoraceae",
+   "rank": "family",
+   "taxid": 35436
+  },
+  {
+   "name": "Cladophora",
+   "rank": "genus",
+   "taxid": 34125
+  }
+ ],
+ "methods": [
+  "Pooled alignment of paired reactor DNA/RNA reads",
+  "Exact-match counting of reads with/without insertions"
+ ],
+ "nonce": "27fb376bafc753db55aaa00e2d9b6f37",
+ "organisms": [
+  "Cladophora glomerata",
+  "unnamed Cladophora relatives",
+  "unnamed marine relative",
+  "bay species",
+  "related alga (order Cladophorales)",
+  "marine Cladophora"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1111/tpj.14578"
+  },
+  {
+   "id": "doi:10.1093/emboj/cdf610"
+  },
+  {
+   "id": "doi:10.1093/nar/gki820"
+  },
+  {
+   "id": "doi:10.3389/fpls.2022.918543"
+  },
+  {
+   "id": "doi:10.1093/plcell/koab050"
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0129396"
+  },
+  {
+   "id": "doi:10.1073/pnas.97.13.6986"
+  },
+  {
+   "id": "doi:10.1534/genetics.110.118000"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "Unnamed relatives, 43 sites: insertions in about 94% of DNA vs 1.5% of RNA reads",
+  "entity": "frameshifting insertions in chloroplast photosynthesis genes",
+  "phenomenon": "transcripts omit the genomic insertions, so reading frames stay intact",
+  "secondary": [],
+  "taxon": "Cladophora"
+ },
+ "references_removed": 1
+}

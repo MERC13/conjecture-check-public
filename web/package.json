@@ -1,0 +1,27 @@
+{
+  "name": "conjecture-check-site",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node tools/flatten-prefetch.mjs",
+    "preview": "node tools/serve.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/mona-sans": "^5.3.1",
+    "@fontsource-variable/stix-two-text": "^5.3.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "typescript": "5.9",
+    "vitest": "^5.1.2"
+  }
+}

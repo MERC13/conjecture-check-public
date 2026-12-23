@@ -1,0 +1,73 @@
+{
+ "claim": "Widespread retrotransposition may have replaced many conserved genes with intronless copies elsewhere in the genome, breaking up ancestral linkage across several invertebrate lineages, including glass sponges and arrow worms.",
+ "data_inputs": [],
+ "key_numbers": [
+  "Estimated share of examined conserved genes that left their linkage groups and lost (almost) every ancient intron: glass sponges 90%, arrow worms 87%.",
+  "Of glass-sponge conserved genes keeping ancient introns, 38-72% stay on their ancestral chromosome, versus 2-7% of those lacking them, the random-placement level."
+ ],
+ "lineage": null,
+ "methods": [
+  "Positional scoring of ancient introns",
+  "Ancestral-chromosome share versus random placement"
+ ],
+ "nonce": "13d2a38f808bc596d4abc3bce025f394",
+ "organisms": [
+  "glass sponges",
+  "Oopsacas",
+  "Aphrocallistes",
+  "Asconema",
+  "arrow worms",
+  "Paraspadella",
+  "Flaccisagitta",
+  "Tigriopus"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1093/gbe/evag251"
+  },
+  {
+   "id": "doi:10.1098/rsos.230423"
+  },
+  {
+   "id": "doi:10.1126/sciadv.adz5561"
+  },
+  {
+   "id": "doi:10.1126/sciadv.abi5884"
+  },
+  {
+   "id": "doi:10.1038/s41586-023-05936-6"
+  },
+  {
+   "id": "doi:10.1186/1471-2148-10-114"
+  },
+  {
+   "id": "doi:10.1038/s41586-025-09403-2"
+  },
+  {
+   "id": "doi:10.1093/molbev/msae172"
+  },
+  {
+   "id": "doi:10.1038/s41559-025-02728-1"
+  },
+  {
+   "id": "doi:10.1073/pnas.0511307103"
+  },
+  {
+   "id": "doi:10.1101/gr.198473.115"
+  },
+  {
+   "id": "doi:10.1186/1471-2164-9-241"
+  },
+  {
+   "id": "doi:10.1186/1471-2148-12-183"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "estimated 90% (glass sponges) and 87% (arrow worms) of conserved genes relocated and intron-depleted",
+  "entity": "retrotransposition",
+  "phenomenon": "Intronless retrocopies replace conserved genes, moving them off ancestral chromosomes",
+  "secondary": [],
+  "taxon": "invertebrate lineages"
+ },
+ "references_removed": 1
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.1126/sciadv.abn9458"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.1126/sciadv.abn9458"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 5,
+  "slot": "entity",
+  "work": "doi:10.1084/jem.173.6.1385"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 5,
+  "slot": "phenomenon",
+  "work": "doi:10.1084/jem.173.6.1385"
+ }
+]

@@ -1,0 +1,229 @@
+{
+ "attempt": 1,
+ "attempt_key": "P08-B.1.d3dbe084",
+ "audit": "P08-B",
+ "effort": {
+  "citation_calls": 4,
+  "lookups": 10,
+  "opens": 4,
+  "records_dropped": {
+   "after_cutoff": 0,
+   "undated": 0,
+   "withheld_screen": 20
+  },
+  "searches": 27,
+  "searches_by_route_template": {
+   "R1:T1": 1,
+   "R1:T2": 1,
+   "R1:T5": 1,
+   "R1:T6.1": 1,
+   "R1:T6.2": 1,
+   "R1:T6.3": 1,
+   "R1:T7": 1,
+   "R1:free": 9,
+   "R2:T1": 1,
+   "R2:T2": 1,
+   "R2:free": 1,
+   "R3:T1": 1,
+   "R4:T1": 3,
+   "R4:free": 2,
+   "R6:free": 2
+  },
+  "works_listed": 344,
+  "works_opened": 12
+ },
+ "item": "P08",
+ "item_sha256": "6cb5a8b368e99157841c05cd5d3f69dfa75cd869607b15449d88e511d192c371",
+ "label": "related",
+ "label_text": "related prior work found",
+ "not_searched": [
+  "patents",
+  "paywalled full text",
+  "non-English work",
+  "sources outside the routes listed"
+ ],
+ "ratings": [
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon",
+      "direction"
+     ],
+     "text": "The latter has additionally converted UUA and UUG into termination codons, relying on specific mutations in the mtRF1a protein"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.1371/journal.pgen.1011901",
+   "work": "doi:10.1371/journal.pgen.1011901"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1073/pnas.2610659123"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.64898/2026.12.01.769425"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.7554/elife.71402"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/35001115"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1073/pnas.88.6.2461"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1073/pnas.95.14.8165"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/gbe/evz210"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1128/jb.175.7.1995-2005.1993"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/nargab/lqaf019"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1128/aem.03011-15"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon",
+      "direction"
+     ],
+     "text": "the unprecedented use of TTA and TTG (normally leucine codons) as stop codons"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.1007/s00239-010-9322-6",
+   "work": "doi:10.1007/s00239-010-9322-6"
+  }
+ ],
+ "receipt_check": "passed",
+ "recognition": {
+  "pointer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "recognised": false
+ },
+ "role": "auditor",
+ "route_status": {
+  "R1": {
+   "failed": 0,
+   "ok": 7,
+   "planned": 7,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R2": {
+   "failed": 0,
+   "ok": 2,
+   "planned": 2,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R3": {
+   "failed": 0,
+   "ok": 1,
+   "planned": 1,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R4": {
+   "failed": 0,
+   "ok": 0,
+   "planned": 1,
+   "rate_limited": 1,
+   "skipped_budget": 0,
+   "status": "rate_limited"
+  },
+  "R5": {
+   "failed": 0,
+   "ok": 9,
+   "planned": 10,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok",
+   "withheld": 1
+  },
+  "R6": {
+   "failed": 0,
+   "ok": 2,
+   "planned": 2,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R7": {
+   "calls": 4,
+   "ok": 4,
+   "planned": 4,
+   "status": "ok"
+  }
+ },
+ "sentence": "This label reports what our search found in the sources listed. It is not a judgement of whether the claim is true, and not a judgement of eligibility for any grant. The search may have missed relevant work, for the reasons listed under not_searched.",
+ "stop_rule": {
+  "counted": 10,
+  "first_met_after": 5,
+  "met": true,
+  "overshoot": 5
+ },
+ "stopped_by": "rule",
+ "submitted": "2026-12-22T23:03:51.091341+00:00",
+ "synonyms": {
+  "entity": [
+   "TTA codon",
+   "UUA codon",
+   "leucine TTA"
+  ],
+  "phenomenon": [
+   "stop codon reassignment",
+   "codon reassignment",
+   "alternative genetic code"
+  ],
+  "taxon": [
+   "Polyangiaceae",
+   "myxobacteria",
+   "Myxococcota"
+  ]
+ },
+ "unlisted_opens": [],
+ "would_change_label": [
+  "same_phenomenon_publication",
+  "broader_narrower_group_publication"
+ ],
+ "would_change_label_text": [
+  "a publication or preprint reporting the same UUA is read as a termination signal rather than leucine in Polyangiaceae clade",
+  "a publication reporting UUA is read as a termination signal rather than leucine in a broader or narrower group than Polyangiaceae clade"
+ ]
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "taxon",
+  "work": "doi:10.1016/j.syapm.2023.126485"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.1016/j.syapm.2023.126485"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.1016/j.syapm.2023.126485"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 11,
+  "slot": "taxon",
+  "work": "doi:10.1111/1462-2920.70272"
+ },
+ {
+  "credited": true,
+  "id": "q5",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 11,
+  "slot": "phenomenon",
+  "work": "doi:10.1111/1462-2920.70272"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 11,
+  "slot": "entity",
+  "work": "doi:10.1111/1462-2920.70272"
+ }
+]

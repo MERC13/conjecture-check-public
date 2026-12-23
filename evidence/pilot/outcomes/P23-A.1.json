@@ -1,0 +1,173 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.1016/j.jare.2023.05.004"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.1016/j.jare.2023.05.004"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "taxon",
+  "work": "doi:10.3390/genes15060775"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "entity",
+  "work": "doi:10.3390/genes15060775"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "taxon",
+  "work": "doi:10.3390/genes14081637"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 2,
+  "slot": "entity",
+  "work": "doi:10.3390/genes14081637"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 2,
+  "slot": "direction",
+  "work": "doi:10.3390/genes14081637"
+ },
+ {
+  "credited": false,
+  "id": "q8",
+  "outcome": "verified",
+  "quote_index": 3,
+  "rating_index": 2,
+  "slot": "phenomenon",
+  "work": "doi:10.3390/genes14081637"
+ },
+ {
+  "credited": false,
+  "id": "q9",
+  "outcome": "not_supported",
+  "quote_index": 3,
+  "rating_index": 2,
+  "slot": "direction",
+  "work": "doi:10.3390/genes14081637"
+ },
+ {
+  "credited": false,
+  "id": "q10",
+  "outcome": "not_supported",
+  "quote_index": 4,
+  "rating_index": 2,
+  "slot": "entity",
+  "work": "doi:10.3390/genes14081637"
+ },
+ {
+  "credited": false,
+  "id": "q11",
+  "outcome": "not_supported",
+  "quote_index": 4,
+  "rating_index": 2,
+  "slot": "phenomenon",
+  "work": "doi:10.3390/genes14081637"
+ },
+ {
+  "credited": false,
+  "id": "q12",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 8,
+  "slot": "taxon",
+  "work": "doi:10.1016/j.jprot.2013.04.021"
+ },
+ {
+  "credited": false,
+  "id": "q13",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 8,
+  "slot": "entity",
+  "work": "doi:10.1016/j.jprot.2013.04.021"
+ },
+ {
+  "credited": false,
+  "id": "q14",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "entity",
+  "work": "doi:10.1016/j.molbiopara.2015.09.002"
+ },
+ {
+  "credited": false,
+  "id": "q15",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "phenomenon",
+  "work": "doi:10.1016/j.molbiopara.2015.09.002"
+ },
+ {
+  "credited": false,
+  "id": "q16",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "direction",
+  "work": "doi:10.1016/j.molbiopara.2015.09.002"
+ },
+ {
+  "credited": false,
+  "id": "q17",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 17,
+  "slot": "taxon",
+  "work": "doi:10.1007/s00284-026-05095-7"
+ },
+ {
+  "credited": false,
+  "id": "q18",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 17,
+  "slot": "entity",
+  "work": "doi:10.1007/s00284-026-05095-7"
+ },
+ {
+  "credited": false,
+  "id": "q19",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 17,
+  "slot": "entity",
+  "work": "doi:10.1007/s00284-026-05095-7"
+ }
+]

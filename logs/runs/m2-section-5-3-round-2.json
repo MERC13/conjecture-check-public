@@ -1,0 +1,23 @@
+{
+ "altered": {
+  "agents_with_valid_scan": 2,
+  "auc": 0.8,
+  "auc_p": 0.0058,
+  "pooled_correct": 21,
+  "pooled_of": 30,
+  "pooled_p": 0.0,
+  "valid_spotters": 3
+ },
+ "main": {
+  "agents_with_valid_scan": 3,
+  "auc": 0.991,
+  "auc_p": 0.0001,
+  "pooled_correct": 41,
+  "pooled_of": 45,
+  "pooled_p": 0.0,
+  "trigger": true,
+  "valid_spotters": 3
+ },
+ "round": 2,
+ "run": "wf_43867eea-ba4"
+}

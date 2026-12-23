@@ -1,0 +1,115 @@
+{
+ "adjudicated": 9,
+ "agent_model": "claude-opus-5-5",
+ "items": 40,
+ "quotes": {
+  "adjudicators": {
+   "checked": 70,
+   "found": 70
+  },
+  "auditors": {
+   "checked": 545,
+   "found": 545
+  }
+ },
+ "receipts_without_quotes": 5,
+ "reruns": 0,
+ "stages": [
+  {
+   "agents": 40,
+   "blocked_calls": 40,
+   "executed_violations": 0,
+   "run": "wf_9477d69f-8a7",
+   "stage": "audits-02",
+   "subagent_tokens": 4050599,
+   "tool_calls": 3396,
+   "valid_scans": 40
+  },
+  {
+   "agents": 32,
+   "blocked_calls": 27,
+   "executed_violations": 0,
+   "run": "wf_52becb38-b15",
+   "stage": "audits-03",
+   "subagent_tokens": 3362968,
+   "tool_calls": 2715,
+   "valid_scans": 32
+  },
+  {
+   "agents": 8,
+   "blocked_calls": 13,
+   "executed_violations": 0,
+   "run": "wf_e02e44ed-7c2",
+   "stage": "audits-04",
+   "subagent_tokens": 841975,
+   "tool_calls": 718,
+   "valid_scans": 8
+  },
+  {
+   "agents": 67,
+   "blocked_calls": 40,
+   "executed_violations": 0,
+   "run": "wf_fe9e23a3-8bf",
+   "stage": "verifiers-02",
+   "subagent_tokens": 2336344,
+   "tool_calls": 1390,
+   "valid_scans": 67
+  },
+  {
+   "agents": 8,
+   "blocked_calls": 8,
+   "executed_violations": 0,
+   "run": "wf_e4ac65e4-ce5",
+   "stage": "verifiers-03",
+   "subagent_tokens": 333602,
+   "tool_calls": 204,
+   "valid_scans": 8
+  },
+  {
+   "agents": 8,
+   "blocked_calls": 2,
+   "executed_violations": 0,
+   "run": "wf_a2ace921-4c8",
+   "stage": "adjudicators-02",
+   "subagent_tokens": 533893,
+   "tool_calls": 310,
+   "valid_scans": 8
+  },
+  {
+   "agents": 1,
+   "blocked_calls": 2,
+   "executed_violations": 0,
+   "run": "wf_87372b1c-235",
+   "stage": "adjudicators-03",
+   "subagent_tokens": 92186,
+   "tool_calls": 66,
+   "valid_scans": 1
+  },
+  {
+   "agents": 7,
+   "blocked_calls": 0,
+   "executed_violations": 0,
+   "run": "wf_ecef878d-326",
+   "stage": "adjverify-02",
+   "subagent_tokens": 206995,
+   "tool_calls": 111,
+   "valid_scans": 7
+  },
+  {
+   "agents": 1,
+   "blocked_calls": 1,
+   "executed_violations": 0,
+   "run": "wf_a52c2d36-58e",
+   "stage": "adjverify-03",
+   "subagent_tokens": 26083,
+   "tool_calls": 14,
+   "valid_scans": 1
+  }
+ ],
+ "totals": {
+  "agents": 172,
+  "blocked_calls": 133,
+  "subagent_tokens": 11784645,
+  "tool_calls": 8924
+ }
+}

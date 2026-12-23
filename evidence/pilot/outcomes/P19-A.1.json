@@ -1,0 +1,74 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.1093/molbev/mss147"
+ },
+ {
+  "credited": true,
+  "id": "q2",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.1093/molbev/mss147"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "entity",
+  "work": "doi:10.1038/srep24755"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "phenomenon",
+  "work": "doi:10.1038/srep24755"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 1,
+  "slot": "entity",
+  "work": "doi:10.1038/srep24755"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 1,
+  "slot": "phenomenon",
+  "work": "doi:10.1038/srep24755"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 14,
+  "slot": "entity",
+  "work": "doi:10.1155/2013/424726"
+ },
+ {
+  "credited": true,
+  "id": "q8",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 14,
+  "slot": "phenomenon",
+  "work": "doi:10.1155/2013/424726"
+ }
+]

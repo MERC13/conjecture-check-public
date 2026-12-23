@@ -1,0 +1,273 @@
+{
+ "attempt": 1,
+ "attempt_key": "P15-A.1.16c4c4ba",
+ "audit": "P15-A",
+ "effort": {
+  "citation_calls": 6,
+  "lookups": 9,
+  "opens": 9,
+  "records_dropped": {
+   "after_cutoff": 0,
+   "undated": 2,
+   "withheld_screen": 8
+  },
+  "searches": 20,
+  "searches_by_route_template": {
+   "R1:T1": 1,
+   "R1:T2": 1,
+   "R1:T3": 1,
+   "R1:T5": 1,
+   "R1:T6.1": 1,
+   "R1:T6.2": 1,
+   "R1:T7": 1,
+   "R1:free": 3,
+   "R2:T1": 1,
+   "R2:T2": 1,
+   "R2:T3": 1,
+   "R2:free": 2,
+   "R3:T1": 1,
+   "R4:T1": 3,
+   "R4:free": 1
+  },
+  "works_listed": 318,
+  "works_opened": 18
+ },
+ "item": "P15",
+ "item_sha256": "ad6dac85e10cf597d7968df514bb61bfdce688784330a34695f5a81913c0fb66",
+ "label": "close",
+ "label_text": "close prior report found",
+ "not_searched": [
+  "patents",
+  "paywalled full text",
+  "non-English work",
+  "sources outside the routes listed"
+ ],
+ "ratings": [
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon",
+      "entity",
+      "phenomenon"
+     ],
+     "text": "Splitting the current genus Rhodopirellula into a more strictly defined genus Rhodopirellula and Novipirellula also allowed readjusting the genus threshold value for the gene rpoB"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "narrower",
+    "phenomenon": "narrower",
+    "taxon": "same"
+   },
+   "version": "doi:10.1007/s10482-019-01374-5",
+   "work": "doi:10.1007/s10482-019-01374-5"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1128/jb.01688-14"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1128/mbio.02475-19"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1186/1471-2105-14-60"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/nrmicro3330"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.3389/fmicb.2012.00327"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/ncomms8116"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/nbt.4229"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1128/aem.01525-09"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1186/1471-2164-10-410"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon",
+      "phenomenon"
+     ],
+     "text": "we propose the reclassification of the genus Rhodopirellula to three new genera: Aporhodopirellula gen. nov., Allorhodopirellula gen. nov., and Neorhodopirellula gen. nov."
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "multi-locus sequence analysis based phylogenomic trees suggested that the genus is subdivided into four clades"
+    },
+    {
+     "slots": [
+      "taxon",
+      "entity"
+     ],
+     "text": "AAI and POCP values between the clades of the genus Rhodopirellula were 62.2-69.6% and 49.5-62.5%, respectively"
+    }
+   ],
+   "rating": "close",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "same"
+   },
+   "version": "doi:10.1007/s10482-022-01801-0",
+   "work": "doi:10.1007/s10482-022-01801-0"
+  },
+  {
+   "basis": "own_proposal",
+   "quotes": [
+    {
+     "slots": [
+      "taxon",
+      "entity",
+      "phenomenon"
+     ],
+     "text": "Revisiting the taxonomy of the genus Rhodopirellula with the proposal for reclassifcation of the genus to Rhodopirellula sensu stricto, Aporhodopirellula gen. nov., Allorhodopirellula gen. nov. and Neorhodopirellula gen. nov."
+    }
+   ],
+   "rating": "close",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "same"
+   },
+   "version": "doi:10.1007/s10482-023-01821-4",
+   "work": "doi:10.1007/s10482-023-01821-4"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1007/s10482-025-02106-8"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1007/s10482-019-01366-5"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1016/j.syapm.2022.126360"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1007/s10482-013-0004-4"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1007/s10482-021-01699-0"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/s41564-019-0588-1"
+  }
+ ],
+ "receipt_check": "passed",
+ "recognition": {
+  "pointer_sha256": "dba89c843346b19626c9a1e84f4afc68cabc5633dbc751c66ea1422001e8c529",
+  "recognised": true
+ },
+ "role": "auditor",
+ "route_status": {
+  "R1": {
+   "failed": 0,
+   "ok": 7,
+   "planned": 7,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R2": {
+   "failed": 0,
+   "ok": 3,
+   "planned": 3,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R3": {
+   "failed": 0,
+   "ok": 1,
+   "planned": 1,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R4": {
+   "failed": 0,
+   "ok": 0,
+   "planned": 1,
+   "rate_limited": 1,
+   "skipped_budget": 0,
+   "status": "rate_limited"
+  },
+  "R5": {
+   "failed": 0,
+   "ok": 9,
+   "planned": 9,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok",
+   "withheld": 0
+  },
+  "R6": {
+   "reason": "no data inputs",
+   "status": "not_applicable"
+  },
+  "R7": {
+   "calls": 6,
+   "ok": 6,
+   "planned": 6,
+   "status": "ok"
+  }
+ },
+ "sentence": "This label reports what our search found in the sources listed. It is not a judgement of whether the claim is true, and not a judgement of eligibility for any grant. The search may have missed relevant work, for the reasons listed under not_searched.",
+ "stop_rule": {
+  "counted": 6,
+  "first_met_after": 6,
+  "met": true,
+  "overshoot": 0
+ },
+ "stopped_by": "rule",
+ "submitted": "2026-12-22T21:11:31.500475+00:00",
+ "synonyms": {
+  "direction": [
+   "AAI",
+   "percentage of conserved proteins",
+   "POCP"
+  ],
+  "entity": [
+   "phylogenomic lineages",
+   "species groups",
+   "monophyletic clusters"
+  ],
+  "phenomenon": [
+   "reclassification",
+   "novel genera",
+   "genus delineation"
+  ]
+ },
+ "unlisted_opens": [],
+ "would_change_label": [],
+ "would_change_label_text": []
+}

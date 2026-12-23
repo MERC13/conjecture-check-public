@@ -1,0 +1,329 @@
+{"event": "secret", "python": "3.13.14", "sha256": "5c7c7c558fe2cc62dcc19cd08935f7ae8cccad493467090aaa52af5bf05dfacb", "t": "2026-12-21T21:07:33+00:00"}
+{"event": "snapshot", "hits": 92, "med": 50, "ppr": 42, "python": "3.13.14", "response_sha256": ["a4ca9a5ca3a5e3ee98a017a65ce784e3e405da1f06e59db468b13d59ae0b7c4f"], "stratum": "recent", "t": "2026-12-21T21:20:04+00:00", "window": "2026-11-18"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 61, "python": "3.13.14", "screen_dropped": 30, "stratum": "recent", "t": "2026-12-21T21:20:05+00:00", "window": "2026-11-18"}
+{"event": "snapshot", "hits": 32, "med": 23, "ppr": 9, "python": "3.13.14", "response_sha256": ["36fbb26b59b50c5c13020e8c9397ae10a62756cb5ebe02fbb9f23bfcae8d8aec"], "stratum": "older", "t": "2026-12-21T21:20:06+00:00", "window": "2021-08-21"}
+{"dropped": {}, "event": "cheap_filters", "kept": 22, "python": "3.13.14", "screen_dropped": 10, "stratum": "older", "t": "2026-12-21T21:20:06+00:00", "window": "2021-08-21"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:20:52+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-11-18"}
+{"event": "snapshot", "hits": 170, "med": 137, "ppr": 33, "python": "3.13.14", "response_sha256": ["a36776a38d61770ab6b4e682eee97ce3215976ab91bd4f05342b376773a51724"], "stratum": "recent", "t": "2026-12-21T21:21:04+00:00", "window": "2026-08-26"}
+{"dropped": {"pub_type": 6}, "event": "cheap_filters", "kept": 109, "python": "3.13.14", "screen_dropped": 55, "stratum": "recent", "t": "2026-12-21T21:21:07+00:00", "window": "2026-08-26"}
+{"event": "candidates", "n": 4, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:22:30+00:00", "version_dropped": {"cited_10_or_more": 18}, "window": "2021-08-21"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:22:32+00:00", "version_dropped": {"version_before_floor": 5}, "window": "2026-08-26"}
+{"event": "snapshot", "hits": 104, "med": 71, "ppr": 33, "python": "3.13.14", "response_sha256": ["af28d414258203b4abba8b043392361992cab0d0d5b4624ff5c7453ef98d1dda"], "stratum": "recent", "t": "2026-12-21T21:22:43+00:00", "window": "2026-09-16"}
+{"dropped": {"pub_type": 3}, "event": "cheap_filters", "kept": 70, "python": "3.13.14", "screen_dropped": 31, "stratum": "recent", "t": "2026-12-21T21:22:44+00:00", "window": "2026-09-16"}
+{"event": "snapshot", "hits": 63, "med": 50, "ppr": 13, "python": "3.13.14", "response_sha256": ["1ad218a3de62797fb9e61a8c6780eee60ce8949ba36cd0e75d329e08139918e6"], "stratum": "older", "t": "2026-12-21T21:22:52+00:00", "window": "2020-02-29"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 45, "python": "3.13.14", "screen_dropped": 17, "stratum": "older", "t": "2026-12-21T21:22:53+00:00", "window": "2020-02-29"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:23:15+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-09-16"}
+{"event": "snapshot", "hits": 86, "med": 62, "ppr": 24, "python": "3.13.14", "response_sha256": ["03c332ffaab33ddd351dfc96b8b1c9d21edb42d8851911810fbb16c88b0547ba"], "stratum": "recent", "t": "2026-12-21T21:23:18+00:00", "window": "2026-10-14"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 59, "python": "3.13.14", "screen_dropped": 26, "stratum": "recent", "t": "2026-12-21T21:23:20+00:00", "window": "2026-10-14"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:23:45+00:00", "version_dropped": {}, "window": "2026-10-14"}
+{"event": "snapshot", "hits": 97, "med": 76, "ppr": 21, "python": "3.13.14", "response_sha256": ["6944f1bc8e0b652bd6cf6cfb9273e0259cb3f4c4f1fe7bb5918bd889333f2dfb"], "stratum": "recent", "t": "2026-12-21T21:23:48+00:00", "window": "2026-07-15"}
+{"dropped": {"pub_type": 3}, "event": "cheap_filters", "kept": 54, "python": "3.13.14", "screen_dropped": 40, "stratum": "recent", "t": "2026-12-21T21:23:49+00:00", "window": "2026-07-15"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:24:28+00:00", "version_dropped": {"version_before_floor": 2}, "window": "2026-07-15"}
+{"event": "snapshot", "hits": 89, "med": 70, "ppr": 19, "python": "3.13.14", "response_sha256": ["18d03f5e3fe96b6310dd7acb8c683db77e1de7ebefaa61a409ede1c40a8dc042"], "stratum": "recent", "t": "2026-12-21T21:24:34+00:00", "window": "2026-09-02"}
+{"dropped": {"pub_type": 3}, "event": "cheap_filters", "kept": 54, "python": "3.13.14", "screen_dropped": 32, "stratum": "recent", "t": "2026-12-21T21:24:36+00:00", "window": "2026-09-02"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:25:22+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-09-02"}
+{"event": "snapshot", "hits": 100, "med": 58, "ppr": 42, "python": "3.13.14", "response_sha256": ["5af8025003ceb63ff89801b18c6e4b65b2aaef5dd534fd9e6c5b928e0371804d"], "stratum": "recent", "t": "2026-12-21T21:25:25+00:00", "window": "2026-11-04"}
+{"dropped": {}, "event": "cheap_filters", "kept": 65, "python": "3.13.14", "screen_dropped": 35, "stratum": "recent", "t": "2026-12-21T21:25:26+00:00", "window": "2026-11-04"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:25:53+00:00", "version_dropped": {}, "window": "2026-11-04"}
+{"event": "snapshot", "hits": 108, "med": 65, "ppr": 43, "python": "3.13.14", "response_sha256": ["82db398ac7f337b6903d0fb161347bacc069ddb3551437b1346887ffcf03c0c2"], "stratum": "recent", "t": "2026-12-21T21:25:56+00:00", "window": "2026-11-11"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 70, "python": "3.13.14", "screen_dropped": 37, "stratum": "recent", "t": "2026-12-21T21:25:58+00:00", "window": "2026-11-11"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:26:37+00:00", "version_dropped": {}, "window": "2026-11-11"}
+{"event": "snapshot", "hits": 91, "med": 53, "ppr": 38, "python": "3.13.14", "response_sha256": ["b4320ff980ef45365564adb1fb5ad763410f909876908fda7e1a16463727213c"], "stratum": "recent", "t": "2026-12-21T21:26:42+00:00", "window": "2026-12-09"}
+{"dropped": {"pub_type": 2}, "event": "cheap_filters", "kept": 65, "python": "3.13.14", "screen_dropped": 24, "stratum": "recent", "t": "2026-12-21T21:26:44+00:00", "window": "2026-12-09"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:27:05+00:00", "version_dropped": {"cited_10_or_more": 35, "no_citation_count": 1}, "window": "2020-02-29"}
+{"event": "snapshot", "hits": 36, "med": 20, "ppr": 16, "python": "3.13.14", "response_sha256": ["d903002e051943e3ed4ae3009b5bed0f63060de7eb82d302c34d482628dcf86e"], "stratum": "older", "t": "2026-12-21T21:27:09+00:00", "window": "2020-06-20"}
+{"dropped": {"pub_type": 5}, "event": "cheap_filters", "kept": 23, "python": "3.13.14", "screen_dropped": 8, "stratum": "older", "t": "2026-12-21T21:27:09+00:00", "window": "2020-06-20"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:27:12+00:00", "version_dropped": {}, "window": "2026-12-09"}
+{"event": "snapshot", "hits": 111, "med": 81, "ppr": 30, "python": "3.13.14", "response_sha256": ["bf1e23b7b6dd42d8c2bed6141038c4017c39bd658d671f9921f53d0f879a9e1e"], "stratum": "recent", "t": "2026-12-21T21:27:20+00:00", "window": "2026-09-09"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 75, "python": "3.13.14", "screen_dropped": 35, "stratum": "recent", "t": "2026-12-21T21:27:22+00:00", "window": "2026-09-09"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:27:51+00:00", "version_dropped": {}, "window": "2026-09-09"}
+{"event": "snapshot", "hits": 93, "med": 67, "ppr": 26, "python": "3.13.14", "response_sha256": ["42cdcf80a6f02dd0f3e97b3a93939753cf9440b626bb362d05ecb92683cf2db8"], "stratum": "recent", "t": "2026-12-21T21:28:06+00:00", "window": "2026-10-21"}
+{"dropped": {}, "event": "cheap_filters", "kept": 62, "python": "3.13.14", "screen_dropped": 31, "stratum": "recent", "t": "2026-12-21T21:28:08+00:00", "window": "2026-10-21"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:28:35+00:00", "version_dropped": {}, "window": "2026-10-21"}
+{"event": "snapshot", "hits": 110, "med": 74, "ppr": 36, "python": "3.13.14", "response_sha256": ["a400285b52052e10e06991a5b6479eae27bf785395ed090f24007e8253f8da9f"], "stratum": "recent", "t": "2026-12-21T21:28:38+00:00", "window": "2026-07-08"}
+{"dropped": {"pub_type": 3}, "event": "cheap_filters", "kept": 66, "python": "3.13.14", "screen_dropped": 41, "stratum": "recent", "t": "2026-12-21T21:28:41+00:00", "window": "2026-07-08"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:29:25+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-07-08"}
+{"event": "snapshot", "hits": 117, "med": 82, "ppr": 35, "python": "3.13.14", "response_sha256": ["1067410c107ad479bd14a8a0568bab4ae8fcb8e4b9e490ae4f8fc84d7c053926"], "stratum": "recent", "t": "2026-12-21T21:29:31+00:00", "window": "2026-09-23"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 72, "python": "3.13.14", "screen_dropped": 44, "stratum": "recent", "t": "2026-12-21T21:29:33+00:00", "window": "2026-09-23"}
+{"eligible": 138, "event": "real", "excluded_unfaithful_or_concern": 1, "list_version": "2026-12-19.2", "next_position": 32, "numbers": [1, 139, 207, 293, 2, 300, 94, 18, 302, 54, 281, 181, 296, 226, 121], "python": "3.13.14", "replaced": {"not_buildable": 1, "screen": 16}, "screen_sha256": "4035e081da1abed4127e346bb014d4e3749fa7663ae42f97bb2db91a754359f7", "t": "2026-12-21T21:31:06+00:00"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:31:09+00:00", "version_dropped": {"version_before_floor": 2}, "window": "2026-09-23"}
+{"event": "candidates", "n": 3, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:31:19+00:00", "version_dropped": {"cited_10_or_more": 20}, "window": "2020-06-20"}
+{"event": "snapshot", "hits": 78, "med": 57, "ppr": 21, "python": "3.13.14", "response_sha256": ["c941dfc0f7b95201619971719cdaefe08f184239fd0148ebb02c3d2a5469fe61"], "stratum": "recent", "t": "2026-12-21T21:31:19+00:00", "window": "2026-12-02"}
+{"dropped": {"pub_type": 2}, "event": "cheap_filters", "kept": 50, "python": "3.13.14", "screen_dropped": 26, "stratum": "recent", "t": "2026-12-21T21:31:21+00:00", "window": "2026-12-02"}
+{"event": "snapshot", "hits": 46, "med": 25, "ppr": 21, "python": "3.13.14", "response_sha256": ["24311cc44bf58b1b40b13ce2f2076ec023ad20331226eaa59cd60f2dadb289ba"], "stratum": "older", "t": "2026-12-21T21:31:21+00:00", "window": "2021-10-16"}
+{"dropped": {}, "event": "cheap_filters", "kept": 25, "python": "3.13.14", "screen_dropped": 21, "stratum": "older", "t": "2026-12-21T21:31:22+00:00", "window": "2021-10-16"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:31:47+00:00", "version_dropped": {}, "window": "2026-12-02"}
+{"event": "snapshot", "hits": 153, "med": 120, "ppr": 33, "python": "3.13.14", "response_sha256": ["d4b0dcf3752cd71af2170722d916bbae38069c5b1b0a3ab586221fb1a8227518"], "stratum": "recent", "t": "2026-12-21T21:32:31+00:00", "window": "2026-10-28"}
+{"dropped": {}, "event": "cheap_filters", "kept": 109, "python": "3.13.14", "screen_dropped": 44, "stratum": "recent", "t": "2026-12-21T21:32:34+00:00", "window": "2026-10-28"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:33:05+00:00", "version_dropped": {}, "window": "2026-10-28"}
+{"event": "snapshot", "hits": 171, "med": 149, "ppr": 22, "python": "3.13.14", "response_sha256": ["e31db0b5b0b9168d014a79b7bae2ca064d6c4224d4eda7b2b0618fbb2a710cf9"], "stratum": "recent", "t": "2026-12-21T21:33:11+00:00", "window": "2026-07-29"}
+{"dropped": {"pub_type": 25}, "event": "cheap_filters", "kept": 99, "python": "3.13.14", "screen_dropped": 47, "stratum": "recent", "t": "2026-12-21T21:33:14+00:00", "window": "2026-07-29"}
+{"event": "candidates_failed", "python": "3.13.14", "reason": "version_lookup_failed", "stratum": "older", "t": "2026-12-21T21:44:50+00:00", "window": "2021-10-16"}
+{"event": "candidates_failed", "python": "3.13.14", "reason": "version_lookup_failed", "stratum": "recent", "t": "2026-12-21T21:44:51+00:00", "window": "2026-07-29"}
+{"event": "snapshot", "hits": 46, "med": 25, "ppr": 21, "python": "3.13.14", "response_sha256": ["24311cc44bf58b1b40b13ce2f2076ec023ad20331226eaa59cd60f2dadb289ba"], "stratum": "older", "t": "2026-12-21T21:46:24+00:00", "window": "2021-10-16"}
+{"event": "snapshot", "hits": 171, "med": 149, "ppr": 22, "python": "3.13.14", "response_sha256": ["e31db0b5b0b9168d014a79b7bae2ca064d6c4224d4eda7b2b0618fbb2a710cf9"], "stratum": "recent", "t": "2026-12-21T21:46:24+00:00", "window": "2026-07-29"}
+{"dropped": {}, "event": "cheap_filters", "kept": 25, "python": "3.13.14", "screen_dropped": 21, "stratum": "older", "t": "2026-12-21T21:46:24+00:00", "window": "2021-10-16"}
+{"dropped": {"pub_type": 25}, "event": "cheap_filters", "kept": 99, "python": "3.13.14", "screen_dropped": 47, "stratum": "recent", "t": "2026-12-21T21:46:26+00:00", "window": "2026-07-29"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:46:40+00:00", "version_dropped": {"version_before_floor": 2}, "window": "2026-07-29"}
+{"event": "snapshot", "hits": 138, "med": 119, "ppr": 19, "python": "3.13.14", "response_sha256": ["ea83a0113e103e2782bdcc54c53800686d5c1ee84d5dcb0f3d4aafdea1136a43"], "stratum": "recent", "t": "2026-12-21T21:46:49+00:00", "window": "2026-07-01"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 94, "python": "3.13.14", "screen_dropped": 43, "stratum": "recent", "t": "2026-12-21T21:46:50+00:00", "window": "2026-07-01"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:47:16+00:00", "version_dropped": {}, "window": "2026-07-01"}
+{"event": "candidates", "n": 4, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:47:19+00:00", "version_dropped": {"cited_10_or_more": 21}, "window": "2021-10-16"}
+{"event": "snapshot", "hits": 150, "med": 122, "ppr": 28, "python": "3.13.14", "response_sha256": ["c44e6fd9eb9e556742ed60ea959062dacf19c785c1a93c2629364bddb6618c73"], "stratum": "recent", "t": "2026-12-21T21:47:23+00:00", "window": "2026-09-30"}
+{"dropped": {"pub_type": 2}, "event": "cheap_filters", "kept": 97, "python": "3.13.14", "screen_dropped": 51, "stratum": "recent", "t": "2026-12-21T21:47:25+00:00", "window": "2026-09-30"}
+{"event": "snapshot", "hits": 36, "med": 24, "ppr": 12, "python": "3.13.14", "response_sha256": ["8781689458c06dd5facf767dc81bbafa64f010174b9ad052bd595cc5375e4e81"], "stratum": "older", "t": "2026-12-21T21:47:30+00:00", "window": "2020-03-14"}
+{"dropped": {}, "event": "cheap_filters", "kept": 26, "python": "3.13.14", "screen_dropped": 10, "stratum": "older", "t": "2026-12-21T21:47:31+00:00", "window": "2020-03-14"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:47:47+00:00", "version_dropped": {}, "window": "2026-09-30"}
+{"event": "snapshot", "hits": 100, "med": 70, "ppr": 30, "python": "3.13.14", "response_sha256": ["0f9ed01a19eb3031af021ac50f89a99d9fcc019d82c77916f44fa412bda58b1a"], "stratum": "recent", "t": "2026-12-21T21:48:01+00:00", "window": "2026-08-05"}
+{"dropped": {"pub_type": 6}, "event": "cheap_filters", "kept": 57, "python": "3.13.14", "screen_dropped": 37, "stratum": "recent", "t": "2026-12-21T21:48:02+00:00", "window": "2026-08-05"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:34+00:00", "version_dropped": {}, "window": "2026-08-05"}
+{"event": "snapshot", "hits": 126, "med": 91, "ppr": 35, "python": "3.13.14", "response_sha256": ["f32583d5003a05168a40ae75848a3aac809b347f10fa43f2a5de5d2ce370456f"], "stratum": "recent", "t": "2026-12-21T21:48:41+00:00", "window": "2026-11-25"}
+{"dropped": {}, "event": "cheap_filters", "kept": 80, "python": "3.13.14", "screen_dropped": 46, "stratum": "recent", "t": "2026-12-21T21:48:42+00:00", "window": "2026-11-25"}
+{"accepted": 0, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:46+00:00", "window": "2026-11-18"}
+{"accepted": 1, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:46+00:00", "window": "2026-08-26"}
+{"accepted": 0, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:46+00:00", "window": "2026-09-16"}
+{"accepted": 0, "e5_dropped": 4, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:46+00:00", "window": "2026-10-14"}
+{"accepted": 1, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:46+00:00", "window": "2026-07-15"}
+{"accepted": 0, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:46+00:00", "window": "2026-09-02"}
+{"accepted": 0, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:46+00:00", "window": "2026-11-04"}
+{"accepted": 0, "e5_dropped": 3, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:46+00:00", "window": "2026-11-11"}
+{"accepted": 1, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:47+00:00", "window": "2026-12-09"}
+{"accepted": 0, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:47+00:00", "window": "2026-09-09"}
+{"accepted": 0, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:47+00:00", "window": "2026-10-21"}
+{"accepted": 0, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:47+00:00", "window": "2026-07-08"}
+{"accepted": 1, "e5_dropped": 3, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:47+00:00", "window": "2026-09-23"}
+{"accepted": 0, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:47+00:00", "window": "2026-12-02"}
+{"accepted": 2, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:48:47+00:00", "window": "2026-10-28"}
+{"accepted": 0, "e5_dropped": 0, "event": "judged", "n": 4, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:48:47+00:00", "window": "2021-08-21"}
+{"accepted": 0, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:48:47+00:00", "window": "2020-02-29"}
+{"accepted": 1, "e5_dropped": 0, "event": "judged", "n": 3, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:48:47+00:00", "window": "2020-06-20"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:49:11+00:00", "version_dropped": {}, "window": "2026-11-25"}
+{"event": "snapshot", "hits": 107, "med": 84, "ppr": 23, "python": "3.13.14", "response_sha256": ["387db028435ecde983971cbefc6b7e1664ad0a0ac35723c960e0d40b0c651c7f"], "stratum": "recent", "t": "2026-12-21T21:49:16+00:00", "window": "2026-08-12"}
+{"dropped": {"pub_type": 6}, "event": "cheap_filters", "kept": 62, "python": "3.13.14", "screen_dropped": 39, "stratum": "recent", "t": "2026-12-21T21:49:17+00:00", "window": "2026-08-12"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:49:52+00:00", "version_dropped": {}, "window": "2026-08-12"}
+{"event": "snapshot", "hits": 102, "med": 76, "ppr": 26, "python": "3.13.14", "response_sha256": ["b90fe42fc10dce6c4462b470b1cdf9ec5295b09e15a69015b637991cc256ac11"], "stratum": "recent", "t": "2026-12-21T21:49:59+00:00", "window": "2026-08-19"}
+{"dropped": {"pub_type": 8}, "event": "cheap_filters", "kept": 55, "python": "3.13.14", "screen_dropped": 39, "stratum": "recent", "t": "2026-12-21T21:49:59+00:00", "window": "2026-08-19"}
+{"event": "candidates", "n": 7, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:50:12+00:00", "version_dropped": {"cited_10_or_more": 19}, "window": "2020-03-14"}
+{"event": "snapshot", "hits": 76, "med": 59, "ppr": 17, "python": "3.13.14", "response_sha256": ["5759fe83b4c97eaf14c78acb7fc392c489c5f2860fcf3fc9c2bbfeeddb20f9a6"], "stratum": "older", "t": "2026-12-21T21:50:22+00:00", "window": "2021-10-30"}
+{"dropped": {"pub_type": 2}, "event": "cheap_filters", "kept": 50, "python": "3.13.14", "screen_dropped": 24, "stratum": "older", "t": "2026-12-21T21:50:22+00:00", "window": "2021-10-30"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:50:54+00:00", "version_dropped": {"version_before_floor": 3}, "window": "2026-08-19"}
+{"event": "snapshot", "hits": 109, "med": 78, "ppr": 31, "python": "3.13.14", "response_sha256": ["dc302dfe36ece79f484bf537d24a488d4bfa98bbfc0734edd562906bb39b621e"], "stratum": "recent", "t": "2026-12-21T21:51:03+00:00", "window": "2026-10-07"}
+{"dropped": {}, "event": "cheap_filters", "kept": 67, "python": "3.13.14", "screen_dropped": 42, "stratum": "recent", "t": "2026-12-21T21:51:04+00:00", "window": "2026-10-07"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:51:46+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-10-07"}
+{"event": "snapshot", "hits": 98, "med": 72, "ppr": 26, "python": "3.13.14", "response_sha256": ["80d85162b62199e3690658ad560f4a5d762f0ecc69f317cf9cbd31aef420a05a"], "stratum": "recent", "t": "2026-12-21T21:51:53+00:00", "window": "2026-07-22"}
+{"dropped": {"pub_type": 4}, "event": "cheap_filters", "kept": 64, "python": "3.13.14", "screen_dropped": 30, "stratum": "recent", "t": "2026-12-21T21:51:54+00:00", "window": "2026-07-22"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:52:30+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-07-22"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:52:39+00:00", "version_dropped": {"cited_10_or_more": 17}, "window": "2021-10-30"}
+{"event": "snapshot", "hits": 51, "med": 36, "ppr": 15, "python": "3.13.14", "response_sha256": ["0d40fb563ced95d3d4ee3c4168586dfaffa3598d6efeb7368daa1ab906e05e82"], "stratum": "older", "t": "2026-12-21T21:52:48+00:00", "window": "2023-12-09"}
+{"dropped": {"pub_type": 2}, "event": "cheap_filters", "kept": 32, "python": "3.13.14", "screen_dropped": 17, "stratum": "older", "t": "2026-12-21T21:52:49+00:00", "window": "2023-12-09"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:54:19+00:00", "version_dropped": {"cited_10_or_more": 17}, "window": "2023-12-09"}
+{"event": "snapshot", "hits": 66, "med": 57, "ppr": 9, "python": "3.13.14", "response_sha256": ["e3c54dbb406dcd28212783d7632eff5323781912fcbf4646777d33c489adaab4"], "stratum": "older", "t": "2026-12-21T21:54:25+00:00", "window": "2022-12-17"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 45, "python": "3.13.14", "screen_dropped": 20, "stratum": "older", "t": "2026-12-21T21:54:26+00:00", "window": "2022-12-17"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:55:39+00:00", "version_dropped": {"cited_10_or_more": 17}, "window": "2022-12-17"}
+{"event": "snapshot", "hits": 41, "med": 29, "ppr": 12, "python": "3.13.14", "response_sha256": ["717f44e4efda17fa9b1db9b4c04ae265ef7415a41095986d271f590a0d15c8fa"], "stratum": "older", "t": "2026-12-21T21:55:44+00:00", "window": "2021-11-06"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 29, "python": "3.13.14", "screen_dropped": 11, "stratum": "older", "t": "2026-12-21T21:55:45+00:00", "window": "2021-11-06"}
+{"accepted": 3, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:56:16+00:00", "window": "2026-07-29"}
+{"accepted": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:56:16+00:00", "window": "2026-07-01"}
+{"accepted": 1, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:56:16+00:00", "window": "2026-09-30"}
+{"accepted": 1, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:56:16+00:00", "window": "2026-08-05"}
+{"accepted": 1, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:56:16+00:00", "window": "2026-11-25"}
+{"accepted": 0, "e5_dropped": 3, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:56:16+00:00", "window": "2026-08-12"}
+{"accepted": 1, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:56:16+00:00", "window": "2026-08-19"}
+{"accepted": 1, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:56:16+00:00", "window": "2026-10-07"}
+{"accepted": 1, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "recent", "t": "2026-12-21T21:56:16+00:00", "window": "2026-07-22"}
+{"accepted": 2, "e5_dropped": 0, "event": "judged", "n": 4, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:56:16+00:00", "window": "2021-10-16"}
+{"accepted": 3, "e5_dropped": 1, "event": "judged", "n": 7, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:56:16+00:00", "window": "2020-03-14"}
+{"accepted": 1, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:56:17+00:00", "window": "2021-10-30"}
+{"accepted": 1, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:56:17+00:00", "window": "2023-12-09"}
+{"event": "candidates", "n": 6, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:57:24+00:00", "version_dropped": {"cited_10_or_more": 23}, "window": "2021-11-06"}
+{"event": "snapshot", "hits": 74, "med": 49, "ppr": 25, "python": "3.13.14", "response_sha256": ["158eb025e636137a2f650857c165bb8002c83cf3ddb7c1dcdec7c2cafa26ea49"], "stratum": "older", "t": "2026-12-21T21:57:30+00:00", "window": "2025-09-20"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 50, "python": "3.13.14", "screen_dropped": 23, "stratum": "older", "t": "2026-12-21T21:57:30+00:00", "window": "2025-09-20"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:57:56+00:00", "version_dropped": {}, "window": "2025-09-20"}
+{"event": "snapshot", "hits": 39, "med": 26, "ppr": 13, "python": "3.13.14", "response_sha256": ["528e738ddd3d3e6009f0bf4cdd8797f6b895805744a5d18488ed0498b026fa4b"], "stratum": "older", "t": "2026-12-21T21:58:05+00:00", "window": "2023-08-12"}
+{"dropped": {}, "event": "cheap_filters", "kept": 28, "python": "3.13.14", "screen_dropped": 11, "stratum": "older", "t": "2026-12-21T21:58:05+00:00", "window": "2023-08-12"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T21:59:35+00:00", "version_dropped": {"cited_10_or_more": 20}, "window": "2023-08-12"}
+{"event": "snapshot", "hits": 73, "med": 62, "ppr": 11, "python": "3.13.14", "response_sha256": ["1697e33e800691391f9730a25c7d0705d9f4ea883c485cbab713996be9717ad8"], "stratum": "older", "t": "2026-12-21T21:59:39+00:00", "window": "2022-08-27"}
+{"dropped": {"pub_type": 2}, "event": "cheap_filters", "kept": 53, "python": "3.13.14", "screen_dropped": 18, "stratum": "older", "t": "2026-12-21T21:59:39+00:00", "window": "2022-08-27"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:00:28+00:00", "version_dropped": {"cited_10_or_more": 4}, "window": "2022-08-27"}
+{"event": "snapshot", "hits": 42, "med": 25, "ppr": 17, "python": "3.13.14", "response_sha256": ["6a95822adc7fffb2859b1f71a76d5ca913e665aa5dc1186ad35a1eff18cd98e4"], "stratum": "older", "t": "2026-12-21T22:00:35+00:00", "window": "2020-07-11"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 29, "python": "3.13.14", "screen_dropped": 12, "stratum": "older", "t": "2026-12-21T22:00:35+00:00", "window": "2020-07-11"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:02:35+00:00", "version_dropped": {"cited_10_or_more": 19}, "window": "2020-07-11"}
+{"event": "snapshot", "hits": 58, "med": 42, "ppr": 16, "python": "3.13.14", "response_sha256": ["12f44aa8fac676a06d0a1556e66ad0df418c53bfc3e72c4f4807842731b711a9"], "stratum": "older", "t": "2026-12-21T22:02:40+00:00", "window": "2022-09-17"}
+{"dropped": {}, "event": "cheap_filters", "kept": 43, "python": "3.13.14", "screen_dropped": 15, "stratum": "older", "t": "2026-12-21T22:02:41+00:00", "window": "2022-09-17"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:05:10+00:00", "version_dropped": {"cited_10_or_more": 32}, "window": "2022-09-17"}
+{"event": "snapshot", "hits": 39, "med": 27, "ppr": 12, "python": "3.13.14", "response_sha256": ["d5a42c65b1c52d95fb8dc2dc1ce86be8d7625c85645a2ec2a630bcaae4378ac7"], "stratum": "older", "t": "2026-12-21T22:05:15+00:00", "window": "2021-04-17"}
+{"dropped": {}, "event": "cheap_filters", "kept": 26, "python": "3.13.14", "screen_dropped": 13, "stratum": "older", "t": "2026-12-21T22:05:15+00:00", "window": "2021-04-17"}
+{"event": "candidates", "n": 5, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:06:37+00:00", "version_dropped": {"cited_10_or_more": 21}, "window": "2021-04-17"}
+{"event": "snapshot", "hits": 51, "med": 31, "ppr": 20, "python": "3.13.14", "response_sha256": ["bebb2d0fb251562f70addf2a189b449429db1062222f9662fbc3e04e18535edd"], "stratum": "older", "t": "2026-12-21T22:06:44+00:00", "window": "2023-07-08"}
+{"dropped": {"pub_type": 4}, "event": "cheap_filters", "kept": 31, "python": "3.13.14", "screen_dropped": 16, "stratum": "older", "t": "2026-12-21T22:06:44+00:00", "window": "2023-07-08"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:08:01+00:00", "version_dropped": {"cited_10_or_more": 13}, "window": "2023-07-08"}
+{"event": "snapshot", "hits": 39, "med": 34, "ppr": 5, "python": "3.13.14", "response_sha256": ["ac79cf021396389b37319663d23611ba87b29aa3ab40b814bb3aa9d83ea3963f"], "stratum": "older", "t": "2026-12-21T22:08:09+00:00", "window": "2019-03-02"}
+{"dropped": {}, "event": "cheap_filters", "kept": 26, "python": "3.13.14", "screen_dropped": 13, "stratum": "older", "t": "2026-12-21T22:08:09+00:00", "window": "2019-03-02"}
+{"event": "candidates", "n": 4, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:09:21+00:00", "version_dropped": {"cited_10_or_more": 22}, "window": "2019-03-02"}
+{"event": "snapshot", "hits": 30, "med": 27, "ppr": 3, "python": "3.13.14", "response_sha256": ["c90abca85c85b195534a4fe1c77fe0e6a809dd2eb8f88e4403c7e25724220797"], "stratum": "older", "t": "2026-12-21T22:09:28+00:00", "window": "2018-11-17"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 19, "python": "3.13.14", "screen_dropped": 10, "stratum": "older", "t": "2026-12-21T22:09:29+00:00", "window": "2018-11-17"}
+{"event": "candidates", "n": 5, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:10:29+00:00", "version_dropped": {"cited_10_or_more": 14}, "window": "2018-11-17"}
+{"event": "snapshot", "hits": 33, "med": 22, "ppr": 11, "python": "3.13.14", "response_sha256": ["3821ad36967dbb8634d249fa8b81c7eaff9f9e6ed089dfa259a176307bd7de6e"], "stratum": "older", "t": "2026-12-21T22:10:32+00:00", "window": "2020-04-18"}
+{"dropped": {}, "event": "cheap_filters", "kept": 23, "python": "3.13.14", "screen_dropped": 10, "stratum": "older", "t": "2026-12-21T22:10:32+00:00", "window": "2020-04-18"}
+{"event": "candidates", "n": 6, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:11:44+00:00", "version_dropped": {"cited_10_or_more": 17}, "window": "2020-04-18"}
+{"event": "snapshot", "hits": 24, "med": 22, "ppr": 2, "python": "3.13.14", "response_sha256": ["bdaa6c8ee5890d882eb326cc72e171ba3e3bdf6324d266330dee91e271b4996f"], "stratum": "older", "t": "2026-12-21T22:11:48+00:00", "window": "2017-07-08"}
+{"dropped": {}, "event": "cheap_filters", "kept": 19, "python": "3.13.14", "screen_dropped": 5, "stratum": "older", "t": "2026-12-21T22:11:48+00:00", "window": "2017-07-08"}
+{"event": "candidates", "n": 5, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:12:39+00:00", "version_dropped": {"cited_10_or_more": 14}, "window": "2017-07-08"}
+{"event": "snapshot", "hits": 56, "med": 52, "ppr": 4, "python": "3.13.14", "response_sha256": ["536a0842c17f029096c6d97403eb408e5a7d3cd526834cf8e70e6034d135a43f"], "stratum": "older", "t": "2026-12-21T22:12:56+00:00", "window": "2019-03-30"}
+{"dropped": {}, "event": "cheap_filters", "kept": 40, "python": "3.13.14", "screen_dropped": 16, "stratum": "older", "t": "2026-12-21T22:12:57+00:00", "window": "2019-03-30"}
+{"accepted": 1, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2022-12-17"}
+{"accepted": 0, "e5_dropped": 2, "event": "judged", "n": 6, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2021-11-06"}
+{"accepted": 2, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2025-09-20"}
+{"accepted": 1, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2023-08-12"}
+{"accepted": 0, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2022-08-27"}
+{"accepted": 1, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2020-07-11"}
+{"accepted": 0, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2022-09-17"}
+{"accepted": 0, "e5_dropped": 1, "event": "judged", "n": 5, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2021-04-17"}
+{"accepted": 0, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2023-07-08"}
+{"accepted": 0, "e5_dropped": 0, "event": "judged", "n": 4, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2019-03-02"}
+{"accepted": 1, "e5_dropped": 0, "event": "judged", "n": 5, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2018-11-17"}
+{"accepted": 1, "e5_dropped": 2, "event": "judged", "n": 6, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2020-04-18"}
+{"accepted": 1, "e5_dropped": 2, "event": "judged", "n": 5, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:14:31+00:00", "window": "2017-07-08"}
+{"event": "candidates", "n": 6, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:15:37+00:00", "version_dropped": {"cited_10_or_more": 34}, "window": "2019-03-30"}
+{"event": "snapshot", "hits": 72, "med": 52, "ppr": 20, "python": "3.13.14", "response_sha256": ["d69d58592484c187b4bb826375832979b16cd94f64356a64da610f80c90fa33f"], "stratum": "older", "t": "2026-12-21T22:15:44+00:00", "window": "2023-04-01"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 49, "python": "3.13.14", "screen_dropped": 22, "stratum": "older", "t": "2026-12-21T22:15:45+00:00", "window": "2023-04-01"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:16:40+00:00", "version_dropped": {"cited_10_or_more": 8}, "window": "2023-04-01"}
+{"event": "snapshot", "hits": 22, "med": 18, "ppr": 4, "python": "3.13.14", "response_sha256": ["605059ec0230db3efb2a13f26a355a26f22960e110b31e6b0387f4b2f8422e63"], "stratum": "older", "t": "2026-12-21T22:16:43+00:00", "window": "2018-03-03"}
+{"dropped": {}, "event": "cheap_filters", "kept": 15, "python": "3.13.14", "screen_dropped": 7, "stratum": "older", "t": "2026-12-21T22:16:43+00:00", "window": "2018-03-03"}
+{"event": "candidates", "n": 1, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:18:40+00:00", "version_dropped": {"cited_10_or_more": 14}, "window": "2018-03-03"}
+{"event": "snapshot", "hits": 46, "med": 41, "ppr": 5, "python": "3.13.14", "response_sha256": ["e586a16e3a7995b9b04442a6fef61094f39a9c268a7483adc35fb9b08e9a70cd"], "stratum": "older", "t": "2026-12-21T22:18:44+00:00", "window": "2018-10-27"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 33, "python": "3.13.14", "screen_dropped": 12, "stratum": "older", "t": "2026-12-21T22:18:44+00:00", "window": "2018-10-27"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:19:36+00:00", "version_dropped": {"cited_10_or_more": 8}, "window": "2018-10-27"}
+{"event": "snapshot", "hits": 68, "med": 51, "ppr": 17, "python": "3.13.14", "response_sha256": ["b0f3053768c60a567172bec68a4c8faba9d20338b01f6be097a2020450f4ac33"], "stratum": "older", "t": "2026-12-21T22:19:40+00:00", "window": "2023-06-24"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 39, "python": "3.13.14", "screen_dropped": 28, "stratum": "older", "t": "2026-12-21T22:19:41+00:00", "window": "2023-06-24"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:21:07+00:00", "version_dropped": {"cited_10_or_more": 21}, "window": "2023-06-24"}
+{"event": "snapshot", "hits": 58, "med": 42, "ppr": 16, "python": "3.13.14", "response_sha256": ["e9d982594e4658096f497a091bc6a54770bec3201ae44600ccc3cdfc89aa9cd3"], "stratum": "older", "t": "2026-12-21T22:21:11+00:00", "window": "2025-01-11"}
+{"dropped": {"pub_type": 3}, "event": "cheap_filters", "kept": 30, "python": "3.13.14", "screen_dropped": 25, "stratum": "older", "t": "2026-12-21T22:21:12+00:00", "window": "2025-01-11"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:21:52+00:00", "version_dropped": {"cited_10_or_more": 4}, "window": "2025-01-11"}
+{"event": "snapshot", "hits": 68, "med": 52, "ppr": 16, "python": "3.13.14", "response_sha256": ["8c3b77385bc17dcd3646dec67dbb3843e6645edf3647e6bea998a57d01493b16"], "stratum": "older", "t": "2026-12-21T22:21:56+00:00", "window": "2025-05-24"}
+{"dropped": {"pub_type": 8}, "event": "cheap_filters", "kept": 50, "python": "3.13.14", "screen_dropped": 10, "stratum": "older", "t": "2026-12-21T22:21:56+00:00", "window": "2025-05-24"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:22:25+00:00", "version_dropped": {"cited_10_or_more": 2}, "window": "2025-05-24"}
+{"event": "snapshot", "hits": 64, "med": 53, "ppr": 11, "python": "3.13.14", "response_sha256": ["8b4e90f900aa3bf82cf8662c72ec259ca544a829996e69a9f307f37a982fcb24"], "stratum": "older", "t": "2026-12-21T22:22:29+00:00", "window": "2023-10-14"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 36, "python": "3.13.14", "screen_dropped": 27, "stratum": "older", "t": "2026-12-21T22:22:29+00:00", "window": "2023-10-14"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:22:56+00:00", "version_dropped": {"cited_10_or_more": 4}, "window": "2023-10-14"}
+{"event": "snapshot", "hits": 56, "med": 28, "ppr": 28, "python": "3.13.14", "response_sha256": ["84433dcc4dd06685a9c4e02d6fed5094dfe3f3c6b680627b00b218008bbb078e"], "stratum": "older", "t": "2026-12-21T22:22:59+00:00", "window": "2021-05-22"}
+{"dropped": {}, "event": "cheap_filters", "kept": 38, "python": "3.13.14", "screen_dropped": 18, "stratum": "older", "t": "2026-12-21T22:22:59+00:00", "window": "2021-05-22"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:24:31+00:00", "version_dropped": {"cited_10_or_more": 18}, "window": "2021-05-22"}
+{"event": "snapshot", "hits": 60, "med": 50, "ppr": 10, "python": "3.13.14", "response_sha256": ["c9dffe742d33472df5555c664ed87ae595613f535820028e9af6ad7ba5c37c3a"], "stratum": "older", "t": "2026-12-21T22:24:35+00:00", "window": "2022-04-30"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 46, "python": "3.13.14", "screen_dropped": 13, "stratum": "older", "t": "2026-12-21T22:24:35+00:00", "window": "2022-04-30"}
+{"event": "candidates", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:25:42+00:00", "version_dropped": {"cited_10_or_more": 16}, "window": "2022-04-30"}
+{"accepted": 2, "e5_dropped": 0, "event": "judged", "n": 6, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:27:12+00:00", "window": "2019-03-30"}
+{"accepted": 0, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:27:12+00:00", "window": "2023-04-01"}
+{"accepted": 0, "e5_dropped": 0, "event": "judged", "n": 1, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:27:12+00:00", "window": "2018-03-03"}
+{"accepted": 1, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:27:12+00:00", "window": "2018-10-27"}
+{"accepted": 1, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:27:12+00:00", "window": "2023-06-24"}
+{"accepted": 0, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:27:12+00:00", "window": "2025-01-11"}
+{"accepted": 0, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:27:12+00:00", "window": "2025-05-24"}
+{"accepted": 0, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:27:12+00:00", "window": "2023-10-14"}
+{"accepted": 0, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:27:12+00:00", "window": "2021-05-22"}
+{"accepted": 0, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.14", "stratum": "older", "t": "2026-12-21T22:27:12+00:00", "window": "2022-04-30"}
+{"event": "selected", "older": {"second_pass": false, "selected": 13, "skipped_overlap": 0}, "python": "3.13.14", "recent": {"second_pass": true, "selected": 15, "skipped_overlap": 0}, "roles": {"control": 15, "negative": 10, "practice": 3}, "t": "2026-12-21T22:27:15+00:00"}
+{"event": "replaced", "python": "3.13.14", "reason": "replaced", "stratum": "older", "t": "2026-12-22T02:34:05+00:00"}
+{"event": "replaced", "python": "3.13.17", "reason": "no_direction_no_lineage", "stratum": "recent", "t": "2026-12-22T06:18:20+00:00"}
+{"event": "replaced", "python": "3.13.17", "reason": "no_direction_no_lineage", "stratum": "recent", "t": "2026-12-22T06:18:22+00:00"}
+{"batches": 2, "event": "extended", "found": 17, "need": 18, "passes": 4, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:40:37+00:00"}
+{"event": "snapshot", "hits": 92, "med": 50, "ppr": 42, "python": "3.13.17", "response_sha256": ["a4ca9a5ca3a5e3ee98a017a65ce784e3e405da1f06e59db468b13d59ae0b7c4f"], "stratum": "recent", "t": "2026-12-22T08:40:38+00:00", "window": "2026-11-18"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 61, "python": "3.13.17", "screen_dropped": 30, "stratum": "recent", "t": "2026-12-22T08:40:39+00:00", "window": "2026-11-18"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:41:08+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-11-18"}
+{"event": "snapshot", "hits": 170, "med": 137, "ppr": 33, "python": "3.13.17", "response_sha256": ["a36776a38d61770ab6b4e682eee97ce3215976ab91bd4f05342b376773a51724"], "stratum": "recent", "t": "2026-12-22T08:41:08+00:00", "window": "2026-08-26"}
+{"dropped": {"pub_type": 6}, "event": "cheap_filters", "kept": 109, "python": "3.13.17", "screen_dropped": 55, "stratum": "recent", "t": "2026-12-22T08:41:09+00:00", "window": "2026-08-26"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:41:30+00:00", "version_dropped": {}, "window": "2026-08-26"}
+{"event": "snapshot", "hits": 104, "med": 71, "ppr": 33, "python": "3.13.17", "response_sha256": ["af28d414258203b4abba8b043392361992cab0d0d5b4624ff5c7453ef98d1dda"], "stratum": "recent", "t": "2026-12-22T08:41:31+00:00", "window": "2026-09-16"}
+{"dropped": {"pub_type": 3}, "event": "cheap_filters", "kept": 70, "python": "3.13.17", "screen_dropped": 31, "stratum": "recent", "t": "2026-12-22T08:41:31+00:00", "window": "2026-09-16"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:41:55+00:00", "version_dropped": {}, "window": "2026-09-16"}
+{"event": "snapshot", "hits": 86, "med": 62, "ppr": 24, "python": "3.13.17", "response_sha256": ["03c332ffaab33ddd351dfc96b8b1c9d21edb42d8851911810fbb16c88b0547ba"], "stratum": "recent", "t": "2026-12-22T08:41:55+00:00", "window": "2026-10-14"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 59, "python": "3.13.17", "screen_dropped": 26, "stratum": "recent", "t": "2026-12-22T08:41:56+00:00", "window": "2026-10-14"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:42:18+00:00", "version_dropped": {}, "window": "2026-10-14"}
+{"event": "snapshot", "hits": 97, "med": 76, "ppr": 21, "python": "3.13.17", "response_sha256": ["6944f1bc8e0b652bd6cf6cfb9273e0259cb3f4c4f1fe7bb5918bd889333f2dfb"], "stratum": "recent", "t": "2026-12-22T08:42:18+00:00", "window": "2026-07-15"}
+{"dropped": {"pub_type": 3}, "event": "cheap_filters", "kept": 54, "python": "3.13.17", "screen_dropped": 40, "stratum": "recent", "t": "2026-12-22T08:42:19+00:00", "window": "2026-07-15"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:42:43+00:00", "version_dropped": {}, "window": "2026-07-15"}
+{"event": "snapshot", "hits": 89, "med": 70, "ppr": 19, "python": "3.13.17", "response_sha256": ["18d03f5e3fe96b6310dd7acb8c683db77e1de7ebefaa61a409ede1c40a8dc042"], "stratum": "recent", "t": "2026-12-22T08:42:43+00:00", "window": "2026-09-02"}
+{"dropped": {"pub_type": 3}, "event": "cheap_filters", "kept": 54, "python": "3.13.17", "screen_dropped": 32, "stratum": "recent", "t": "2026-12-22T08:42:44+00:00", "window": "2026-09-02"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:43:15+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-09-02"}
+{"event": "snapshot", "hits": 100, "med": 58, "ppr": 42, "python": "3.13.17", "response_sha256": ["5af8025003ceb63ff89801b18c6e4b65b2aaef5dd534fd9e6c5b928e0371804d"], "stratum": "recent", "t": "2026-12-22T08:43:33+00:00", "window": "2026-11-04"}
+{"dropped": {}, "event": "cheap_filters", "kept": 65, "python": "3.13.17", "screen_dropped": 35, "stratum": "recent", "t": "2026-12-22T08:43:34+00:00", "window": "2026-11-04"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:43:53+00:00", "version_dropped": {}, "window": "2026-11-04"}
+{"event": "snapshot", "hits": 108, "med": 65, "ppr": 43, "python": "3.13.17", "response_sha256": ["82db398ac7f337b6903d0fb161347bacc069ddb3551437b1346887ffcf03c0c2"], "stratum": "recent", "t": "2026-12-22T08:43:53+00:00", "window": "2026-11-11"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 70, "python": "3.13.17", "screen_dropped": 37, "stratum": "recent", "t": "2026-12-22T08:43:54+00:00", "window": "2026-11-11"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:44:19+00:00", "version_dropped": {}, "window": "2026-11-11"}
+{"event": "snapshot", "hits": 91, "med": 53, "ppr": 38, "python": "3.13.17", "response_sha256": ["b4320ff980ef45365564adb1fb5ad763410f909876908fda7e1a16463727213c"], "stratum": "recent", "t": "2026-12-22T08:44:19+00:00", "window": "2026-12-09"}
+{"dropped": {"pub_type": 2}, "event": "cheap_filters", "kept": 65, "python": "3.13.17", "screen_dropped": 24, "stratum": "recent", "t": "2026-12-22T08:44:20+00:00", "window": "2026-12-09"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:44:40+00:00", "version_dropped": {}, "window": "2026-12-09"}
+{"event": "snapshot", "hits": 111, "med": 81, "ppr": 30, "python": "3.13.17", "response_sha256": ["bf1e23b7b6dd42d8c2bed6141038c4017c39bd658d671f9921f53d0f879a9e1e"], "stratum": "recent", "t": "2026-12-22T08:44:40+00:00", "window": "2026-09-09"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 75, "python": "3.13.17", "screen_dropped": 35, "stratum": "recent", "t": "2026-12-22T08:44:40+00:00", "window": "2026-09-09"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:45:20+00:00", "version_dropped": {"version_before_floor": 3}, "window": "2026-09-09"}
+{"event": "snapshot", "hits": 93, "med": 67, "ppr": 26, "python": "3.13.17", "response_sha256": ["42cdcf80a6f02dd0f3e97b3a93939753cf9440b626bb362d05ecb92683cf2db8"], "stratum": "recent", "t": "2026-12-22T08:45:20+00:00", "window": "2026-10-21"}
+{"dropped": {}, "event": "cheap_filters", "kept": 62, "python": "3.13.17", "screen_dropped": 31, "stratum": "recent", "t": "2026-12-22T08:45:21+00:00", "window": "2026-10-21"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:45:46+00:00", "version_dropped": {}, "window": "2026-10-21"}
+{"event": "snapshot", "hits": 110, "med": 74, "ppr": 36, "python": "3.13.17", "response_sha256": ["a400285b52052e10e06991a5b6479eae27bf785395ed090f24007e8253f8da9f"], "stratum": "recent", "t": "2026-12-22T08:45:46+00:00", "window": "2026-07-08"}
+{"dropped": {"pub_type": 3}, "event": "cheap_filters", "kept": 66, "python": "3.13.17", "screen_dropped": 41, "stratum": "recent", "t": "2026-12-22T08:45:47+00:00", "window": "2026-07-08"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:46:19+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-07-08"}
+{"event": "snapshot", "hits": 117, "med": 82, "ppr": 35, "python": "3.13.17", "response_sha256": ["1067410c107ad479bd14a8a0568bab4ae8fcb8e4b9e490ae4f8fc84d7c053926"], "stratum": "recent", "t": "2026-12-22T08:46:19+00:00", "window": "2026-09-23"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 72, "python": "3.13.17", "screen_dropped": 44, "stratum": "recent", "t": "2026-12-22T08:46:20+00:00", "window": "2026-09-23"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:46:46+00:00", "version_dropped": {}, "window": "2026-09-23"}
+{"event": "snapshot", "hits": 78, "med": 57, "ppr": 21, "python": "3.13.17", "response_sha256": ["c941dfc0f7b95201619971719cdaefe08f184239fd0148ebb02c3d2a5469fe61"], "stratum": "recent", "t": "2026-12-22T08:46:46+00:00", "window": "2026-12-02"}
+{"dropped": {"pub_type": 2}, "event": "cheap_filters", "kept": 50, "python": "3.13.17", "screen_dropped": 26, "stratum": "recent", "t": "2026-12-22T08:46:46+00:00", "window": "2026-12-02"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:47:07+00:00", "version_dropped": {}, "window": "2026-12-02"}
+{"event": "snapshot", "hits": 153, "med": 120, "ppr": 33, "python": "3.13.17", "response_sha256": ["d4b0dcf3752cd71af2170722d916bbae38069c5b1b0a3ab586221fb1a8227518"], "stratum": "recent", "t": "2026-12-22T08:47:07+00:00", "window": "2026-10-28"}
+{"dropped": {}, "event": "cheap_filters", "kept": 109, "python": "3.13.17", "screen_dropped": 44, "stratum": "recent", "t": "2026-12-22T08:47:08+00:00", "window": "2026-10-28"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:47:38+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-10-28"}
+{"event": "snapshot", "hits": 171, "med": 149, "ppr": 22, "python": "3.13.17", "response_sha256": ["e31db0b5b0b9168d014a79b7bae2ca064d6c4224d4eda7b2b0618fbb2a710cf9"], "stratum": "recent", "t": "2026-12-22T08:47:38+00:00", "window": "2026-07-29"}
+{"dropped": {"pub_type": 25}, "event": "cheap_filters", "kept": 99, "python": "3.13.17", "screen_dropped": 47, "stratum": "recent", "t": "2026-12-22T08:47:39+00:00", "window": "2026-07-29"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:48:07+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-07-29"}
+{"event": "snapshot", "hits": 138, "med": 119, "ppr": 19, "python": "3.13.17", "response_sha256": ["ea83a0113e103e2782bdcc54c53800686d5c1ee84d5dcb0f3d4aafdea1136a43"], "stratum": "recent", "t": "2026-12-22T08:48:07+00:00", "window": "2026-07-01"}
+{"dropped": {"pub_type": 1}, "event": "cheap_filters", "kept": 94, "python": "3.13.17", "screen_dropped": 43, "stratum": "recent", "t": "2026-12-22T08:48:08+00:00", "window": "2026-07-01"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:48:38+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-07-01"}
+{"event": "snapshot", "hits": 150, "med": 122, "ppr": 28, "python": "3.13.17", "response_sha256": ["c44e6fd9eb9e556742ed60ea959062dacf19c785c1a93c2629364bddb6618c73"], "stratum": "recent", "t": "2026-12-22T08:48:38+00:00", "window": "2026-09-30"}
+{"dropped": {"pub_type": 2}, "event": "cheap_filters", "kept": 97, "python": "3.13.17", "screen_dropped": 51, "stratum": "recent", "t": "2026-12-22T08:48:39+00:00", "window": "2026-09-30"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:49:07+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-09-30"}
+{"event": "snapshot", "hits": 100, "med": 70, "ppr": 30, "python": "3.13.17", "response_sha256": ["0f9ed01a19eb3031af021ac50f89a99d9fcc019d82c77916f44fa412bda58b1a"], "stratum": "recent", "t": "2026-12-22T08:49:07+00:00", "window": "2026-08-05"}
+{"dropped": {"pub_type": 6}, "event": "cheap_filters", "kept": 57, "python": "3.13.17", "screen_dropped": 37, "stratum": "recent", "t": "2026-12-22T08:49:08+00:00", "window": "2026-08-05"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:49:43+00:00", "version_dropped": {"version_before_floor": 2}, "window": "2026-08-05"}
+{"event": "snapshot", "hits": 126, "med": 91, "ppr": 35, "python": "3.13.17", "response_sha256": ["f32583d5003a05168a40ae75848a3aac809b347f10fa43f2a5de5d2ce370456f"], "stratum": "recent", "t": "2026-12-22T08:49:43+00:00", "window": "2026-11-25"}
+{"dropped": {}, "event": "cheap_filters", "kept": 80, "python": "3.13.17", "screen_dropped": 46, "stratum": "recent", "t": "2026-12-22T08:49:44+00:00", "window": "2026-11-25"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:50:04+00:00", "version_dropped": {}, "window": "2026-11-25"}
+{"event": "snapshot", "hits": 107, "med": 84, "ppr": 23, "python": "3.13.17", "response_sha256": ["387db028435ecde983971cbefc6b7e1664ad0a0ac35723c960e0d40b0c651c7f"], "stratum": "recent", "t": "2026-12-22T08:50:04+00:00", "window": "2026-08-12"}
+{"dropped": {"pub_type": 6}, "event": "cheap_filters", "kept": 62, "python": "3.13.17", "screen_dropped": 39, "stratum": "recent", "t": "2026-12-22T08:50:05+00:00", "window": "2026-08-12"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:50:31+00:00", "version_dropped": {"version_before_floor": 1}, "window": "2026-08-12"}
+{"event": "snapshot", "hits": 102, "med": 76, "ppr": 26, "python": "3.13.17", "response_sha256": ["b90fe42fc10dce6c4462b470b1cdf9ec5295b09e15a69015b637991cc256ac11"], "stratum": "recent", "t": "2026-12-22T08:50:31+00:00", "window": "2026-08-19"}
+{"dropped": {"pub_type": 8}, "event": "cheap_filters", "kept": 55, "python": "3.13.17", "screen_dropped": 39, "stratum": "recent", "t": "2026-12-22T08:50:32+00:00", "window": "2026-08-19"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:50:53+00:00", "version_dropped": {}, "window": "2026-08-19"}
+{"event": "snapshot", "hits": 109, "med": 78, "ppr": 31, "python": "3.13.17", "response_sha256": ["dc302dfe36ece79f484bf537d24a488d4bfa98bbfc0734edd562906bb39b621e"], "stratum": "recent", "t": "2026-12-22T08:50:53+00:00", "window": "2026-10-07"}
+{"dropped": {}, "event": "cheap_filters", "kept": 67, "python": "3.13.17", "screen_dropped": 42, "stratum": "recent", "t": "2026-12-22T08:50:54+00:00", "window": "2026-10-07"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:51:20+00:00", "version_dropped": {}, "window": "2026-10-07"}
+{"event": "snapshot", "hits": 98, "med": 72, "ppr": 26, "python": "3.13.17", "response_sha256": ["80d85162b62199e3690658ad560f4a5d762f0ecc69f317cf9cbd31aef420a05a"], "stratum": "recent", "t": "2026-12-22T08:51:20+00:00", "window": "2026-07-22"}
+{"dropped": {"pub_type": 4}, "event": "cheap_filters", "kept": 64, "python": "3.13.17", "screen_dropped": 30, "stratum": "recent", "t": "2026-12-22T08:51:21+00:00", "window": "2026-07-22"}
+{"batch": 2, "event": "candidates", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:52:09+00:00", "version_dropped": {"version_before_floor": 3}, "window": "2026-07-22"}
+{"accepted": 1, "batch": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-11-18"}
+{"accepted": 1, "batch": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-08-26"}
+{"accepted": 0, "batch": 2, "e5_dropped": 4, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-09-16"}
+{"accepted": 1, "batch": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-10-14"}
+{"accepted": 0, "batch": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-07-15"}
+{"accepted": 0, "batch": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-09-02"}
+{"accepted": 0, "batch": 2, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-11-04"}
+{"accepted": 1, "batch": 2, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-11-11"}
+{"accepted": 0, "batch": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-12-09"}
+{"accepted": 1, "batch": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-09-09"}
+{"accepted": 0, "batch": 2, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-10-21"}
+{"accepted": 1, "batch": 2, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-07-08"}
+{"accepted": 2, "batch": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-09-23"}
+{"accepted": 2, "batch": 2, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-12-02"}
+{"accepted": 0, "batch": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-10-28"}
+{"accepted": 0, "batch": 2, "e5_dropped": 1, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-07-29"}
+{"accepted": 0, "batch": 2, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-07-01"}
+{"accepted": 0, "batch": 2, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-09-30"}
+{"accepted": 1, "batch": 2, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-08-05"}
+{"accepted": 1, "batch": 2, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-11-25"}
+{"accepted": 1, "batch": 2, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-08-12"}
+{"accepted": 1, "batch": 2, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-08-19"}
+{"accepted": 0, "batch": 2, "e5_dropped": 2, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-10-07"}
+{"accepted": 1, "batch": 2, "e5_dropped": 0, "event": "judged", "n": 8, "python": "3.13.17", "stratum": "recent", "t": "2026-12-22T08:56:08+00:00", "window": "2026-07-22"}
+{"event": "replaced", "python": "3.13.17", "reason": "no_direction_no_lineage", "stratum": "recent", "t": "2026-12-22T08:56:11+00:00"}
+{"event": "named", "items": 43, "key_sha256": "854a92ff68ad0fb62501bca83a452b9f410d190fed907eb4eedc4b677fde687f", "python": "3.13.17", "t": "2026-12-22T09:22:54+00:00"}
+{"event": "reopened", "python": "3.13.17", "reason": "A7", "t": "2026-12-22T15:27:15+00:00"}
+{"event": "named", "items": 43, "key_sha256": "9058b7b6b23e2c04f4ffd4b0b8e3663e5737264d977083e09648c85a4dc3ac14", "python": "3.13.17", "t": "2026-12-22T16:36:38+00:00"}

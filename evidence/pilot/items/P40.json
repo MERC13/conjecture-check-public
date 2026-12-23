@@ -1,0 +1,93 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Sponges (Porifera) may carry a varied set of cyclooxygenase/prostaglandin-endoperoxide synthase (COX/PTGS)-like genes, 47 distinct loci in 22 species, which might date this enzyme lineage to before cnidarians and bilaterians split.",
+ "slots": {
+  "taxon": "Porifera",
+  "entity": "cyclooxygenase/prostaglandin-endoperoxide synthase (COX/PTGS)-like genes",
+  "phenomenon": "Sponge genomes and RNA data contain separate COX/PTGS-like gene loci",
+  "direction_or_number": "47 non-overlapping candidate loci present across 22 sponge species, from 65 RNA-evaluable models",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Porifera"
+ ],
+ "methods": [
+  "Homology searches across sponge genomes and transcriptomes",
+  "Rebuilding spliced transcripts from public RNA reads",
+  "Maximum-likelihood tree of COX and non-COX peroxidases"
+ ],
+ "key_numbers": [
+  "47 non-overlapping COX/PTGS-like candidate loci across 22 sponge species came from reconciling 65 RNA-evaluable gene models; genome mining had found 67 broad models.",
+  "15 stringent assembly-level candidates had every predicted intron rebuilt from RNA reads and a reading frame matching transcripts exactly."
+ ],
+ "data_inputs": [
+  "PRJEB97367",
+  "PRJEB111671",
+  "PRJEB107507",
+  "PRJEB94846",
+  "PRJEB108687"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1016/j.abb.2009.08.019",
+   "title": "Prostaglandin H synthase: resolved and unresolved mechanistic issues."
+  },
+  {
+   "id": "doi:10.1016/j.jinorgbio.2009.04.002",
+   "title": "Peroxide-induced radical formation at TYR385 and TYR504 in human PGHS-1."
+  },
+  {
+   "id": "doi:10.1016/j.jbc.2025.110927",
+   "title": "Allosteric regulation of prostaglandin endoperoxide H2 synthases."
+  },
+  {
+   "id": "doi:10.1016/j.abb.2018.02.008",
+   "title": "Posttranslational modification of heme in peroxidases - Impact on structure and catalysis."
+  },
+  {
+   "id": "doi:10.1093/g3journal/jkad192",
+   "title": "Whole genome sequence of the deep-sea sponge Geodia barretti (Metazoa, Porifera, Demospongiae)."
+  },
+  {
+   "id": "doi:10.12688/f1000research.150836.2",
+   "title": "The genomes of the aquarium sponges Tethya wilhelma and Tethya minuta (Porifera: Demospongiae)."
+  },
+  {
+   "id": "doi:10.1038/srep18774",
+   "title": "Comparative transcriptome analysis reveals insights into the streamlined genomes of haplosclerid demosponges."
+  },
+  {
+   "id": "doi:10.1186/s13059-019-1715-2",
+   "title": "Next-generation genome annotation: we still struggle to get it right."
+  },
+  {
+   "id": "doi:10.1371/journal.pcbi.1011576",
+   "title": "Merging short and stranded long reads improves transcript assembly."
+  },
+  {
+   "id": "doi:10.1093/sysbio/syad013",
+   "title": "Compositionally Constrained Sites Drive Long-Branch Attraction."
+  },
+  {
+   "id": "doi:10.1186/s13059-024-03198-7",
+   "title": "Rapid and sensitive detection of genome contamination at scale with FCS-GX."
+  },
+  {
+   "id": "doi:10.1038/s41467-021-22074-7",
+   "title": "Evidence for sponges as sister to all other animals from partitioned phylogenomics with mixture models and recoding."
+  },
+  {
+   "id": "doi:10.1038/s41598-020-61967-3",
+   "title": "Variation in prostaglandin metabolism during growth of the diatom Thalassiosira rotula."
+  },
+  {
+   "id": "doi:10.1074/jbc.m809152200",
+   "title": "Identification of PpoA from Aspergillus nidulans as a fusion protein of a fatty acid heme dioxygenase/peroxidase and a cytochrome P450."
+  },
+  {
+   "id": "doi:10.1186/s12915-026-02616-5",
+   "title": "A sponge homolog of BRMS1 reveals ancient origin of metastasis-suppressing functions."
+  }
+ ],
+ "nonce": "d5cc4d36d090cb95c83d33e8f9992f53"
+}}

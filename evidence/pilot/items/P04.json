@@ -1,0 +1,130 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Nocardia brasiliensis may have an open pangenome: 26 genomes share just 23 % of 18,000 gene clusters, and antimicrobial, antitumor and antioxidant biosynthetic clusters occur widely.",
+ "slots": {
+  "taxon": "Nocardia brasiliensis",
+  "entity": "pangenome",
+  "phenomenon": "new gene clusters keep appearing as genomes are added; biosynthetic clusters widespread",
+  "direction_or_number": "17,715 gene clusters in 26 genomes; 22.76 % core versus 48.17 % cloud",
+  "secondary": []
+ },
+ "lineage": [
+  {
+   "taxid": 131567,
+   "name": "cellular organisms",
+   "rank": "cellular root"
+  },
+  {
+   "taxid": 2,
+   "name": "Bacteria",
+   "rank": "domain"
+  },
+  {
+   "taxid": 1783272,
+   "name": "Bacillati",
+   "rank": "kingdom"
+  },
+  {
+   "taxid": 201174,
+   "name": "Actinomycetota",
+   "rank": "phylum"
+  },
+  {
+   "taxid": 1760,
+   "name": "Actinomycetes",
+   "rank": "class"
+  },
+  {
+   "taxid": 85007,
+   "name": "Mycobacteriales",
+   "rank": "order"
+  },
+  {
+   "taxid": 85025,
+   "name": "Nocardiaceae",
+   "rank": "family"
+  },
+  {
+   "taxid": 1817,
+   "name": "Nocardia",
+   "rank": "genus"
+  },
+  {
+   "taxid": 37326,
+   "name": "Nocardia brasiliensis",
+   "rank": "species"
+  }
+ ],
+ "organisms": [
+  "Nocardia brasiliensis",
+  "Nocardia",
+  "Actinobacteria"
+ ],
+ "methods": [
+  "Grouping orthologous genes to infer a species tree",
+  "Counting core and cloud clusters as genomes accumulate",
+  "Scanning genomes for biosynthetic clusters and predicted products"
+ ],
+ "key_numbers": [
+  "18,000 gene clusters made up the pangenome of 26 genomes; core genes accounted for 23 % of these clusters.",
+  "Cloud genome clusters made up 48 % of the 18,000 total; the 26 genomes were four clinical strains from Mexico plus 22 public ones."
+ ],
+ "data_inputs": [
+  "PRJNA1380976",
+  "PRJDB1474",
+  "PRJNA1165794",
+  "PRJNA570883",
+  "PRJNA977588",
+  "PRJDB120"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1186/1471-2164-14-611",
+   "title": "Comparative genomics of actinomycetes with a focus on natural product biosynthetic genes."
+  },
+  {
+   "id": "doi:10.1093/gbe/evab234",
+   "title": "Genic Selection Within Prokaryotic Pangenomes."
+  },
+  {
+   "id": "doi:10.1038/s41396-021-01149-9",
+   "title": "Toward quantifying the adaptive role of bacterial pangenomes during environmental perturbations."
+  },
+  {
+   "id": "doi:10.1093/bioadv/vbag069",
+   "title": "The pangenome: a statistical model, not a fixed biological property."
+  },
+  {
+   "id": "doi:10.1186/s13059-023-03089-3",
+   "title": "Comparison of gene clustering criteria reveals intrinsic uncertainty in pangenome analyses."
+  },
+  {
+   "id": "doi:10.1371/journal.pcbi.1007732",
+   "title": "PPanGGOLiN: Depicting microbial diversity via a partitioned pangenome graph."
+  },
+  {
+   "id": "doi:10.1186/s13059-020-02090-4",
+   "title": "Producing polished prokaryotic pangenomes with the Panaroo pipeline."
+  },
+  {
+   "id": "doi:10.1093/nar/gkae1115",
+   "title": "MIBiG 4.0: advancing biosynthetic gene cluster curation through global collaboration."
+  },
+  {
+   "id": "doi:10.1093/nar/gkae523",
+   "title": "A treasure trove of 1034 actinomycete genomes."
+  },
+  {
+   "id": "doi:10.1111/1462-2920.13420",
+   "title": "Latitude delineates patterns of biogeography in terrestrial Streptomyces."
+  },
+  {
+   "id": "doi:10.3390/md22090409",
+   "title": "Exploring the Diversity and Specificity of Secondary Biosynthetic Potential in Rhodococcus."
+  },
+  {
+   "id": "doi:10.1371/journal.pntd.0009665",
+   "title": "Whole genome sequencing reveals the genomic diversity, taxonomic classification, and evolutionary relationships of the genus Nocardia."
+  }
+ ],
+ "nonce": "4bda637e78c3cddc9fd157714b11bb96"
+}}

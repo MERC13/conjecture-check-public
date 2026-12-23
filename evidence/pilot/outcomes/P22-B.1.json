@@ -1,0 +1,263 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "taxon",
+  "work": "doi:10.3390/ani16213424"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "unverified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.3390/ani16213424"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.3390/ani16213424"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.3390/ani16213424"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.3390/ani16213424"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 3,
+  "rating_index": 0,
+  "slot": "taxon",
+  "work": "doi:10.3390/ani16213424"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "unverified",
+  "quote_index": 3,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.3390/ani16213424"
+ },
+ {
+  "credited": false,
+  "id": "q8",
+  "outcome": "verified",
+  "quote_index": 3,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.3390/ani16213424"
+ },
+ {
+  "credited": false,
+  "id": "q9",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 3,
+  "slot": "entity",
+  "work": "doi:10.1080/00071668.2025.2559392"
+ },
+ {
+  "credited": false,
+  "id": "q10",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 3,
+  "slot": "phenomenon",
+  "work": "doi:10.1080/00071668.2025.2559392"
+ },
+ {
+  "credited": false,
+  "id": "q11",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 4,
+  "slot": "taxon",
+  "work": "doi:10.3390/ani9100809"
+ },
+ {
+  "credited": false,
+  "id": "q12",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 4,
+  "slot": "entity",
+  "work": "doi:10.3390/ani9100809"
+ },
+ {
+  "credited": false,
+  "id": "q13",
+  "outcome": "unverified",
+  "quote_index": 1,
+  "rating_index": 4,
+  "slot": "phenomenon",
+  "work": "doi:10.3390/ani9100809"
+ },
+ {
+  "credited": false,
+  "id": "q14",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 5,
+  "slot": "taxon",
+  "work": "doi:10.3389/fgene.2022.830393"
+ },
+ {
+  "credited": false,
+  "id": "q15",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 5,
+  "slot": "entity",
+  "work": "doi:10.3389/fgene.2022.830393"
+ },
+ {
+  "credited": false,
+  "id": "q16",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 5,
+  "slot": "phenomenon",
+  "work": "doi:10.3389/fgene.2022.830393"
+ },
+ {
+  "credited": false,
+  "id": "q17",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 20,
+  "slot": "taxon",
+  "work": "doi:10.3390/ani16071085"
+ },
+ {
+  "credited": false,
+  "id": "q18",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 20,
+  "slot": "entity",
+  "work": "doi:10.3390/ani16071085"
+ },
+ {
+  "credited": false,
+  "id": "q19",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 22,
+  "slot": "taxon",
+  "work": "doi:10.1002/advs.202520068"
+ },
+ {
+  "credited": false,
+  "id": "q20",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 22,
+  "slot": "entity",
+  "work": "doi:10.1002/advs.202520068"
+ },
+ {
+  "credited": false,
+  "id": "q21",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 22,
+  "slot": "phenomenon",
+  "work": "doi:10.1002/advs.202520068"
+ },
+ {
+  "credited": false,
+  "id": "q22",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 23,
+  "slot": "taxon",
+  "work": "doi:10.3390/ani16152417"
+ },
+ {
+  "credited": false,
+  "id": "q23",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 23,
+  "slot": "entity",
+  "work": "doi:10.3390/ani16152417"
+ },
+ {
+  "credited": false,
+  "id": "q24",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 23,
+  "slot": "phenomenon",
+  "work": "doi:10.3390/ani16152417"
+ },
+ {
+  "credited": false,
+  "id": "q25",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 24,
+  "slot": "taxon",
+  "work": "doi:10.1002/imo2.70027"
+ },
+ {
+  "credited": false,
+  "id": "q26",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 24,
+  "slot": "entity",
+  "work": "doi:10.1002/imo2.70027"
+ },
+ {
+  "credited": false,
+  "id": "q27",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 25,
+  "slot": "entity",
+  "work": "doi:10.1016/j.gep.2021.119181"
+ },
+ {
+  "credited": false,
+  "id": "q28",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 25,
+  "slot": "phenomenon",
+  "work": "doi:10.1016/j.gep.2021.119181"
+ },
+ {
+  "credited": false,
+  "id": "q29",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 25,
+  "slot": "taxon",
+  "work": "doi:10.1016/j.gep.2021.119181"
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "taxon",
+  "work": "doi:10.1093/nar/gkab1073"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.1093/nar/gkab1073"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.1093/nar/gkab1073"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "taxon",
+  "work": "doi:10.7554/elife.99026"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "entity",
+  "work": "doi:10.7554/elife.99026"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 1,
+  "slot": "taxon",
+  "work": "doi:10.7554/elife.99026"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 1,
+  "slot": "entity",
+  "work": "doi:10.7554/elife.99026"
+ },
+ {
+  "credited": false,
+  "id": "q8",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 1,
+  "slot": "phenomenon",
+  "work": "doi:10.7554/elife.99026"
+ },
+ {
+  "credited": false,
+  "id": "q9",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "taxon",
+  "work": "doi:10.1016/j.molcel.2023.07.009"
+ },
+ {
+  "credited": false,
+  "id": "q10",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "entity",
+  "work": "doi:10.1016/j.molcel.2023.07.009"
+ },
+ {
+  "credited": false,
+  "id": "q11",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "phenomenon",
+  "work": "doi:10.1016/j.molcel.2023.07.009"
+ },
+ {
+  "credited": false,
+  "id": "q12",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 3,
+  "slot": "taxon",
+  "work": "doi:10.21203/rs.3.rs-12082234/v1"
+ },
+ {
+  "credited": false,
+  "id": "q13",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 3,
+  "slot": "entity",
+  "work": "doi:10.21203/rs.3.rs-12082234/v1"
+ },
+ {
+  "credited": false,
+  "id": "q14",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 3,
+  "slot": "phenomenon",
+  "work": "doi:10.21203/rs.3.rs-12082234/v1"
+ },
+ {
+  "credited": false,
+  "id": "q15",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 7,
+  "slot": "entity",
+  "work": "doi:10.1016/j.molcel.2017.10.008"
+ },
+ {
+  "credited": false,
+  "id": "q16",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 7,
+  "slot": "phenomenon",
+  "work": "doi:10.1016/j.molcel.2017.10.008"
+ },
+ {
+  "credited": false,
+  "id": "q17",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "entity",
+  "work": "pmid:40504899"
+ },
+ {
+  "credited": false,
+  "id": "q18",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 15,
+  "slot": "phenomenon",
+  "work": "pmid:40504899"
+ }
+]

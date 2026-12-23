@@ -1,0 +1,152 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Hydra vulgaris may be missing at least two insect-derived mariner subfamilies, with no mauritiana copy nested among Teleopsis fly sequences, transcribed or still transposing.",
+ "slots": {
+  "taxon": "Hydra vulgaris",
+  "entity": "mariner transposon subfamilies mauritiana and mosellana",
+  "phenomenon": "mariner copies jumping across phyla from insect genomes into the Hydra genome",
+  "direction_or_number": "at least two insect-derived mariner subfamilies absent, as in other Hydra species",
+  "secondary": []
+ },
+ "lineage": [
+  {
+   "taxid": 131567,
+   "name": "cellular organisms",
+   "rank": "cellular root"
+  },
+  {
+   "taxid": 2759,
+   "name": "Eukaryota",
+   "rank": "domain"
+  },
+  {
+   "taxid": 33154,
+   "name": "Opisthokonta",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33208,
+   "name": "Metazoa",
+   "rank": "kingdom"
+  },
+  {
+   "taxid": 6072,
+   "name": "Eumetazoa",
+   "rank": "clade"
+  },
+  {
+   "taxid": 6073,
+   "name": "Cnidaria",
+   "rank": "phylum"
+  },
+  {
+   "taxid": 6074,
+   "name": "Hydrozoa",
+   "rank": "class"
+  },
+  {
+   "taxid": 37516,
+   "name": "Hydroidolina",
+   "rank": "subclass"
+  },
+  {
+   "taxid": 406427,
+   "name": "Anthoathecata",
+   "rank": "order"
+  },
+  {
+   "taxid": 1612408,
+   "name": "Aplanulata",
+   "rank": "suborder"
+  },
+  {
+   "taxid": 6080,
+   "name": "Hydridae",
+   "rank": "family"
+  },
+  {
+   "taxid": 6083,
+   "name": "Hydra",
+   "rank": "genus"
+  },
+  {
+   "taxid": 6087,
+   "name": "Hydra vulgaris",
+   "rank": "species"
+  }
+ ],
+ "organisms": [
+  "Hydra vulgaris",
+  "Teleopsis dalmanni",
+  "Teleopsis whitei",
+  "Teleopsis quinqueguttata",
+  "Diasemopsis aethiopica",
+  "Diopsis apicalis",
+  "Teloglabrus entabensis",
+  "Sphyracephala brevicornis"
+ ],
+ "methods": [
+  "Bayesian and likelihood trees of mariner sequences",
+  "Counting RNA-Seq reads mapped to each transposase"
+ ],
+ "key_numbers": [
+  "At least two insect-origin mariner subfamilies, mauritiana and mosellana, are missing from Hydra vulgaris, matching their absence in Hydra oligactis and Hydra viridis contigs.",
+  "No mauritiana copy in Hydra vulgaris matches Teleopsis dalmanni Tdmar2 at 98% nucleotide identity, 31 differences over 1,300 sites, or sits inside the Teleopsis clade."
+ ],
+ "data_inputs": [
+  "PRJNA847206",
+  "PRJNA1281907",
+  "PRJNA235231",
+  "PRJNA848227"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1186/s13100-018-0112-9",
+   "title": "Genetic exchange in eukaryotes through horizontal transfer: connected by the mobilome."
+  },
+  {
+   "id": "doi:10.1146/annurev-genom-120822-105708",
+   "title": "Causes and Consequences of Varying Transposable Element Activity: An Evolutionary Perspective."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0043365",
+   "title": "Regulation of mariner transposition: the peculiar case of Mos1."
+  },
+  {
+   "id": "doi:10.1038/s41598-020-59422-4",
+   "title": "Complex Evolutionary History of Mboumar, a Mariner Element Widely Represented in Ant Genomes."
+  },
+  {
+   "id": "doi:10.1534/g3.120.401411",
+   "title": "A Reference Genome from the Symbiotic Hydrozoan, Hydra viridissima."
+  },
+  {
+   "id": "doi:10.1101/gr.277040.122",
+   "title": "A chromosome-scale epigenetic map of the Hydra genome reveals conserved regulators of cell state."
+  },
+  {
+   "id": "doi:10.1093/gbe/evad118",
+   "title": "Impacts of Sex Ratio Meiotic Drive on Genome Structure and Function in a Stalk-Eyed Fly."
+  },
+  {
+   "id": "doi:10.1093/molbev/msu300",
+   "title": "IQ-TREE: a fast and effective stochastic algorithm for estimating maximum-likelihood phylogenies."
+  },
+  {
+   "id": "doi:10.1093/molbev/msv341",
+   "title": "VHICA, a New Method to Discriminate between Vertical and Horizontal Transposon Transfer: Application to the Mariner Family within Drosophila."
+  },
+  {
+   "id": "doi:10.1186/s13100-025-00381-w",
+   "title": "TE-Seq: a transposable element annotation and RNA-Seq pipeline."
+  },
+  {
+   "id": "doi:10.1073/pnas.1320965111",
+   "title": "PIWI proteins and PIWI-interacting RNAs function in Hydra somatic stem cells."
+  },
+  {
+   "id": "doi:10.1186/s13100-026-00406-y",
+   "title": "Dynamic transposable element expression during Hydra head regeneration."
+  }
+ ],
+ "nonce": "fbb7af4829be1eea46a42619dd21055b"
+}}

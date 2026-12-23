@@ -1,0 +1,109 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Rhodopirellula may comprise four clades whose genomes share 62-69.6% average amino acid identity across clades, so three clades might be moved to new genera.",
+ "slots": {
+  "taxon": "Rhodopirellula",
+  "entity": "four phylogenomic clades within the genus",
+  "phenomenon": "between-clade genome divergence large enough to place three clades in new genera",
+  "direction_or_number": "average amino acid identity of 62.2-69.6% between genomes of different clades",
+  "secondary": []
+ },
+ "lineage": [
+  {
+   "taxid": 131567,
+   "name": "cellular organisms",
+   "rank": "cellular root"
+  },
+  {
+   "taxid": 2,
+   "name": "Bacteria",
+   "rank": "domain"
+  },
+  {
+   "taxid": 3379134,
+   "name": "Pseudomonadati",
+   "rank": "kingdom"
+  },
+  {
+   "taxid": 1783257,
+   "name": "PVC group",
+   "rank": "clade"
+  },
+  {
+   "taxid": 203682,
+   "name": "Planctomycetota",
+   "rank": "phylum"
+  },
+  {
+   "taxid": 203683,
+   "name": "Planctomycetia",
+   "rank": "class"
+  },
+  {
+   "taxid": 2691354,
+   "name": "Pirellulales",
+   "rank": "order"
+  },
+  {
+   "taxid": 2691357,
+   "name": "Pirellulaceae",
+   "rank": "family"
+  },
+  {
+   "taxid": 265488,
+   "name": "Rhodopirellula",
+   "rank": "genus"
+  }
+ ],
+ "organisms": [
+  "Rhodopirellula",
+  "Pirellulaceae"
+ ],
+ "methods": [
+  "Placing species on 16S rRNA and multilocus trees",
+  "Pairwise genome-wide nucleotide, amino acid and conserved-protein comparisons"
+ ],
+ "key_numbers": [
+  "Genomes from different Rhodopirellula clades shared 62% to 70% average amino acid identity, in comparisons spanning the four clades seen in phylogenomic trees.",
+  "The percentage of conserved proteins between genomes of different Rhodopirellula clades spanned 50% to 62%; pan-genome and signature insertion-deletion analyses also separated the clades."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1128/jb.01688-14",
+   "title": "A proposed genus boundary for the prokaryotes based on genomic insights."
+  },
+  {
+   "id": "doi:10.1128/mbio.02475-19",
+   "title": "A Genus Definition for Bacteria and Archaea Based on a Standard Genome Relatedness Index."
+  },
+  {
+   "id": "doi:10.1186/1471-2105-14-60",
+   "title": "Genome sequence-based species delimitation with confidence intervals and improved distance functions."
+  },
+  {
+   "id": "doi:10.1038/nrmicro3330",
+   "title": "Uniting the classification of cultured and uncultured bacteria and archaea using 16S rRNA gene sequences."
+  },
+  {
+   "id": "doi:10.3389/fmicb.2012.00327",
+   "title": "Molecular Signatures for the PVC Clade (Planctomycetes, Verrucomicrobia, Chlamydiae, and Lentisphaerae) of Bacteria Provide Insights into Their Evolutionary Relationships."
+  },
+  {
+   "id": "doi:10.1038/ncomms8116",
+   "title": "Planctomycetes do possess a peptidoglycan cell wall."
+  },
+  {
+   "id": "doi:10.1038/nbt.4229",
+   "title": "A standardized bacterial taxonomy based on genome phylogeny substantially revises the tree of life."
+  },
+  {
+   "id": "doi:10.1128/aem.01525-09",
+   "title": "Determination of the diversity of Rhodopirellula isolates from European seas by multilocus sequence analysis."
+  },
+  {
+   "id": "doi:10.1186/1471-2164-10-410",
+   "title": "Transcriptional response of the model planctomycete Rhodopirellula baltica SH1(T) to changing environmental conditions."
+  }
+ ],
+ "nonce": "dc7880d2138ff697a5867d88b0805943"
+}}

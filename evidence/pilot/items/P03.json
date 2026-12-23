@@ -1,0 +1,121 @@
+{
+ "claim": "In the pencil urchin Eucidaris tribuloides, transcripts of truncated CUB genes may be completed by variable segments that diversify a tyrosine- and tryptophan-rich surface of the domain.",
+ "data_inputs": [],
+ "key_numbers": [
+  "Among 96 RNA fragments from three truncated genes (nearly all one gene, mostly two adults), 85 held in-frame segments taking 65 forms.",
+  "In 690 genomic pieces for the second domain, variable-face diversity was 1.9 times the opposite face's, versus a median 0.84 across 300 animal families."
+ ],
+ "lineage": [
+  {
+   "name": "cellular organisms",
+   "rank": "cellular root",
+   "taxid": 131567
+  },
+  {
+   "name": "Eukaryota",
+   "rank": "domain",
+   "taxid": 2759
+  },
+  {
+   "name": "Opisthokonta",
+   "rank": "clade",
+   "taxid": 33154
+  },
+  {
+   "name": "Metazoa",
+   "rank": "kingdom",
+   "taxid": 33208
+  },
+  {
+   "name": "Eumetazoa",
+   "rank": "clade",
+   "taxid": 6072
+  },
+  {
+   "name": "Bilateria",
+   "rank": "clade",
+   "taxid": 33213
+  },
+  {
+   "name": "Deuterostomia",
+   "rank": "clade",
+   "taxid": 33511
+  },
+  {
+   "name": "Echinodermata",
+   "rank": "phylum",
+   "taxid": 7586
+  },
+  {
+   "name": "Eleutherozoa",
+   "rank": "clade",
+   "taxid": 133551
+  },
+  {
+   "name": "Echinozoa",
+   "rank": "superclass",
+   "taxid": 7624
+  },
+  {
+   "name": "Echinoidea",
+   "rank": "class",
+   "taxid": 7625
+  },
+  {
+   "name": "Perischoechinoidea",
+   "rank": "subclass",
+   "taxid": 7626
+  },
+  {
+   "name": "Cidaroida",
+   "rank": "order",
+   "taxid": 7627
+  },
+  {
+   "name": "Cidaridae",
+   "rank": "family",
+   "taxid": 7630
+  },
+  {
+   "name": "Eucidaris",
+   "rank": "genus",
+   "taxid": 7631
+  },
+  {
+   "name": "Eucidaris tribuloides",
+   "rank": "species",
+   "taxid": 7632
+  }
+ ],
+ "methods": [
+  "DNA read check across the gene break",
+  "Translating and grouping segments beyond the break",
+  "Allele markers to count forms per allele"
+ ],
+ "nonce": "1a4eda283debaa5d334a0c22ca64aa3e",
+ "organisms": [
+  "Eucidaris tribuloides"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1038/nature02740"
+  },
+  {
+   "id": "doi:10.3389/fimmu.2019.01298"
+  },
+  {
+   "id": "doi:10.1021/ar300024d"
+  },
+  {
+   "id": "doi:10.1126/science.1162484"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "in genomic pieces encoding whole domains, one face 1.4-2.0 times as diverse as opposite",
+  "entity": "incomplete CUB genes",
+  "phenomenon": "Variable transcript segments finish truncated CUB domains, diversifying one aromatic surface",
+  "secondary": [],
+  "taxon": "Eucidaris tribuloides"
+ },
+ "references_removed": 3
+}

@@ -1,0 +1,1192 @@
+{
+ "P01": {
+  "build": "written-MED:35558164",
+  "change": null,
+  "coin": false,
+  "epmc": "MED:35558164",
+  "first_public": "2021-10-30",
+  "kind": "control",
+  "source": "pmid:35558164",
+  "stratum": "older",
+  "title_keys": [
+   "title:mitochondrial genomes do not appear to regulate flowering pattern reproductive strategy in cannabis sativa|attia"
+  ],
+  "versions": {
+   "cited_by_max": 5,
+   "ids": [
+    "doi:10.1093/aobpla/plab068",
+    "pmcid:PMC9089828",
+    "pmid:35558164"
+   ],
+   "title_keys": [
+    "title:mitochondrial genomes do not appear to regulate flowering pattern reproductive strategy in cannabis sativa|attia"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2021-10-30",
+     "first_public": "2021-10-30",
+     "ids": [
+      "doi:10.1093/aobpla/plab068",
+      "pmid:35558164",
+      "pmcid:PMC9089828"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:mitochondrial genomes do not appear to regulate flowering pattern reproductive strategy in cannabis sativa|attia"
+    }
+   ]
+  },
+  "writer": "W070"
+ },
+ "P02": {
+  "build": "real-139",
+  "entry": 139,
+  "kind": "real",
+  "stratum": null
+ },
+ "P03": {
+  "build": "real-94",
+  "entry": 94,
+  "kind": "real",
+  "stratum": null
+ },
+ "P04": {
+  "build": "written-MED:42402314",
+  "change": null,
+  "coin": true,
+  "epmc": "MED:42402314",
+  "first_public": "2026-07-05",
+  "kind": "control",
+  "source": "pmid:42402314",
+  "stratum": "recent",
+  "title_keys": [
+   "title:pangenome analysis of nocardia brasiliensis reveals phylogenetic divergence high genomic diversity and widespread distribution of biosynthetic gene clusters involved in secondary metabolite biosynthesis|cruzmedrano"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.1016/j.ympev.2026.108686",
+    "pmid:42402314"
+   ],
+   "title_keys": [
+    "title:pangenome analysis of nocardia brasiliensis reveals phylogenetic divergence high genomic diversity and widespread distribution of biosynthetic gene clusters involved in secondary metabolite biosynthesis|cruzmedrano"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-07-05",
+     "first_public": "2026-07-05",
+     "ids": [
+      "doi:10.1016/j.ympev.2026.108686",
+      "pmid:42402314"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:pangenome analysis of nocardia brasiliensis reveals phylogenetic divergence high genomic diversity and widespread distribution of biosynthetic gene clusters involved in secondary metabolite biosynthesis|cruzmedrano"
+    }
+   ]
+  },
+  "writer": "W076"
+ },
+ "P05": {
+  "build": "written-MED:32658920",
+  "change": "direction",
+  "coin": false,
+  "epmc": "MED:32658920",
+  "first_public": "2020-07-13",
+  "kind": "negative",
+  "source": "pmid:32658920",
+  "stratum": "older",
+  "title_keys": [
+   "title:the evolutionary history of mariner elements in stalk eyed flies reveals the horizontal transfer of transposons from insects into the genome of the cnidarian hydra vulgaris|grace"
+  ],
+  "versions": {
+   "cited_by_max": 9,
+   "ids": [
+    "doi:10.1371/journal.pone.0235984",
+    "pmcid:PMC7357744",
+    "pmid:32658920"
+   ],
+   "title_keys": [
+    "title:the evolutionary history of mariner elements in stalk eyed flies reveals the horizontal transfer of transposons from insects into the genome of the cnidarian hydra vulgaris|grace"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2020-07-13",
+     "first_public": "2020-07-13",
+     "ids": [
+      "doi:10.1371/journal.pone.0235984",
+      "pmid:32658920",
+      "pmcid:PMC7357744"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:the evolutionary history of mariner elements in stalk eyed flies reveals the horizontal transfer of transposons from insects into the genome of the cnidarian hydra vulgaris|grace"
+    }
+   ]
+  },
+  "writer": "W069"
+ },
+ "P06": {
+  "build": "real-296",
+  "entry": 296,
+  "kind": "real",
+  "stratum": null
+ },
+ "P07": {
+  "build": "written-MED:30461377",
+  "change": null,
+  "coin": true,
+  "epmc": "MED:30461377",
+  "first_public": "2018-11-21",
+  "kind": "control",
+  "source": "pmid:30461377",
+  "stratum": "older",
+  "title_keys": [
+   "title:genome based reclassification of paenibacillus dauci as a later heterotypic synonym of paenibacillus shenyangensis|santanna"
+  ],
+  "versions": {
+   "cited_by_max": 4,
+   "ids": [
+    "doi:10.1099/ijsem.0.003127",
+    "pmid:30461377"
+   ],
+   "title_keys": [
+    "title:genome based reclassification of paenibacillus dauci as a later heterotypic synonym of paenibacillus shenyangensis|santanna"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2018-11-21",
+     "first_public": "2018-11-21",
+     "ids": [
+      "doi:10.1099/ijsem.0.003127",
+      "pmid:30461377"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:genome based reclassification of paenibacillus dauci as a later heterotypic synonym of paenibacillus shenyangensis|santanna"
+    }
+   ]
+  },
+  "writer": "W068"
+ },
+ "P08": {
+  "build": "real-302",
+  "entry": 302,
+  "kind": "real",
+  "stratum": null
+ },
+ "P09": {
+  "build": "written-PPR:PPR1393130",
+  "change": "direction",
+  "coin": true,
+  "epmc": "PPR:PPR1393130",
+  "first_public": "2026-12-15",
+  "kind": "negative",
+  "source": "ppr:PPR1393130",
+  "stratum": "recent",
+  "title_keys": [
+   "title:intertwining roles of g4 and r loop in context of epigenetics regulation and loop anchor|kang"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.21203/rs.3.rs-12082234/v1",
+    "ppr:PPR1393130"
+   ],
+   "title_keys": [
+    "title:intertwining roles of g4 and r loop in context of epigenetics regulation and loop anchor|kang"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-12-15",
+     "first_public": "2026-12-15",
+     "ids": [
+      "doi:10.21203/rs.3.rs-12082234/v1",
+      "ppr:PPR1393130"
+     ],
+     "kind": "preprint",
+     "posted": [],
+     "server": null,
+     "title_key": "title:intertwining roles of g4 and r loop in context of epigenetics regulation and loop anchor|kang"
+    }
+   ]
+  },
+  "writer": "W088"
+ },
+ "P10": {
+  "build": "written-MED:42534662",
+  "change": null,
+  "coin": true,
+  "epmc": "MED:42534662",
+  "first_public": "2026-07-22",
+  "kind": "control",
+  "source": "pmid:42534662",
+  "stratum": "recent",
+  "title_keys": [
+   "title:telomeric repeat diversity across nepomorpha hemiptera heteroptera revealed by whole genome sequencing data|stoianova"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.3897/compcytogen.20.198500",
+    "pmcid:PMC13421425",
+    "pmid:42534662"
+   ],
+   "title_keys": [
+    "title:telomeric repeat diversity across nepomorpha hemiptera heteroptera revealed by whole genome sequencing data|stoianova"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-07-22",
+     "first_public": "2026-07-22",
+     "ids": [
+      "doi:10.3897/compcytogen.20.198500",
+      "pmid:42534662",
+      "pmcid:PMC13421425"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:telomeric repeat diversity across nepomorpha hemiptera heteroptera revealed by whole genome sequencing data|stoianova"
+    }
+   ]
+  },
+  "writer": "W077"
+ },
+ "P11": {
+  "build": "written-MED:42574061",
+  "change": "taxon",
+  "coin": true,
+  "epmc": "MED:42574061",
+  "first_public": "2026-08-01",
+  "kind": "negative",
+  "source": "pmid:42574061",
+  "stratum": "recent",
+  "title_keys": [
+   "title:stop codon reassignment to tryptophan in members of the bacterial phylum actinomycetota|parks"
+  ],
+  "versions": {
+   "cited_by_max": 3,
+   "ids": [
+    "doi:10.1099/mgen.0.001767",
+    "pmcid:PMC13462651",
+    "pmid:42574061"
+   ],
+   "title_keys": [
+    "title:stop codon reassignment to tryptophan in members of the bacterial phylum actinomycetota|parks"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-08-01",
+     "first_public": "2026-08-01",
+     "ids": [
+      "doi:10.1099/mgen.0.001767",
+      "pmid:42574061",
+      "pmcid:PMC13462651"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:stop codon reassignment to tryptophan in members of the bacterial phylum actinomycetota|parks"
+    }
+   ]
+  },
+  "writer": "W079"
+ },
+ "P12": {
+  "build": "written-MED:42392368",
+  "change": "direction",
+  "coin": true,
+  "epmc": "MED:42392368",
+  "first_public": "2026-07-02",
+  "kind": "negative",
+  "source": "pmid:42392368",
+  "stratum": "recent",
+  "title_keys": [
+   "title:genomic and biosynthetic landscape of high temperature daqu microbiome|cheng"
+  ],
+  "versions": {
+   "cited_by_max": 4,
+   "ids": [
+    "doi:10.1016/j.biortech.2026.135297",
+    "pmid:42392368"
+   ],
+   "title_keys": [
+    "title:genomic and biosynthetic landscape of high temperature daqu microbiome|cheng"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-07-02",
+     "first_public": "2026-07-02",
+     "ids": [
+      "doi:10.1016/j.biortech.2026.135297",
+      "pmid:42392368"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:genomic and biosynthetic landscape of high temperature daqu microbiome|cheng"
+    }
+   ]
+  },
+  "writer": "W075"
+ },
+ "P13": {
+  "build": "written-PPR:PPR27480",
+  "change": null,
+  "coin": false,
+  "epmc": "PPR:PPR27480",
+  "first_public": "2017-07-12",
+  "kind": "control",
+  "source": "ppr:PPR27480",
+  "stratum": "older",
+  "title_keys": [
+   "title:assembly of hundreds of microbial genomes from the cow rumen reveals novel microbial species encoding enzymes with roles in carbohydrate metabolism|stewart"
+  ],
+  "versions": {
+   "cited_by_max": 6,
+   "ids": [
+    "doi:10.1101/162578",
+    "ppr:PPR27480"
+   ],
+   "title_keys": [
+    "title:assembly of hundreds of microbial genomes from the cow rumen reveals novel microbial species encoding enzymes with roles in carbohydrate metabolism|stewart"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2017-07-12",
+     "first_public": "2017-07-12",
+     "ids": [
+      "doi:10.1101/162578",
+      "ppr:PPR27480"
+     ],
+     "kind": "preprint",
+     "posted": [
+      "2017-07-12",
+      "2017-07-13"
+     ],
+     "server": "biorxiv",
+     "title_key": "title:assembly of hundreds of microbial genomes from the cow rumen reveals novel microbial species encoding enzymes with roles in carbohydrate metabolism|stewart"
+    }
+   ]
+  },
+  "writer": "W090"
+ },
+ "P14": {
+  "build": "written-MED:41030460",
+  "change": "taxon",
+  "coin": false,
+  "epmc": "MED:41030460",
+  "first_public": "2025-09-25",
+  "kind": "negative",
+  "source": "pmid:41030460",
+  "stratum": "older",
+  "title_keys": [
+   "title:codon usage bias and genomic architecture of 79 psoriasis susceptibility genes implications for expression efficiency and therapeutic targeting|jiang"
+  ],
+  "versions": {
+   "cited_by_max": 2,
+   "ids": [
+    "doi:10.2147/ptt.s545695",
+    "pmcid:PMC12478602",
+    "pmid:41030460"
+   ],
+   "title_keys": [
+    "title:codon usage bias and genomic architecture of 79 psoriasis susceptibility genes implications for expression efficiency and therapeutic targeting|jiang"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2025-09-25",
+     "first_public": "2025-09-25",
+     "ids": [
+      "doi:10.2147/ptt.s545695",
+      "pmid:41030460",
+      "pmcid:PMC12478602"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:codon usage bias and genomic architecture of 79 psoriasis susceptibility genes implications for expression efficiency and therapeutic targeting|jiang"
+    }
+   ]
+  },
+  "writer": "W074"
+ },
+ "P15": {
+  "build": "written-MED:36547858",
+  "change": null,
+  "coin": true,
+  "epmc": "MED:36547858",
+  "first_public": "2022-12-22",
+  "kind": "control",
+  "source": "pmid:36547858",
+  "stratum": "older",
+  "title_keys": [
+   "title:revisiting the taxonomy of the genus rhodopirellula with the proposal for reclassification of the genus to rhodopirellula sensu stricto aporhodopirellula gen nov allorhodopirellula gen nov and neorhodopirellula gen nov|sreya"
+  ],
+  "versions": {
+   "cited_by_max": 6,
+   "ids": [
+    "doi:10.1007/s10482-022-01801-0",
+    "pmid:36547858"
+   ],
+   "title_keys": [
+    "title:revisiting the taxonomy of the genus rhodopirellula with the proposal for reclassification of the genus to rhodopirellula sensu stricto aporhodopirellula gen nov allorhodopirellula gen nov and neorhodopirellula gen nov|sreya"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2022-12-22",
+     "first_public": "2022-12-22",
+     "ids": [
+      "doi:10.1007/s10482-022-01801-0",
+      "pmid:36547858"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:revisiting the taxonomy of the genus rhodopirellula with the proposal for reclassification of the genus to rhodopirellula sensu stricto aporhodopirellula gen nov allorhodopirellula gen nov and neorhodopirellula gen nov|sreya"
+    }
+   ]
+  },
+  "writer": "W071"
+ },
+ "P16": {
+  "build": "real-226",
+  "entry": 226,
+  "kind": "real",
+  "stratum": null
+ },
+ "P17": {
+  "build": "written-PPR:PPR118322",
+  "change": "taxon",
+  "coin": false,
+  "epmc": "PPR:PPR118322",
+  "first_public": "2020-03-20",
+  "kind": "negative",
+  "source": "ppr:PPR118322",
+  "stratum": "older",
+  "title_keys": [
+   "title:identification and characterization of retro dnas a new type of retrotransposons originated from dna transposons in primate genomes|tang"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.1101/2020.03.19.999144",
+    "ppr:PPR118322"
+   ],
+   "title_keys": [
+    "title:identification and characterization of retro dnas a new type of retrotransposons originated from dna transposons in primate genomes|tang"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2020-03-20",
+     "first_public": "2020-03-20",
+     "ids": [
+      "doi:10.1101/2020.03.19.999144",
+      "ppr:PPR118322"
+     ],
+     "kind": "preprint",
+     "posted": [
+      "2020-03-20"
+     ],
+     "server": "biorxiv",
+     "title_key": "title:identification and characterization of retro dnas a new type of retrotransposons originated from dna transposons in primate genomes|tang"
+    }
+   ]
+  },
+  "writer": "W083"
+ },
+ "P18": {
+  "build": "real-121",
+  "entry": 121,
+  "kind": "real",
+  "stratum": null
+ },
+ "P19": {
+  "build": "real-18",
+  "entry": 18,
+  "kind": "real",
+  "stratum": null
+ },
+ "P20": {
+  "build": "real-300",
+  "entry": 300,
+  "kind": "real",
+  "stratum": null
+ },
+ "P21": {
+  "build": "written-MED:30385856",
+  "change": "taxon",
+  "coin": true,
+  "epmc": "MED:30385856",
+  "first_public": "2018-11-01",
+  "kind": "negative",
+  "source": "pmid:30385856",
+  "stratum": "older",
+  "title_keys": [
+   "title:genome scale analysis of perturbations in translation elongation based on a computational model|levin"
+  ],
+  "versions": {
+   "cited_by_max": 8,
+   "ids": [
+    "doi:10.1038/s41598-018-34496-3",
+    "pmcid:PMC6212587",
+    "pmid:30385856"
+   ],
+   "title_keys": [
+    "title:genome scale analysis of perturbations in translation elongation based on a computational model|levin"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2018-11-01",
+     "first_public": "2018-11-01",
+     "ids": [
+      "doi:10.1038/s41598-018-34496-3",
+      "pmid:30385856",
+      "pmcid:PMC6212587"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:genome scale analysis of perturbations in translation elongation based on a computational model|levin"
+    }
+   ]
+  },
+  "writer": "W067"
+ },
+ "P22": {
+  "build": "written-MED:43027155",
+  "change": null,
+  "coin": true,
+  "epmc": "MED:43027155",
+  "first_public": "2026-10-29",
+  "kind": "control",
+  "source": "pmid:43027155",
+  "stratum": "recent",
+  "title_keys": [
+   "title:genome wide analysis reveals copy number variation mediated adaptive evolution in chickens under diverse environmental and domestication pressures|song"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.3390/ani16213424",
+    "pmcid:PMC13762271",
+    "pmid:43027155"
+   ],
+   "title_keys": [
+    "title:genome wide analysis reveals copy number variation mediated adaptive evolution in chickens under diverse environmental and domestication pressures|song"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-10-29",
+     "first_public": "2026-10-29",
+     "ids": [
+      "doi:10.3390/ani16213424",
+      "pmid:43027155",
+      "pmcid:PMC13762271"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:genome wide analysis reveals copy number variation mediated adaptive evolution in chickens under diverse environmental and domestication pressures|song"
+    }
+   ]
+  },
+  "writer": "W081"
+ },
+ "P23": {
+  "build": "written-MED:37628688",
+  "change": null,
+  "coin": false,
+  "epmc": "MED:37628688",
+  "first_public": "2023-08-17",
+  "kind": "control",
+  "source": "pmid:37628688",
+  "stratum": "older",
+  "title_keys": [
+   "title:refinement of leishmania donovani genome annotations in the light of ribosome protected mrnas fragments ribo seq data|sánchezsalvador"
+  ],
+  "versions": {
+   "cited_by_max": 6,
+   "ids": [
+    "doi:10.3390/genes14081637",
+    "pmcid:PMC10454037",
+    "pmid:37628688"
+   ],
+   "title_keys": [
+    "title:refinement of leishmania donovani genome annotations in the light of ribosome protected mrnas fragments ribo seq data|sánchezsalvador"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2023-08-17",
+     "first_public": "2023-08-17",
+     "ids": [
+      "doi:10.3390/genes14081637",
+      "pmid:37628688",
+      "pmcid:PMC10454037"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:refinement of leishmania donovani genome annotations in the light of ribosome protected mrnas fragments ribo seq data|sánchezsalvador"
+    }
+   ]
+  },
+  "writer": "W072"
+ },
+ "P24": {
+  "build": "real-281",
+  "entry": 281,
+  "kind": "real",
+  "stratum": null
+ },
+ "P25": {
+  "build": "written-PPR:PPR1300419",
+  "change": "taxon",
+  "coin": true,
+  "epmc": "PPR:PPR1300419",
+  "first_public": "2026-08-18",
+  "kind": "negative",
+  "source": "ppr:PPR1300419",
+  "stratum": "recent",
+  "title_keys": [
+   "title:the ribosomal dna landscape in mammalian muscle during acute and chronic physiological stress|vaughan"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.64898/2026.08.13.744441",
+    "ppr:PPR1300419"
+   ],
+   "title_keys": [
+    "title:the ribosomal dna landscape in mammalian muscle during acute and chronic physiological stress|vaughan"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-08-18",
+     "first_public": "2026-08-18",
+     "ids": [
+      "doi:10.64898/2026.08.13.744441",
+      "ppr:PPR1300419"
+     ],
+     "kind": "preprint",
+     "posted": [
+      "2026-08-18"
+     ],
+     "server": "biorxiv",
+     "title_key": "title:the ribosomal dna landscape in mammalian muscle during acute and chronic physiological stress|vaughan"
+    }
+   ]
+  },
+  "writer": "W085"
+ },
+ "P26": {
+  "build": "real-181",
+  "entry": 181,
+  "kind": "real",
+  "stratum": null
+ },
+ "P27": {
+  "build": "written-MED:42842295",
+  "change": "direction",
+  "coin": false,
+  "epmc": "MED:42842295",
+  "first_public": "2026-10-01",
+  "kind": "negative",
+  "source": "pmid:42842295",
+  "stratum": "recent",
+  "title_keys": [
+   "title:association of microbial pathways predicted inferred using 16s and shotgun metagenome with faecal metabolite abundances|lin"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.1099/mgen.0.001855",
+    "pmid:42842295"
+   ],
+   "title_keys": [
+    "title:association of microbial pathways predicted inferred using 16s and shotgun metagenome with faecal metabolite abundances|lin"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-10-01",
+     "first_public": "2026-10-01",
+     "ids": [
+      "doi:10.1099/mgen.0.001855",
+      "pmid:42842295"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:association of microbial pathways predicted inferred using 16s and shotgun metagenome with faecal metabolite abundances|lin"
+    }
+   ]
+  },
+  "writer": "W080"
+ },
+ "P28": {
+  "build": "real-293",
+  "entry": 293,
+  "kind": "real",
+  "stratum": null
+ },
+ "P29": {
+  "build": "written-MED:43028045",
+  "change": null,
+  "coin": false,
+  "epmc": "MED:43028045",
+  "first_public": "2026-10-31",
+  "kind": "control",
+  "source": "pmid:43028045",
+  "stratum": "recent",
+  "title_keys": [
+   "title:global analysis of public cheese microbiomes reveals widespread bacterial taxa and geographic community structure|sadurski"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.3390/ijms27219798",
+    "pmcid:PMC13763182",
+    "pmid:43028045"
+   ],
+   "title_keys": [
+    "title:global analysis of public cheese microbiomes reveals widespread bacterial taxa and geographic community structure|sadurski"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-10-31",
+     "first_public": "2026-10-31",
+     "ids": [
+      "doi:10.3390/ijms27219798",
+      "pmid:43028045",
+      "pmcid:PMC13763182"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:global analysis of public cheese microbiomes reveals widespread bacterial taxa and geographic community structure|sadurski"
+    }
+   ]
+  },
+  "writer": "W082"
+ },
+ "P30": {
+  "build": "real-2",
+  "entry": 2,
+  "kind": "real",
+  "stratum": null
+ },
+ "P31": {
+  "build": "written-MED:38211536",
+  "change": null,
+  "coin": false,
+  "epmc": "MED:38211536",
+  "first_public": "2023-12-10",
+  "kind": "control",
+  "source": "pmid:38211536",
+  "stratum": "older",
+  "title_keys": [
+   "title:andean soil derived lignocellulolytic bacterial consortium as a source of novel taxa and putative plastic active enzymes|díazgarcía"
+  ],
+  "versions": {
+   "cited_by_max": 7,
+   "ids": [
+    "doi:10.1016/j.syapm.2023.126485",
+    "pmid:38211536"
+   ],
+   "title_keys": [
+    "title:andean soil derived lignocellulolytic bacterial consortium as a source of novel taxa and putative plastic active enzymes|díazgarcía"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2023-12-10",
+     "first_public": "2023-12-10",
+     "ids": [
+      "doi:10.1016/j.syapm.2023.126485",
+      "pmid:38211536"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:andean soil derived lignocellulolytic bacterial consortium as a source of novel taxa and putative plastic active enzymes|díazgarcía"
+    }
+   ]
+  },
+  "writer": "W073"
+ },
+ "P32": {
+  "build": "real-207",
+  "entry": 207,
+  "kind": "real",
+  "stratum": null
+ },
+ "P33": {
+  "build": "written-PPR:PPR1327368",
+  "change": null,
+  "coin": false,
+  "epmc": "PPR:PPR1327368",
+  "first_public": "2026-09-24",
+  "kind": "control",
+  "source": "ppr:PPR1327368",
+  "stratum": "recent",
+  "title_keys": [
+   "title:evolutionary history of aquaporin 10 pseudogenization in cetartiodactyla|nagai"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.64898/2026.09.20.752922",
+    "ppr:PPR1327368"
+   ],
+   "title_keys": [
+    "title:evolutionary history of aquaporin 10 pseudogenization in cetartiodactyla|nagai"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-09-24",
+     "first_public": "2026-09-24",
+     "ids": [
+      "doi:10.64898/2026.09.20.752922",
+      "ppr:PPR1327368"
+     ],
+     "kind": "preprint",
+     "posted": [
+      "2026-09-24"
+     ],
+     "server": "biorxiv",
+     "title_key": "title:evolutionary history of aquaporin 10 pseudogenization in cetartiodactyla|nagai"
+    }
+   ]
+  },
+  "writer": "W087"
+ },
+ "P34": {
+  "build": "real-1",
+  "entry": 1,
+  "kind": "real",
+  "stratum": null
+ },
+ "P35": {
+  "build": "real-54",
+  "entry": 54,
+  "kind": "real",
+  "stratum": null
+ },
+ "P36": {
+  "build": "written-PPR:PPR74968",
+  "change": "direction",
+  "coin": true,
+  "epmc": "PPR:PPR74968",
+  "first_public": "2019-04-01",
+  "kind": "negative",
+  "source": "ppr:PPR74968",
+  "stratum": "older",
+  "title_keys": [
+   "title:characterization of line 1 transposons in a human genome at allelic resolution|yang"
+  ],
+  "versions": {
+   "cited_by_max": 6,
+   "ids": [
+    "doi:10.1101/594200",
+    "ppr:PPR74968"
+   ],
+   "title_keys": [
+    "title:characterization of line 1 transposons in a human genome at allelic resolution|yang"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2019-04-01",
+     "first_public": "2019-04-01",
+     "ids": [
+      "doi:10.1101/594200",
+      "ppr:PPR74968"
+     ],
+     "kind": "preprint",
+     "posted": [
+      "2019-04-01"
+     ],
+     "server": "biorxiv",
+     "title_key": "title:characterization of line 1 transposons in a human genome at allelic resolution|yang"
+    }
+   ]
+  },
+  "writer": "W091"
+ },
+ "P37": {
+  "build": "written-PPR:PPR153772",
+  "change": null,
+  "coin": false,
+  "epmc": "PPR:PPR153772",
+  "first_public": "2020-04-23",
+  "kind": "control",
+  "source": "ppr:PPR153772",
+  "stratum": "older",
+  "title_keys": [
+   "title:contribution evenness a functional redundancy metric sensitive to trait stability in microbial communities|royalty"
+  ],
+  "versions": {
+   "cited_by_max": 8,
+   "ids": [
+    "doi:10.1101/2020.04.22.054593",
+    "ppr:PPR153772"
+   ],
+   "title_keys": [
+    "title:contribution evenness a functional redundancy metric sensitive to trait stability in microbial communities|royalty"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2020-04-23",
+     "first_public": "2020-04-23",
+     "ids": [
+      "doi:10.1101/2020.04.22.054593",
+      "ppr:PPR153772"
+     ],
+     "kind": "preprint",
+     "posted": [
+      "2020-04-23",
+      "2021-02-15",
+      "2021-08-01",
+      "2021-09-07"
+     ],
+     "server": "biorxiv",
+     "title_key": "title:contribution evenness a functional redundancy metric sensitive to trait stability in microbial communities|royalty"
+    }
+   ]
+  },
+  "writer": "W089"
+ },
+ "P38": {
+  "build": "written-PPR:PPR1296048",
+  "change": null,
+  "coin": true,
+  "epmc": "PPR:PPR1296048",
+  "first_public": "2026-08-11",
+  "kind": "control",
+  "source": "ppr:PPR1296048",
+  "stratum": "recent",
+  "title_keys": [
+   "title:comparative genomics of three bangladeshi rhizobia strains reveals species specific genomic variations and functional traits|khan"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.21203/rs.3.rs-10571885/v1",
+    "ppr:PPR1296048"
+   ],
+   "title_keys": [
+    "title:comparative genomics of three bangladeshi rhizobia strains reveals species specific genomic variations and functional traits|khan"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-08-11",
+     "first_public": "2026-08-11",
+     "ids": [
+      "doi:10.21203/rs.3.rs-10571885/v1",
+      "ppr:PPR1296048"
+     ],
+     "kind": "preprint",
+     "posted": [],
+     "server": null,
+     "title_key": "title:comparative genomics of three bangladeshi rhizobia strains reveals species specific genomic variations and functional traits|khan"
+    }
+   ]
+  },
+  "writer": "W092"
+ },
+ "P39": {
+  "build": "written-MED:42537216",
+  "change": null,
+  "coin": false,
+  "epmc": "MED:42537216",
+  "first_public": "2026-07-31",
+  "kind": "control",
+  "source": "pmid:42537216",
+  "stratum": "recent",
+  "title_keys": [
+   "title:rapid sequential touches complicate whisking phase analysis in mouse active touch|xu"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.1152/jn.00211.2026",
+    "pmid:42537216"
+   ],
+   "title_keys": [
+    "title:rapid sequential touches complicate whisking phase analysis in mouse active touch|xu"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-07-31",
+     "first_public": "2026-07-31",
+     "ids": [
+      "doi:10.1152/jn.00211.2026",
+      "pmid:42537216"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:rapid sequential touches complicate whisking phase analysis in mouse active touch|xu"
+    }
+   ]
+  },
+  "writer": "W078"
+ },
+ "P40": {
+  "build": "written-PPR:PPR1307624",
+  "change": null,
+  "coin": false,
+  "epmc": "PPR:PPR1307624",
+  "first_public": "2026-08-28",
+  "kind": "control",
+  "source": "ppr:PPR1307624",
+  "stratum": "recent",
+  "title_keys": [
+   "title:integrative genome and transcriptome mining identifies a diverse repertoire of cyclooxygenase prostaglandin endoperoxide synthase like candidates in porifera|scibelli"
+  ],
+  "versions": {
+   "cited_by_max": 2,
+   "ids": [
+    "doi:10.21203/rs.3.rs-10829400/v1",
+    "ppr:PPR1307624"
+   ],
+   "title_keys": [
+    "title:integrative genome and transcriptome mining identifies a diverse repertoire of cyclooxygenase prostaglandin endoperoxide synthase like candidates in porifera|scibelli"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-08-28",
+     "first_public": "2026-08-28",
+     "ids": [
+      "doi:10.21203/rs.3.rs-10829400/v1",
+      "ppr:PPR1307624"
+     ],
+     "kind": "preprint",
+     "posted": [],
+     "server": null,
+     "title_key": "title:integrative genome and transcriptome mining identifies a diverse repertoire of cyclooxygenase prostaglandin endoperoxide synthase like candidates in porifera|scibelli"
+    }
+   ]
+  },
+  "writer": "W086"
+ },
+ "X01": {
+  "build": "written-MED:34663449",
+  "change": null,
+  "coin": false,
+  "epmc": "MED:34663449",
+  "first_public": "2021-10-18",
+  "kind": "practice",
+  "source": "pmid:34663449",
+  "stratum": "older",
+  "title_keys": [
+   "title:differential enrichment of h3k9me3 at annotated satellite dna repeats in human cell lines and during fetal development in mouse|vojvoda"
+  ],
+  "versions": {
+   "cited_by_max": 8,
+   "ids": [
+    "doi:10.1186/s13072-021-00423-6",
+    "pmcid:PMC8524813",
+    "pmid:34663449"
+   ],
+   "title_keys": [
+    "title:differential enrichment of h3k9me3 at annotated satellite dna repeats in human cell lines and during fetal development in mouse|vojvoda"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2021-10-18",
+     "first_public": "2021-10-18",
+     "ids": [
+      "doi:10.1186/s13072-021-00423-6",
+      "pmid:34663449",
+      "pmcid:PMC8524813"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:differential enrichment of h3k9me3 at annotated satellite dna repeats in human cell lines and during fetal development in mouse|vojvoda"
+    }
+   ]
+  },
+  "writer": "W017"
+ },
+ "X02": {
+  "build": "written-MED:42859265",
+  "change": null,
+  "coin": false,
+  "epmc": "MED:42859265",
+  "first_public": "2026-10-10",
+  "kind": "practice",
+  "source": "pmid:42859265",
+  "stratum": "recent",
+  "title_keys": [
+   "title:orthology aware reanalysis of replicated public transcriptomes identifies shared and context dependent low temperature responses in teleost fishes|huo"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.1007/s10126-026-10716-0",
+    "pmid:42859265"
+   ],
+   "title_keys": [
+    "title:orthology aware reanalysis of replicated public transcriptomes identifies shared and context dependent low temperature responses in teleost fishes|huo"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-10-10",
+     "first_public": "2026-10-10",
+     "ids": [
+      "doi:10.1007/s10126-026-10716-0",
+      "pmid:42859265"
+     ],
+     "kind": "journal",
+     "posted": [],
+     "server": null,
+     "title_key": "title:orthology aware reanalysis of replicated public transcriptomes identifies shared and context dependent low temperature responses in teleost fishes|huo"
+    }
+   ]
+  },
+  "writer": "W012"
+ },
+ "X03": {
+  "build": "written-PPR:PPR1282775",
+  "change": null,
+  "coin": true,
+  "epmc": "PPR:PPR1282775",
+  "first_public": "2026-07-21",
+  "kind": "practice",
+  "source": "ppr:PPR1282775",
+  "stratum": "recent",
+  "title_keys": [
+   "title:assembly and comparative analysis of the complete mitogenome of nephelium lappaceum insights into structure phylogenetic implications and rna editing|feng"
+  ],
+  "versions": {
+   "cited_by_max": 0,
+   "ids": [
+    "doi:10.21203/rs.3.rs-10234115/v1",
+    "ppr:PPR1282775"
+   ],
+   "title_keys": [
+    "title:assembly and comparative analysis of the complete mitogenome of nephelium lappaceum insights into structure phylogenetic implications and rna editing|feng"
+   ],
+   "versions": [
+    {
+     "epmc_date": "2026-07-21",
+     "first_public": "2026-07-21",
+     "ids": [
+      "doi:10.21203/rs.3.rs-10234115/v1",
+      "ppr:PPR1282775"
+     ],
+     "kind": "preprint",
+     "posted": [],
+     "server": null,
+     "title_key": "title:assembly and comparative analysis of the complete mitogenome of nephelium lappaceum insights into structure phylogenetic implications and rna editing|feng"
+    }
+   ]
+  },
+  "writer": "W002"
+ }
+}

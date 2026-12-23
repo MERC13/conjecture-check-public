@@ -1,0 +1,81 @@
+{
+ "claim": "Mitochondria in certain agathidine parasitoid wasps may decode CU on its own as a complete threonine codon, keeping genes with single-base deletions in frame.",
+ "data_inputs": [
+  "PRJNA1171891",
+  "PRJNA1254093",
+  "PRJNA1513666",
+  "PRJNA814466",
+  "ERP146205",
+  "ERP169487"
+ ],
+ "key_numbers": [
+  "160 of 180 agathidine deletions (89%) lay within two codons of in-frame CU, versus 40 of 190 simulated random ones (21%); deletions are non-independent.",
+  "Where 90% or more of other insects share a residue, all 23 deletions after U (11 positions) match threonine, none serine; residues only inferred."
+ ],
+ "lineage": null,
+ "methods": [
+  "Protein-profile alignment to locate each deletion",
+  "Random deletions in intact sequences as baseline"
+ ],
+ "nonce": "bf633c57e1eea8abc4847063ec5a5960",
+ "organisms": [
+  "agathidine parasitoid wasps",
+  "Liragathis javana",
+  "Agathis",
+  "Alabagrus"
+ ],
+ "references": [
+  {
+   "id": "doi:10.3897/zookeys.1110.85491"
+  },
+  {
+   "id": "doi:10.1111/j.1755-0998.2011.03016.x"
+  },
+  {
+   "id": "doi:10.3897/jhr.26.2527"
+  },
+  {
+   "id": "doi:10.1038/s41467-025-61016-5"
+  },
+  {
+   "id": "doi:10.1128/jb.171.7.3824-3830.1989"
+  },
+  {
+   "id": "doi:10.1128/mmbr.00010-08"
+  },
+  {
+   "id": "doi:10.1111/j.1755-0998.2012.03143.x"
+  },
+  {
+   "id": "doi:10.1006/jmbi.1996.0117"
+  },
+  {
+   "id": "doi:10.1126/science.1180674"
+  },
+  {
+   "id": "doi:10.1038/s41467-022-35684-6"
+  },
+  {
+   "id": "doi:10.1186/s12862-022-01983-1"
+  },
+  {
+   "id": "doi:10.1016/0092-8674(79)90225-3"
+  },
+  {
+   "id": "doi:10.1093/molbev/msac191"
+  },
+  {
+   "id": "doi:10.1007/s00239-006-0284-7"
+  },
+  {
+   "id": "doi:10.1109/tit.1984.1056931"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "89% of deletions near in-frame CU versus 21% of simulated random deletions",
+  "entity": "CU dinucleotide (probably ACU shortened by deletion)",
+  "phenomenon": "CU decoded as a complete two-base codon specifying threonine",
+  "secondary": [],
+  "taxon": "agathidine parasitoid wasps"
+ }
+}

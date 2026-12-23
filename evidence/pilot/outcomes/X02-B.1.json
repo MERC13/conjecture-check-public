@@ -1,0 +1,56 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "taxon",
+  "work": "doi:10.1038/srep28952"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.1038/srep28952"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "not_supported",
+  "quote_index": 3,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.1038/srep28952"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 13,
+  "slot": "taxon",
+  "work": "doi:10.1007/s10126-026-10716-0"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 13,
+  "slot": "entity",
+  "work": "doi:10.1007/s10126-026-10716-0"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 3,
+  "rating_index": 13,
+  "slot": "phenomenon",
+  "work": "doi:10.1007/s10126-026-10716-0"
+ }
+]

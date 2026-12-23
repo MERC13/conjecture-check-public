@@ -1,0 +1,110 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "taxon",
+  "work": "doi:10.1371/journal.pone.0235984"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "entity",
+  "work": "doi:10.1371/journal.pone.0235984"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "phenomenon",
+  "work": "doi:10.1371/journal.pone.0235984"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 2,
+  "slot": "taxon",
+  "work": "doi:10.1371/journal.pone.0235984"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 2,
+  "slot": "entity",
+  "work": "doi:10.1371/journal.pone.0235984"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 2,
+  "slot": "phenomenon",
+  "work": "doi:10.1371/journal.pone.0235984"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "not_supported",
+  "quote_index": 3,
+  "rating_index": 2,
+  "slot": "entity",
+  "work": "doi:10.1371/journal.pone.0235984"
+ },
+ {
+  "credited": false,
+  "id": "q8",
+  "outcome": "verified",
+  "quote_index": 3,
+  "rating_index": 2,
+  "slot": "phenomenon",
+  "work": "doi:10.1371/journal.pone.0235984"
+ },
+ {
+  "credited": false,
+  "id": "q9",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "taxon",
+  "work": "doi:10.1093/oxfordjournals.jhered.a023088"
+ },
+ {
+  "credited": false,
+  "id": "q10",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "entity",
+  "work": "doi:10.1093/oxfordjournals.jhered.a023088"
+ },
+ {
+  "credited": false,
+  "id": "q11",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 15,
+  "slot": "entity",
+  "work": "doi:10.1093/oxfordjournals.jhered.a023088"
+ },
+ {
+  "credited": false,
+  "id": "q12",
+  "outcome": "unverified",
+  "quote_index": 2,
+  "rating_index": 15,
+  "slot": "phenomenon",
+  "work": "doi:10.1093/oxfordjournals.jhered.a023088"
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "claim": "In one Polyangiaceae clade of myxobacteria the leucine codon UUA may act as an additional stop codon, terminating some core genes and the tmRNA tag.",
+ "data_inputs": [
+  "MSV000079053",
+  "PXD001860"
+ ],
+ "key_numbers": [
+  "In six clade genomes homologs stopped at 89% of scored UUAs, against 0.4% across 24 relatives outside the clade.",
+  "Tag frames detected in 15 of 18 clade genomes all end at UUA, versus none of 390 relatives' tags; tags likely share one origin."
+ ],
+ "lineage": null,
+ "methods": [
+  "Screen for UUA enrichment near gene ends",
+  "DIAMOND blastp alignment of UUA genes to homologs",
+  "Indel counts beyond gene ends in genome pairs"
+ ],
+ "nonce": "df591756e04ee6d9a5b8e81f8e91e1b7",
+ "organisms": [
+  "Polyangiaceae clade",
+  "JADLFU01",
+  "JANWXX01",
+  "JAXLYQ01",
+  "NOSO6"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1371/journal.pgen.1011901"
+  },
+  {
+   "id": "doi:10.1073/pnas.2610659123"
+  },
+  {
+   "id": "doi:10.64898/2026.12.01.769425"
+  },
+  {
+   "id": "doi:10.7554/elife.71402"
+  },
+  {
+   "id": "doi:10.1038/35001115"
+  },
+  {
+   "id": "doi:10.1073/pnas.88.6.2461"
+  },
+  {
+   "id": "doi:10.1073/pnas.95.14.8165"
+  },
+  {
+   "id": "doi:10.1093/gbe/evz210"
+  },
+  {
+   "id": "doi:10.1128/jb.175.7.1995-2005.1993"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "89% of scored UUAs at homolog ends, matching 86-96% for standard stops",
+  "entity": "leucine codon UUA",
+  "phenomenon": "UUA is read as a termination signal rather than leucine",
+  "secondary": [],
+  "taxon": "Polyangiaceae clade"
+ },
+ "references_removed": 1
+}

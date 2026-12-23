@@ -1,0 +1,82 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "In Danio rerio, uneven synonymous codon use in orthologs of 79 psoriasis-susceptibility genes may stem about 71% from natural selection and 29% from mutation pressure.",
+ "slots": {
+  "taxon": "Danio rerio",
+  "entity": "coding sequences of orthologs of 79 psoriasis-susceptibility genes",
+  "phenomenon": "synonymous codon choice shaped mostly by natural selection, less by mutation pressure",
+  "direction_or_number": "71% of codon usage bias from selection, more than 29% from mutation",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Danio rerio"
+ ],
+ "methods": [
+  "Regressing first-two-position GC on third-position GC",
+  "Counting effective number of codons per gene",
+  "Scoring relative synonymous codon usage per codon"
+ ],
+ "key_numbers": [
+  "Roughly 71% of zebrafish ortholog codon usage bias was assigned to selection and 29% to mutation, from a 0.29 neutrality slope.",
+  "The zebrafish sequences averaged 53% GC and 61% third-position GC; mean effective codon number was 46, yet seven of 79 genes fell below 30."
+ ],
+ "data_inputs": [
+  "PRJNA1435103",
+  "PRJNA1425107",
+  "PRJNA1525740",
+  "PRJNA1427577",
+  "PRJNA1441133"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1038/ng.313",
+   "title": "Deletion of the late cornified envelope LCE3B and LCE3C genes as a susceptibility factor for psoriasis."
+  },
+  {
+   "id": "doi:10.1371/journal.pbio.1001855",
+   "title": "Tnfa signaling through tnfr2 protects skin against oxidative stress-induced inflammation."
+  },
+  {
+   "id": "doi:10.1038/nature12111",
+   "title": "The zebrafish reference genome sequence and its relationship to the human genome."
+  },
+  {
+   "id": "doi:10.1093/nar/gkad903",
+   "title": "GenBank 2024 Update."
+  },
+  {
+   "id": "doi:10.1093/molbev/mss201",
+   "title": "An improved implementation of effective number of codons (nc)."
+  },
+  {
+   "id": "doi:10.1093/oxfordjournals.molbev.a004201",
+   "title": "Accounting for background nucleotide composition when measuring codon usage bias."
+  },
+  {
+   "id": "doi:10.1093/nar/gkf565",
+   "title": "Use and misuse of correspondence analysis in codon usage studies."
+  },
+  {
+   "id": "doi:10.1093/molbev/mst128",
+   "title": "Translational selection frequently overcomes genetic drift in shaping synonymous codon usage patterns in vertebrates."
+  },
+  {
+   "id": "doi:10.15252/embj.201694699",
+   "title": "Codon identity regulates mRNA stability and translation efficiency during the maternal-to-zygotic transition."
+  },
+  {
+   "id": "doi:10.1093/genetics/159.3.1191",
+   "title": "Codon usage bias covaries with expression breadth and the rate of synonymous evolution in humans, but this is not evidence for selection."
+  },
+  {
+   "id": "doi:10.1146/annurev-genom-082908-150001",
+   "title": "Biased gene conversion and the evolution of mammalian genomic landscapes."
+  },
+  {
+   "id": "doi:10.1073/pnas.0404957101",
+   "title": "Tissue-specific codon usage and the expression of human genes."
+  }
+ ],
+ "nonce": "dd8a8241f80f8504d3a807e8a526e709",
+ "references_removed": 3
+}}

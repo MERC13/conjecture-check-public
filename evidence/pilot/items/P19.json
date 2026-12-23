@@ -1,0 +1,73 @@
+{
+ "claim": "A sesame L1 retrotransposon may reverse-transcribe a wide variety of host mRNAs and place most resulting copies at a single 18S ribosomal DNA site.",
+ "data_inputs": [
+  "PRJDB38168",
+  "PRJDB38170",
+  "PRJDB38171",
+  "PRJEB8078",
+  "PRJNA1052446",
+  "PRJNA315474"
+ ],
+ "key_numbers": [
+  "Among insertions found by the site-anchored search, 150 were host-gene copies in sense orientation, coming from 150 distinct genes.",
+  "A position-blind search of 560 runs placed 140 rare spliced gene copies at the site and 11 elsewhere; some were mapped by hand."
+ ],
+ "lineage": null,
+ "methods": [
+  "Junction search for insertions at 18S site",
+  "Exon-junction test in carriers and noncarriers"
+ ],
+ "nonce": "3e51013817f745877a131d969399426f",
+ "organisms": [
+  "Sesamum indicum"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1093/molbev/mss147"
+  },
+  {
+   "id": "doi:10.1038/srep24755"
+  },
+  {
+   "id": "doi:10.1093/molbev/msae025"
+  },
+  {
+   "id": "doi:10.1159/000511119"
+  },
+  {
+   "id": "doi:10.1093/molbev/msg235"
+  },
+  {
+   "id": "doi:10.1038/s41586-025-09290-7"
+  },
+  {
+   "id": "doi:10.1038/s41588-019-0562-0"
+  },
+  {
+   "id": "doi:10.3389/fpls.2023.1131975"
+  },
+  {
+   "id": "doi:10.1073/pnas.2206025119"
+  },
+  {
+   "id": "doi:10.1038/s41467-019-12379-z"
+  },
+  {
+   "id": "doi:10.1073/pnas.2221613120"
+  },
+  {
+   "id": "doi:10.1371/journal.pgen.1011136"
+  },
+  {
+   "id": "doi:10.1093/plcell/koab020"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "rare spliced gene copies: 140 at the site versus 11 elsewhere",
+  "entity": "sesame L1 retrotransposon",
+  "phenomenon": "Diverse host mRNAs reverse-transcribed and mostly inserted at one 18S site",
+  "secondary": [],
+  "taxon": "sesame"
+ },
+ "references_removed": 1
+}

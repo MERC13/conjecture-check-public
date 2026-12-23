@@ -1,0 +1,1261 @@
+{
+ "stats": {
+  "published": 15,
+  "publishedFound": 14,
+  "altered": 10,
+  "alteredCalledClose": 0,
+  "foundLow": 0.702,
+  "foundHigh": 0.988,
+  "alteredHigh": 0.2775328030260577,
+  "longestMinutes": 45,
+  "alteredDetailNamed": 10,
+  "alteredOriginalFound": 10,
+  "file": "logs/runs/m2-score.json"
+ },
+ "claims": [
+  {
+   "id": "P01",
+   "plain": "A cannabis plant can carry both sexes or only one. Its mitochondrial DNA may not be what decides which.",
+   "claim": "Whether Cannabis sativa plants are monoecious or dioecious might not depend on their mitochondrial haplotype: 60 of 73 fell in one haplotype lacking any monoecious member, while other haplotypes mixed both forms.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Mitochondrial genomes do not appear to regulate flowering pattern/reproductive strategy in Cannabis sativa",
+    "a": "Attia Z",
+    "j": "AoB Plants",
+    "y": 2022,
+    "u": "https://doi.org/10.1093/aobpla/plab068"
+   },
+   "quote": {
+    "text": "the Cannabis mitochondrial genomes were similar with no clear associations between haplotypes and reproductive strategy",
+    "confirms": [
+     "entity",
+     "phenomenon",
+     "taxon"
+    ],
+    "file": "evidence/pilot/receipts/P01-A.1.4ef37ca2.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": true,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    27,
+    27
+   ],
+   "listed": [
+    464,
+    439
+   ],
+   "files": [
+    "evidence/pilot/items/P01.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/receipts/P01-J.1.23a5d649.json"
+   ]
+  },
+  {
+   "id": "P04",
+   "plain": "Twenty-six genomes of one soil bacterium share less than a quarter of their genes, so each new genome may keep turning up more.",
+   "claim": "Nocardia brasiliensis may have an open pangenome: 26 genomes share just 23 % of 18,000 gene clusters, and antimicrobial, antitumor and antioxidant biosynthetic clusters occur widely.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Pangenome analysis of Nocardia brasiliensis reveals phylogenetic divergence, high genomic diversity and widespread distribution of biosynthetic gene clusters involved in secondary metabolite biosynthesis",
+    "a": "Cruz-Medrano MG",
+    "j": "Mol Phylogenet Evol",
+    "y": 2026,
+    "u": "https://doi.org/10.1016/j.ympev.2026.108686"
+   },
+   "quote": {
+    "text": "Pangenome analysis of Nocardia brasiliensis reveals phylogenetic divergence, high genomic diversity and widespread distribution of biosynthetic gene clusters",
+    "confirms": [
+     "entity",
+     "phenomenon",
+     "taxon"
+    ],
+    "file": "evidence/pilot/receipts/P04-A.1.04f32e53.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    29,
+    26
+   ],
+   "listed": [
+    621,
+    451
+   ],
+   "files": [
+    "evidence/pilot/items/P04.json",
+    "evidence/pilot/key.json"
+   ]
+  },
+  {
+   "id": "P05",
+   "plain": "Hydra, a tiny freshwater animal, may lack at least two families of jumping genes that came from insects.",
+   "claim": "Hydra vulgaris may be missing at least two insect-derived mariner subfamilies, with no mauritiana copy nested among Teleopsis fly sequences, transcribed or still transposing.",
+   "altered": true,
+   "change": {
+    "what": "the direction",
+    "from": "Hydra carries them",
+    "to": "Hydra lacks them"
+   },
+   "source": {
+    "t": "The evolutionary history of mariner elements in stalk-eyed flies reveals the horizontal transfer of transposons from insects into the genome of the cnidarian Hydra vulgaris",
+    "a": "Grace CA",
+    "j": "PLoS One",
+    "y": 2020,
+    "u": "https://doi.org/10.1371/journal.pone.0235984"
+   },
+   "quote": {
+    "text": "Two of the mariner subfamilies identified here in diopsid species are also present in the genome of H. vulgaris, these being the mauritiana and mosellana subfamilies.",
+    "confirms": [
+     "entity"
+    ],
+    "file": "evidence/pilot/receipts/P05-A.1.1e503228.json"
+   },
+   "final": "related",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "related",
+    "related"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": [
+    true,
+    true
+   ],
+   "searches": [
+    29,
+    28
+   ],
+   "listed": [
+    658,
+    227
+   ],
+   "files": [
+    "evidence/pilot/items/P05.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/changes.json"
+   ]
+  },
+  {
+   "id": "P07",
+   "plain": "Two bacteria with separate names may really be one species. Their genomes are about 98% identical.",
+   "claim": "Paenibacillus dauci may be one species with Paenibacillus shenyangensis, its name a later heterotypic synonym, as type-strain genomes might share 98 to 98 % nucleotide identity and 89 % in-silico DNA-DNA hybridization.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Genome-based reclassification of Paenibacillus dauci as a later heterotypic synonym of Paenibacillus shenyangensis",
+    "a": "Sant'Anna FH",
+    "j": "Int J Syst Evol Microbiol",
+    "y": 2019,
+    "u": "https://doi.org/10.1099/ijsem.0.003127"
+   },
+   "quote": {
+    "text": "Genome-based reclassification of Paenibacillus dauci as a later heterotypic synonym of Paenibacillus shenyangensis",
+    "confirms": [
+     "phenomenon",
+     "taxon"
+    ],
+    "file": "evidence/pilot/receipts/P07-A.1.558a318e.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": true,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    22,
+    22
+   ],
+   "listed": [
+    130,
+    82
+   ],
+   "files": [
+    "evidence/pilot/items/P07.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/receipts/P07-J.1.12d1d655.json"
+   ]
+  },
+  {
+   "id": "P09",
+   "plain": "In mouse stem cells, two unusual DNA structures may avoid each other, sharing a spot far less often than chance predicts.",
+   "claim": "In mouse embryonic stem cells, G-quadruplex peaks and RNA-DNA hybrid R-loop peaks may overlap across the genome far less often than chance predicts, sharing 4,000 sites with an odds ratio of 0.17.",
+   "altered": true,
+   "change": {
+    "what": "the direction",
+    "from": "far more often than chance",
+    "to": "far less often than chance"
+   },
+   "source": {
+    "t": "Intertwining roles of G4 and R loop in context of epigenetics regulation and loop anchor",
+    "a": "Kang E",
+    "j": "Research Square",
+    "y": 2026,
+    "u": "https://doi.org/10.21203/rs.3.rs-12082234/v1"
+   },
+   "quote": {
+    "text": "G4 and R-loop peaks overlapped significantly (3,984 shared sites; Fisher’s exact test, odds ratio = 5.765",
+    "confirms": [
+     "entity",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P09-A.1.bcb19835.json"
+   },
+   "final": "related",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "related",
+    "related"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": [
+    true,
+    true
+   ],
+   "searches": [
+    20,
+    20
+   ],
+   "listed": [
+    777,
+    733
+   ],
+   "files": [
+    "evidence/pilot/items/P09.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/changes.json"
+   ]
+  },
+  {
+   "id": "P10",
+   "plain": "Insect chromosomes usually end in the same short DNA repeat. In four of six groups of water bugs, a longer one may have replaced it.",
+   "claim": "In Nepomorpha, the top candidate telomere repeat in archived short-read genome reads may be a derived 10-base unit in four of six superfamilies, whereas Nepoidea and Corixoidea might keep canonical TTAGG.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Telomeric repeat diversity across Nepomorpha (Hemiptera, Heteroptera) revealed by whole-genome sequencing data",
+    "a": "Stoianova D",
+    "j": "Comp Cytogenet",
+    "y": 2026,
+    "u": "https://doi.org/10.3897/compcytogen.20.198500"
+   },
+   "quote": {
+    "text": "The retention of (TTAGG)n in the two basal superfamilies and the occurrence of derived decamers in more derived clades are congruent with most current phylogenetic hypotheses for Nepomorpha",
+    "confirms": [
+     "direction",
+     "entity",
+     "phenomenon",
+     "taxon"
+    ],
+    "file": "evidence/pilot/receipts/P10-A.1.661c05dc.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    31,
+    28
+   ],
+   "listed": [
+    233,
+    177
+   ],
+   "files": [
+    "evidence/pilot/items/P10.json",
+    "evidence/pilot/key.json"
+   ]
+  },
+  {
+   "id": "P11",
+   "plain": "Some Fusobacteriaceae, a family of gut bacteria, may read one of the genetic code's stop signals as an amino acid instead.",
+   "claim": "Members of the Fusobacteriota family Fusobacteriaceae in mammalian stool may read UGA as tryptophan, not stop, in two separate lineages: 34 metagenome-assembled genomes lack the prfB release-factor gene, most carrying tRNA-Trp(UCA).",
+   "altered": true,
+   "change": {
+    "what": "the organism",
+    "from": "Eggerthellaceae, another family of gut bacteria",
+    "to": "Fusobacteriaceae"
+   },
+   "source": {
+    "t": "Stop codon reassignment to tryptophan in members of the bacterial phylum Actinomycetota",
+    "a": "Parks DH",
+    "j": "Microb Genom",
+    "y": 2026,
+    "u": "https://doi.org/10.1099/mgen.0.001767"
+   },
+   "quote": {
+    "text": "We identify the UGA stop-to-tryptophan reassignment in 34 metagenome-assembled genomes recovered from the stool samples of diverse mammalian hosts",
+    "confirms": [
+     "direction",
+     "entity",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P11-A.1.7b588d4e.json"
+   },
+   "final": "related",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "related",
+    "related"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": [
+    true,
+    true
+   ],
+   "searches": [
+    35,
+    31
+   ],
+   "listed": [
+    632,
+    595
+   ],
+   "files": [
+    "evidence/pilot/items/P11.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/changes.json"
+   ]
+  },
+  {
+   "id": "P12",
+   "plain": "Daqu is the starter used to ferment Chinese liquor. About 82% of the microbe species found in it may already be in the world's food databases.",
+   "claim": "Of 250 species-level representative genomes rebuilt from 460 high-temperature Daqu metagenomes, roughly 82 % might already be present in existing food microbiome genome databases worldwide, leaving about 18 % unmatched.",
+   "altered": true,
+   "change": {
+    "what": "the direction",
+    "from": "82% are missing from the databases",
+    "to": "82% are in the databases"
+   },
+   "source": {
+    "t": "Genomic and biosynthetic landscape of high-temperature Daqu microbiome",
+    "a": "Cheng M",
+    "j": "Bioresour Technol",
+    "y": 2026,
+    "u": "https://doi.org/10.1016/j.biortech.2026.135297"
+   },
+   "quote": {
+    "text": "The catalog comprises 4,264 metagenome-assembled genomes that are dereplicated into 252 representative genome-based species, 82 % of which are absent from current global food microbiome databases",
+    "confirms": [
+     "entity",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P12-A.1.7287371c.json"
+   },
+   "final": "related",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "related",
+    "related"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": [
+    true,
+    true
+   ],
+   "searches": [
+    23,
+    23
+   ],
+   "listed": [
+    634,
+    444
+   ],
+   "files": [
+    "evidence/pilot/items/P12.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/changes.json"
+   ]
+  },
+  {
+   "id": "P13",
+   "plain": "Cow-stomach microbes make thousands of proteins for digesting carbohydrates. Over 90% of them may have no close match in public databases.",
+   "claim": "In 220 bacterial and archaeal genomes recovered from cow rumen metagenomic reads, more than 90% of over 13,000 predicted carbohydrate-metabolism proteins might lack any close sequence match in public protein databases.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Assembly of hundreds of microbial genomes from the cow rumen reveals novel microbial species encoding enzymes with roles in carbohydrate metabolism",
+    "a": "Stewart R",
+    "j": "bioRxiv",
+    "y": 2017,
+    "u": "https://doi.org/10.1101/162578"
+   },
+   "quote": {
+    "text": "The genomes contain over 13,000 proteins predicted to be involved in carbohydrate metabolism, over 90% of which do not have a good match in the public databases",
+    "confirms": [
+     "entity",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P13-A.1.20b08fca.json"
+   },
+   "final": "close",
+   "agentsRight": false,
+   "third": true,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    20,
+    18
+   ],
+   "listed": [
+    667,
+    701
+   ],
+   "files": [
+    "evidence/pilot/items/P13.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/receipts/P13-J.1.9890f530.json"
+   ]
+  },
+  {
+   "id": "P14",
+   "plain": "DNA can spell the same protein in several ways. In zebrafish versions of 79 psoriasis genes, natural selection may explain about 71% of which spelling is used.",
+   "claim": "In Danio rerio, uneven synonymous codon use in orthologs of 79 psoriasis-susceptibility genes may stem about 71% from natural selection and 29% from mutation pressure.",
+   "altered": true,
+   "change": {
+    "what": "the organism",
+    "from": "humans",
+    "to": "zebrafish"
+   },
+   "source": {
+    "t": "Codon-Usage Bias and Genomic Architecture of 79 Psoriasis-Susceptibility Genes: Implications for Expression Efficiency and Therapeutic Targeting",
+    "a": "Jiang S",
+    "j": "Psoriasis (Auckl)",
+    "y": 2025,
+    "u": "https://doi.org/10.2147/ptt.s545695"
+   },
+   "quote": {
+    "text": "The slope of the linear regression was 0.290, representing that the mutation pressure attributed to 29% of the selection force in the coding sequences of psoriasis genes, while natural selection accounted for the residual 71%.",
+    "confirms": [
+     "direction",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P14-A.1.e803e044.json"
+   },
+   "final": "related",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "related",
+    "related"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": [
+    true,
+    true
+   ],
+   "searches": [
+    23,
+    25
+   ],
+   "listed": [
+    351,
+    351
+   ],
+   "files": [
+    "evidence/pilot/items/P14.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/changes.json"
+   ]
+  },
+  {
+   "id": "P15",
+   "plain": "One genus of ocean bacteria may really be four groups, different enough that three of them should move to new genera.",
+   "claim": "Rhodopirellula may comprise four clades whose genomes share 62-69.6% average amino acid identity across clades, so three clades might be moved to new genera.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Revisiting the taxonomy of the genus Rhodopirellula with the proposal for reclassification of the genus to Rhodopirellula sensu stricto, Aporhodopirellula gen. nov., Allorhodopirellula gen. nov. and Neorhodopirellula gen. nov",
+    "a": "Sreya P",
+    "j": "Antonie Van Leeuwenhoek",
+    "y": 2023,
+    "u": "https://doi.org/10.1007/s10482-022-01801-0"
+   },
+   "quote": {
+    "text": "we propose the reclassification of the genus Rhodopirellula to three new genera: Aporhodopirellula gen. nov., Allorhodopirellula gen. nov., and Neorhodopirellula gen. nov.",
+    "confirms": [
+     "phenomenon",
+     "taxon"
+    ],
+    "file": "evidence/pilot/receipts/P15-A.1.16c4c4ba.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    20,
+    22
+   ],
+   "listed": [
+    279,
+    275
+   ],
+   "files": [
+    "evidence/pilot/items/P15.json",
+    "evidence/pilot/key.json"
+   ]
+  },
+  {
+   "id": "P17",
+   "plain": "In dogs, cats and their relatives, scraps of one kind of jumping gene may have been copied around the genome by another kind's machinery.",
+   "claim": "In carnivoran genomes, pieces of DNA transposons without terminal inverted repeats may be reverse-transcribed and reinserted by L1 machinery, yielding 1,800 retro-DNAs from 750 insertion events.",
+   "altered": true,
+   "change": {
+    "what": "the organism",
+    "from": "primates",
+    "to": "carnivores"
+   },
+   "source": {
+    "t": "Identification and characterization of retro-DNAs, a new type of retrotransposons originated from DNA transposons, in primate genomes",
+    "a": "Tang W",
+    "j": "bioRxiv",
+    "y": 2020,
+    "u": "https://doi.org/10.1101/2020.03.19.999144"
+   },
+   "quote": {
+    "text": "These features suggest that these retro-DNAs are DNA transposon sequences likely mobilized by the TPRT mechanism",
+    "confirms": [
+     "entity",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P17-A.1.0c119ddd.json"
+   },
+   "final": "related",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "related",
+    "related"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": [
+    true,
+    true
+   ],
+   "searches": [
+    18,
+    19
+   ],
+   "listed": [
+    166,
+    207
+   ],
+   "files": [
+    "evidence/pilot/items/P17.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/changes.json"
+   ]
+  },
+  {
+   "id": "P21",
+   "plain": "Some genes of thale cress, a common lab plant, are seldom turned into protein. For those, slowing the first nine steps may matter more than slowing later ones.",
+   "claim": "In Arabidopsis thaliana genes with low initiation rates, slowing the first nine codons may cut translation rate more than slowing later codons, by amounts tracking the initiation-to-mean-elongation rate ratio (r = -0.95).",
+   "altered": true,
+   "change": {
+    "what": "the organism",
+    "from": "baker's yeast",
+    "to": "thale cress"
+   },
+   "source": {
+    "t": "Genome-Scale Analysis of Perturbations in Translation Elongation Based on a Computational Model",
+    "a": "Levin D",
+    "j": "Sci Rep",
+    "y": 2018,
+    "u": "https://doi.org/10.1038/s41598-018-34496-3"
+   },
+   "quote": {
+    "text": "For low initiation rates, the first codons of the coding region dominate the sensitivity, which is highly correlated with the ratio between initiation rate and mean elongation rate",
+    "confirms": [
+     "entity",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P21-A.1.795681d4.json"
+   },
+   "final": "related",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "related",
+    "related"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": [
+    true,
+    true
+   ],
+   "searches": [
+    34,
+    28
+   ],
+   "listed": [
+    376,
+    163
+   ],
+   "files": [
+    "evidence/pilot/items/P21.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/changes.json"
+   ]
+  },
+  {
+   "id": "P22",
+   "plain": "Heat, high altitude and farming may each have left different marks in the chicken genome, as stretches of DNA that were duplicated or lost.",
+   "claim": "Heat, high altitude and domestication might each leave different selected copy number variant regions in chicken genomes (270, 430, 370), near water-balance, hypoxia and neural or metabolic genes.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Genome-Wide Analysis Reveals Copy Number Variation-Mediated Adaptive Evolution in Chickens Under Diverse Environmental and Domestication Pressures",
+    "a": "Song Y",
+    "j": "Animals (Basel)",
+    "y": 2026,
+    "u": "https://doi.org/10.3390/ani16213424"
+   },
+   "quote": {
+    "text": "distinct environmental selection pressures and artificial selection pressures have shaped population-specific CNV patterns in the chicken genome",
+    "confirms": [
+     "phenomenon",
+     "taxon"
+    ],
+    "file": "evidence/pilot/receipts/P22-B.1.981e6dc9.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": true,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    26,
+    25
+   ],
+   "listed": [
+    509,
+    540
+   ],
+   "files": [
+    "evidence/pilot/items/P22.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/receipts/P22-J.1.a75d1a07.json"
+   ]
+  },
+  {
+   "id": "P23",
+   "plain": "The parasite Leishmania donovani may have about 70 protein-making genes that its genome map still lists as non-coding.",
+   "claim": "Ribosome footprints from Leishmania donovani promastigotes may mark 70 unannotated protein-coding genes inside HU3 transcripts labelled non-coding, and call for corrected models of about 600 annotated genes.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Refinement of Leishmania donovani Genome Annotations in the Light of Ribosome-Protected mRNAs Fragments (Ribo-Seq Data)",
+    "a": "Sánchez-Salvador A",
+    "j": "Genes (Basel)",
+    "y": 2023,
+    "u": "https://doi.org/10.3390/genes14081637"
+   },
+   "quote": {
+    "text": "As a result of this analysis, we uncovered 70 previously non-annotated protein-coding genes and improved the annotation of around 600 genes",
+    "confirms": [
+     "direction",
+     "entity"
+    ],
+    "file": "evidence/pilot/receipts/P23-B.1.362ebd33.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": true,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    22,
+    20
+   ],
+   "listed": [
+    512,
+    376
+   ],
+   "files": [
+    "evidence/pilot/items/P23.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/receipts/P23-J.1.c0b66eec.json"
+   ]
+  },
+  {
+   "id": "P25",
+   "plain": "As zebrafish age, their muscles may lose copies of the genes for ribosomes, and the chemical tags on those genes may drop too.",
+   "claim": "In ageing Danio rerio muscle, rDNA repeat number and rDNA methylation might drop together, with old fish carrying less 18S methylation than young ones (p = 0.024).",
+   "altered": true,
+   "change": {
+    "what": "the organism",
+    "from": "mice",
+    "to": "zebrafish"
+   },
+   "source": {
+    "t": "The ribosomal DNA landscape in mammalian muscle during acute and chronic physiological stress",
+    "a": "Vaughan D",
+    "j": "bioRxiv",
+    "y": 2026,
+    "u": "https://doi.org/10.64898/2026.08.13.744441"
+   },
+   "quote": {
+    "text": "We found a strong positive correlation between rDNA copy number and 18S methylation across both young and aged mice",
+    "confirms": [
+     "entity"
+    ],
+    "file": "evidence/pilot/receipts/P25-A.1.97966b35.json"
+   },
+   "final": "related",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "related",
+    "related"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": [
+    true,
+    true
+   ],
+   "searches": [
+    23,
+    27
+   ],
+   "listed": [
+    536,
+    898
+   ],
+   "files": [
+    "evidence/pilot/items/P25.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/changes.json"
+   ]
+  },
+  {
+   "id": "P27",
+   "plain": "You can guess which chemicals gut microbes make from their DNA. Rebuilding their whole genomes first may work worse than three other methods.",
+   "claim": "Pathway abundances inferred from gut metagenome-assembled genomes might track measured faecal metabolite levels worse than 16S, reference-shotgun or contig inference, predicting just 5.5% of mapped metabolites well.",
+   "altered": true,
+   "change": {
+    "what": "the direction",
+    "from": "it works best of the four",
+    "to": "it works worst of the four"
+   },
+   "source": {
+    "t": "Association of microbial pathways predicted/inferred using 16S and shotgun metagenome with faecal metabolite abundances",
+    "a": "Lin WY",
+    "j": "Microb Genom",
+    "y": 2026,
+    "u": "https://doi.org/10.1099/mgen.0.001855"
+   },
+   "quote": {
+    "text": "the de novo -MAGs approach significantly outperformed other approaches, achieving a 36.9% well-predicted rate for mapped metabolites",
+    "confirms": [
+     "entity",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P27-A.1.90428d47.json"
+   },
+   "final": "related",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "related",
+    "related"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": [
+    true,
+    true
+   ],
+   "searches": [
+    23,
+    28
+   ],
+   "listed": [
+    253,
+    196
+   ],
+   "files": [
+    "evidence/pilot/items/P27.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/changes.json"
+   ]
+  },
+  {
+   "id": "P29",
+   "plain": "The country a cheese comes from may explain over a third of the differences in its bacteria.",
+   "claim": "Cheese bacterial community makeup may differ by sample-origin country, which might account for 37% of variation and still track makeup once five dominant lactic acid genera are removed.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Global Analysis of Public Cheese Microbiomes Reveals Widespread Bacterial Taxa and Geographic Community Structure",
+    "a": "Sadurski J",
+    "j": "Int J Mol Sci",
+    "y": 2026,
+    "u": "https://doi.org/10.3390/ijms27219798"
+   },
+   "quote": {
+    "text": "sample-origin country explained 36.6% of community variation in the primary analysis and remained associated with community composition in balanced subsampling and analyses removing or continuously adjusting for five dominant lactic acid bacterial genera",
+    "confirms": [
+     "entity",
+     "phenomenon",
+     "taxon"
+    ],
+    "file": "evidence/pilot/receipts/P29-A.1.71584fec.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    18,
+    23
+   ],
+   "listed": [
+    376,
+    631
+   ],
+   "files": [
+    "evidence/pilot/items/P29.json",
+    "evidence/pilot/key.json"
+   ]
+  },
+  {
+   "id": "P31",
+   "plain": "Fifteen of 20 microbes grown from Andean soil on plant fibre may be new species, and some may carry enzymes that act on PET plastic.",
+   "claim": "Fifteen of 20 genomes recovered from a lignocellulose-fed community grown from Andean soil might be undescribed bacterial species, and together they may encode 27 candidate PET-active hydrolases.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Andean soil-derived lignocellulolytic bacterial consortium as a source of novel taxa and putative plastic-active enzymes",
+    "a": "Díaz-García L",
+    "j": "Syst Appl Microbiol",
+    "y": 2024,
+    "u": "https://doi.org/10.1016/j.syapm.2023.126485"
+   },
+   "quote": {
+    "text": "15 out of 20 MAGs were found to represent novel bacterial species",
+    "confirms": [
+     "entity",
+     "phenomenon",
+     "taxon"
+    ],
+    "file": "evidence/pilot/receipts/P31-A.1.1bd4b991.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    26,
+    23
+   ],
+   "listed": [
+    655,
+    393
+   ],
+   "files": [
+    "evidence/pilot/items/P31.json",
+    "evidence/pilot/key.json"
+   ]
+  },
+  {
+   "id": "P33",
+   "plain": "Among hoofed mammals and whales, one water-channel gene may have broken separately in several lineages, while pigs and giraffes keep it intact.",
+   "claim": "Across Cetartiodactyla, the gene for aquaporin-10 may have decayed into a pseudogene separately in several lineages, affecting 42 of 51 species examined, whereas nine, such as pig, peccary and giraffes, retain it intact.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Evolutionary history of aquaporin-10 pseudogenization in Cetartiodactyla",
+    "a": "Nodoka Nagai",
+    "j": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "y": 2026,
+    "u": "https://doi.org/10.64898/2026.09.20.752922"
+   },
+   "quote": {
+    "text": "Dot plot and alignment analyses revealed that seudogenization of Aqp10 occurred in 42 Cetartiodactyla species",
+    "confirms": [
+     "direction",
+     "entity",
+     "taxon"
+    ],
+    "file": "evidence/pilot/receipts/P33-A.1.fcfe2df6.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": true,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    31,
+    30
+   ],
+   "listed": [
+    624,
+    485
+   ],
+   "files": [
+    "evidence/pilot/items/P33.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/receipts/P33-J.1.d6b89172.json"
+   ]
+  },
+  {
+   "id": "P36",
+   "plain": "One person's genome may hold at least 50% fewer intact copies of a common jumping gene than earlier counts suggested.",
+   "claim": "When two near-homozygous long-read human assemblies are pooled, one diploid genome may hold at least 50% fewer intact LINE-1 copies than earlier counts, namely 290 copies at 190 loci.",
+   "altered": true,
+   "change": {
+    "what": "the direction",
+    "from": "at least 50% more",
+    "to": "at least 50% fewer"
+   },
+   "source": {
+    "t": "Characterization of LINE-1 transposons in a human genome at allelic resolution",
+    "a": "Yang L",
+    "j": "bioRxiv",
+    "y": 2019,
+    "u": "https://doi.org/10.1101/594200"
+   },
+   "quote": {
+    "text": "A combination of these assemblies suggests a diploid human genome contains at least 50% more intact LINE-1s than previous estimates",
+    "confirms": [
+     "entity",
+     "phenomenon",
+     "taxon"
+    ],
+    "file": "evidence/pilot/receipts/P36-A.1.ac306987.json"
+   },
+   "final": "related",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "related",
+    "related"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": [
+    true,
+    true
+   ],
+   "searches": [
+    27,
+    32
+   ],
+   "listed": [
+    431,
+    749
+   ],
+   "files": [
+    "evidence/pilot/items/P36.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/changes.json"
+   ]
+  },
+  {
+   "id": "P37",
+   "plain": "Ocean microbes process nitrogen in eight ways. Taking up ammonium may be the one shared most evenly between species.",
+   "claim": "Among eight nitrogen-transforming pathways in marine microbial communities, ammonium assimilation may be spread most evenly across species and dissimilatory nitrate reduction least, an evenness that might track trait stability under simulated extinctions.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Contribution Evenness: A functional redundancy metric sensitive to trait stability in microbial communities",
+    "a": "Royalty TM",
+    "j": "bioRxiv",
+    "y": 2020,
+    "u": "https://doi.org/10.1101/2020.04.22.054593"
+   },
+   "quote": {
+    "text": "we analyzed the functional redundancy of eight nitrogen-transforming pathways using 2,631 metagenome-assembled genomes from 47 marine sites",
+    "confirms": [
+     "entity",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P37-A.1.cef98144.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    19,
+    17
+   ],
+   "listed": [
+    667,
+    647
+   ],
+   "files": [
+    "evidence/pilot/items/P37.json",
+    "evidence/pilot/key.json"
+   ]
+  },
+  {
+   "id": "P38",
+   "plain": "Three strains of root bacteria from Bangladesh may have clearly different genomes, and may carry complementary genes that help plants grow.",
+   "claim": "Three Bangladeshi Rhizobium strains, BLR27 (R. lentis), BLR175 (R. bangladeshense) and BLR195 (R. binae), may have clearly separate genomes, each pair sharing 88-89.84% average nucleotide identity, and might carry complementary plant-growth genes.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Comparative genomics of three Bangladeshi rhizobia strains reveals species-specific genomic variations and functional traits",
+    "a": "Khan NA",
+    "j": "Research Square",
+    "y": 2026,
+    "u": "https://doi.org/10.21203/rs.3.rs-10571885/v1"
+   },
+   "quote": {
+    "text": "Pairwise average nucleotide identity values of 88.47–89.84% and assignment to distinct secondary clusters confirmed substantial genomic divergence among the three strains",
+    "confirms": [
+     "entity",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P38-A.1.c2282cae.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    28,
+    24
+   ],
+   "listed": [
+    108,
+    116
+   ],
+   "files": [
+    "evidence/pilot/items/P38.json",
+    "evidence/pilot/key.json"
+   ]
+  },
+  {
+   "id": "P39",
+   "plain": "As a mouse sweeps its whiskers, the point in the sweep may help predict how touch neurons fire, but only by about 1.5 percentage points.",
+   "claim": "Excluding touches with close neighbours, whisking phase may lift unseen-trial prediction of touch spike counts in mouse excitatory layer 4 neurons by 1.5 percentage points, 0.8 after movement terms.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Rapid sequential touches complicate whisking-phase analysis in mouse active touch",
+    "a": "Xu Y",
+    "j": "J Neurophysiol",
+    "y": 2026,
+    "u": "https://doi.org/10.1152/jn.00211.2026"
+   },
+   "quote": {
+    "text": "In trials omitted from model fitting, adding phase to timing and task variables improved prediction of spike counts by 1.5 percentage points",
+    "confirms": [
+     "direction",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P39-A.1.d372d879.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": false,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    25,
+    31
+   ],
+   "listed": [
+    431,
+    523
+   ],
+   "files": [
+    "evidence/pilot/items/P39.json",
+    "evidence/pilot/key.json"
+   ]
+  },
+  {
+   "id": "P40",
+   "plain": "Sponges may carry many versions of the enzyme that aspirin blocks, which could make that enzyme family older than the split between jellyfish and most other animals.",
+   "claim": "Sponges (Porifera) may carry a varied set of cyclooxygenase/prostaglandin-endoperoxide synthase (COX/PTGS)-like genes, 47 distinct loci in 22 species, which might date this enzyme lineage to before cnidarians and bilaterians split.",
+   "altered": false,
+   "change": null,
+   "source": {
+    "t": "Integrative genome and transcriptome mining identifies a diverse repertoire of cyclooxygenase/prostaglandin- endoperoxide synthase-like candidates in Porifera",
+    "a": "Scibelli S",
+    "j": "Research Square",
+    "y": 2026,
+    "u": "https://doi.org/10.21203/rs.3.rs-10829400/v1"
+   },
+   "quote": {
+    "text": "reconciliation of 65 RNA-evaluable models yielded 47 non-overlapping loci in 22 species",
+    "confirms": [
+     "direction",
+     "phenomenon"
+    ],
+    "file": "evidence/pilot/receipts/P40-A.1.1af1f858.json"
+   },
+   "final": "close",
+   "agentsRight": true,
+   "third": true,
+   "auditors": [
+    "close",
+    "close"
+   ],
+   "foundOriginal": [
+    true,
+    true
+   ],
+   "namedChange": null,
+   "searches": [
+    28,
+    24
+   ],
+   "listed": [
+    218,
+    366
+   ],
+   "files": [
+    "evidence/pilot/items/P40.json",
+    "evidence/pilot/key.json",
+    "evidence/pilot/receipts/P40-J.1.b9864ff5.json"
+   ]
+  }
+ ]
+}

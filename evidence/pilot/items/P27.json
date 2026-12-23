@@ -1,0 +1,80 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Pathway abundances inferred from gut metagenome-assembled genomes might track measured faecal metabolite levels worse than 16S, reference-shotgun or contig inference, predicting just 5.5% of mapped metabolites well.",
+ "slots": {
+  "taxon": "gut microbiome",
+  "entity": "functional pathways inferred from metagenome-assembled genomes",
+  "phenomenon": "Inferred microbial pathway abundances used to predict LC-MS faecal metabolite abundances",
+  "direction_or_number": "5.5% of curated-mapped metabolites predicted well, lower than 16S 9.9%, reference shotgun 14.2%, contigs 36.9%",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "gut microbiome"
+ ],
+ "methods": [
+  "Measuring faecal metabolite levels by LC-MS",
+  "Inferring pathways from 16S rRNA gene amplicons",
+  "Binning assembled shotgun contigs into draft genomes"
+ ],
+ "key_numbers": [
+  "Only 5.5% of LC-MS faecal metabolites matched to pathways by a hand-curated list were well predicted from metagenome-assembled genome pathways, lowest of four approaches.",
+  "The other three approaches scored higher: 9.9% for 16S amplicons, 14% for reference-based shotgun, 37% for de novo contigs; accuracy varied strongly by metabolite."
+ ],
+ "data_inputs": [
+  "PRJNA1425442",
+  "PRJDB42171",
+  "PRJDB40905",
+  "PRJNA1438641"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1016/j.cell.2016.05.041",
+   "title": "From Dietary Fiber to Host Physiology: Short-Chain Fatty Acids as Key Bacterial Metabolites."
+  },
+  {
+   "id": "doi:10.1097/mog.0000000000000057",
+   "title": "Bile acids and the gut microbiome."
+  },
+  {
+   "id": "doi:10.1038/s41588-018-0135-7",
+   "title": "The fecal metabolome as a functional readout of the gut microbiome."
+  },
+  {
+   "id": "doi:10.1038/s41564-018-0306-4",
+   "title": "Gut microbiome structure and metabolic activity in inflammatory bowel disease."
+  },
+  {
+   "id": "doi:10.1007/s11306-007-0082-2",
+   "title": "Proposed minimum reporting standards for chemical analysis Chemical Analysis Working Group (CAWG) Metabolomics Standards Initiative (MSI)."
+  },
+  {
+   "id": "doi:10.1038/s41598-021-82726-y",
+   "title": "Comparison between 16S rRNA and shotgun sequencing data for the taxonomic characterization of the gut microbiota."
+  },
+  {
+   "id": "doi:10.1038/nbt.2676",
+   "title": "Predictive functional profiling of microbial communities using 16S rRNA marker gene sequences."
+  },
+  {
+   "id": "doi:10.1038/s41592-018-0176-y",
+   "title": "Species-level functional profiling of metagenomes and metatranscriptomes."
+  },
+  {
+   "id": "doi:10.1101/gr.213959.116",
+   "title": "metaSPAdes: a new versatile metagenomic assembler."
+  },
+  {
+   "id": "doi:10.1038/nbt.3893",
+   "title": "Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea."
+  },
+  {
+   "id": "doi:10.1073/pnas.1319284111",
+   "title": "Relating the metatranscriptome and metagenome of the human gut."
+  },
+  {
+   "id": "doi:10.1038/nbt.3703",
+   "title": "Generation of genome-scale metabolic reconstructions for 773 members of the human gut microbiota."
+  }
+ ],
+ "nonce": "4cd16da43396944d701535f6792e14b4"
+}}

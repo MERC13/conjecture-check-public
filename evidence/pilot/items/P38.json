@@ -1,0 +1,137 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Three Bangladeshi Rhizobium strains, BLR27 (R. lentis), BLR175 (R. bangladeshense) and BLR195 (R. binae), may have clearly separate genomes, each pair sharing 88-89.84% average nucleotide identity, and might carry complementary plant-growth genes.",
+ "slots": {
+  "taxon": "Rhizobium",
+  "entity": "strains R. bangladeshense BLR175, R. binae BLR195 and R. lentis BLR27",
+  "phenomenon": "Whole genomes of the strains differ, scored as nucleotide identity per pair",
+  "direction_or_number": "88.47-89.84% pairwise average nucleotide identity among three genomes, each in a separate secondary cluster",
+  "secondary": []
+ },
+ "lineage": [
+  {
+   "taxid": 131567,
+   "name": "cellular organisms",
+   "rank": "cellular root"
+  },
+  {
+   "taxid": 2,
+   "name": "Bacteria",
+   "rank": "domain"
+  },
+  {
+   "taxid": 3379134,
+   "name": "Pseudomonadati",
+   "rank": "kingdom"
+  },
+  {
+   "taxid": 1224,
+   "name": "Pseudomonadota",
+   "rank": "phylum"
+  },
+  {
+   "taxid": 28211,
+   "name": "Alphaproteobacteria",
+   "rank": "class"
+  },
+  {
+   "taxid": 356,
+   "name": "Hyphomicrobiales",
+   "rank": "order"
+  },
+  {
+   "taxid": 82115,
+   "name": "Rhizobiaceae",
+   "rank": "family"
+  },
+  {
+   "taxid": 227290,
+   "name": "Rhizobium/Agrobacterium group",
+   "rank": "no rank"
+  },
+  {
+   "taxid": 379,
+   "name": "Rhizobium",
+   "rank": "genus"
+  }
+ ],
+ "organisms": [
+  "Rhizobium",
+  "Rhizobium bangladeshense",
+  "Rhizobium binae",
+  "Rhizobium lentis"
+ ],
+ "methods": [
+  "Predicting and annotating genes in each genome",
+  "Pairwise whole-genome nucleotide identity and clustering",
+  "Counting core and accessory gene clusters"
+ ],
+ "key_numbers": [
+  "Across the three genome pairs, average nucleotide identity ranged from 88% to 90%, and each strain fell into a separate secondary identity cluster.",
+  "Of 19,000 gene clusters in the pan-genome pooled from the three genomes, 1,300 were core clusters and the remaining 17,000 were accessory."
+ ],
+ "data_inputs": [
+  "PRJNA1339191",
+  "PRJNA1139693",
+  "PRJEB94963",
+  "PRJNA1131819"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1128/jb.00539-20",
+   "title": "How Rhizobia Adapt to the Nodule Environment."
+  },
+  {
+   "id": "doi:10.1128/jb.178.6.1532-1538.1996",
+   "title": "A high-affinity cbb3-type cytochrome oxidase terminates the symbiosis-specific respiratory chain of Bradyrhizobium japonicum."
+  },
+  {
+   "id": "doi:10.3390/molecules26226876",
+   "title": "Malate Transport and Metabolism in Nitrogen-Fixing Legume Nodules."
+  },
+  {
+   "id": "doi:10.3390/ijms22126233",
+   "title": "Rhizobial Exopolysaccharides: Genetic Regulation of Their Synthesis and Relevance in Symbiosis with Legumes."
+  },
+  {
+   "id": "doi:10.1073/pnas.2009094117",
+   "title": "Lifestyle adaptations of Rhizobium from rhizosphere to symbiosis."
+  },
+  {
+   "id": "doi:10.1128/aem.02213-24",
+   "title": "Closed genomes of commercial inoculant rhizobia provide a blueprint for management of legume inoculation."
+  },
+  {
+   "id": "doi:10.1038/s41467-021-24128-2",
+   "title": "Re-evaluating the evidence for a universal genetic boundary among microbial species."
+  },
+  {
+   "id": "doi:10.3390/microorganisms9020407",
+   "title": "Pangenomics of the Symbiotic Rhizobiales. Core and Accessory Functions Across a Group Endowed with High Levels of Genomic Plasticity."
+  },
+  {
+   "id": "doi:10.3389/fmicb.2025.1568162",
+   "title": "Often in silico, rarely in vivo: characterizing endemic plant-associated microbes for system-appropriate biofertilizers."
+  },
+  {
+   "id": "doi:10.1093/ismejo/wraf280",
+   "title": "Evolution of rhizobial siderophore utilization via accessory xeno-siderophore receptors and flexible intake machinery for self-produced siderophores."
+  },
+  {
+   "id": "doi:10.1007/s42770-024-01472-1",
+   "title": "Phenotypic and genomic characterization of phosphate-solubilizing rhizobia isolated from native Mimosa and Desmodium in Brazil."
+  },
+  {
+   "id": "doi:10.3389/fmicb.2025.1662592",
+   "title": "Rhizobia and non-rhizobial nodule bacteria with ACC deaminase increase both nodulation and stress resistance."
+  },
+  {
+   "id": "doi:10.3390/genes9110542",
+   "title": "Harnessing Rhizobia to Improve Heavy-Metal Phytoremediation by Legumes."
+  },
+  {
+   "id": "doi:10.3390/microorganisms13061242",
+   "title": "Screening and Validation of Rhizobial Strains for Improved Lentil Growth."
+  }
+ ],
+ "nonce": "152d29ccf78570a91cd04c2e0a1fc18b"
+}}

@@ -1,0 +1,441 @@
+{
+ "attempt": 1,
+ "attempt_key": "X03-B.1.93d489ca",
+ "audit": "X03-B",
+ "effort": {
+  "citation_calls": 10,
+  "lookups": 14,
+  "opens": 5,
+  "records_dropped": {
+   "after_cutoff": 0,
+   "undated": 3,
+   "withheld_screen": 3
+  },
+  "searches": 21,
+  "searches_by_route_template": {
+   "R1:T1": 1,
+   "R1:T2": 1,
+   "R1:T3": 1,
+   "R1:T5": 1,
+   "R1:T6.1": 1,
+   "R1:T6.2": 1,
+   "R1:T6.3": 1,
+   "R1:T7": 1,
+   "R1:free": 5,
+   "R2:T1": 1,
+   "R2:T2": 1,
+   "R2:T3": 1,
+   "R2:free": 1,
+   "R3:T1": 1,
+   "R4:T1": 1,
+   "R4:free": 2
+  },
+  "works_listed": 471,
+  "works_opened": 17
+ },
+ "item": "X03",
+ "item_sha256": "1a09099f2603e1a34e0577fda265b86188198ac46a815cae323ebf65b5523ae6",
+ "label": "close",
+ "label_text": "close prior report found",
+ "not_searched": [
+  "patents",
+  "paywalled full text",
+  "non-English work",
+  "sources outside the routes listed"
+ ],
+ "ratings": [
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon",
+      "entity",
+      "phenomenon",
+      "direction"
+     ],
+     "text": "The rambutan mitogenome spans 460,603 bp with a GC content of 45.77%, and harbours 39 protein-coding genes (PCGs), 18 tRNA genes and 3 rRNA genes."
+    },
+    {
+     "slots": [
+      "taxon",
+      "entity"
+     ],
+     "text": "Assembly and Comparative Analysis of the Complete Mitogenome of Nephelium lappaceum"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "RNA editing prediction identified 434 sites within PCGs, the majority of which were nonsynonymous"
+    }
+   ],
+   "rating": "close",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "same"
+   },
+   "version": "doi:10.21203/rs.3.rs-10234115/v1",
+   "work": "doi:10.21203/rs.3.rs-10234115/v1"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "Assembly revealed mitochondrial genome sizes of 579,270 bp for XJF and 579,261 bp for XQML"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.21203/rs.3.rs-8259668/v1",
+   "work": "doi:10.21203/rs.3.rs-8259668/v1"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Long-read assembly and comparative analysis of the Rhus chinensis mitochondrial genome reveal multipartite organization"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "We identified 34 distinct protein-coding genes, 20 transfer RNA"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.3389/fpls.2026.2006229",
+   "work": "doi:10.3389/fpls.2026.2006229"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.3390/plants10020283"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Complete mitochondrial genome sequence of Koelreuteria paniculata"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "The complete circular genome contains 58 unique genes: 32 protein-coding, four ribosomal RNA, and 22 transfer RNA genes"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.1038/s41598-026-53883-9",
+   "work": "doi:10.1038/s41598-026-53883-9"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Assembly and comparative analysis of the first complete mitochondrial genome of Citrus medica"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "was assembled to a length of 553,930 bp with a GC content of 45.04%, containing 65 genes"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.3389/fpls.2025.1649951",
+   "work": "doi:10.3389/fpls.2025.1649951"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.3390/ijms26041581"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "The mitogenome consisted of two circular molecules totaling 499,621 bp, and encoded 56 genes, including 33 protein-coding genes, 20 tRNA genes, and three rRNA genes"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.3390/ijms27156984",
+   "work": "doi:10.3390/ijms27156984"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Sequencing and analysis of the complete mitochondrial genomes of Toona sinensis and Toona ciliata"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "T. sinensis and T.ciliata are both circular structures with lengths of 683482 bp and 68300 bp"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "narrower",
+    "taxon": "different"
+   },
+   "version": "doi:10.1186/s12864-023-09150-6",
+   "work": "doi:10.1186/s12864-023-09150-6"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "The mitochondrial genome of T. rubriflora was 653,710 bp in length, with a typical circular structure"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "narrower",
+    "taxon": "different"
+   },
+   "version": "doi:10.1038/s41598-025-06816-x",
+   "work": "doi:10.1038/s41598-025-06816-x"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "The total mitochondrial genome length is 819,227 bp and has 69 genes, including 41 protein-coding, 25 tRNA, and 3 rRNA genes"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.1080/23802359.2022.2102442",
+   "work": "doi:10.1080/23802359.2022.2102442"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "We sequenced, assembled, and annotated their complete mitogenomes: C. aurantium (504,387 bp, 45.17% GC content) contained 62 genes"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.1186/s12864-026-13078-y",
+   "work": "doi:10.1186/s12864-026-13078-y"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "The mitochondrial genome spans 566,285 bp with a GC content of 45.51"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "narrower",
+    "taxon": "different"
+   },
+   "version": "doi:10.1016/j.gene.2024.149031",
+   "work": "doi:10.1016/j.gene.2024.149031"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1080/23802359.2020.1778556"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "The mitochondrial and plastid genome assemblies have lengths of 769.91 kilobases and 156.29 kilobases in length, respectively"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "narrower",
+    "taxon": "different"
+   },
+   "version": "doi:10.12688/wellcomeopenres.24795.2",
+   "work": "doi:10.12688/wellcomeopenres.24795.2"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/hr/uhac014"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1111/tpj.15491"
+  }
+ ],
+ "receipt_check": "passed",
+ "recognition": {
+  "pointer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "recognised": false
+ },
+ "role": "auditor",
+ "route_status": {
+  "R1": {
+   "failed": 0,
+   "ok": 8,
+   "planned": 8,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R2": {
+   "failed": 0,
+   "ok": 3,
+   "planned": 3,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R3": {
+   "failed": 0,
+   "ok": 1,
+   "planned": 1,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R4": {
+   "failed": 0,
+   "ok": 1,
+   "planned": 1,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R5": {
+   "failed": 0,
+   "ok": 14,
+   "planned": 14,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok",
+   "withheld": 0
+  },
+  "R6": {
+   "reason": "no data inputs",
+   "status": "not_applicable"
+  },
+  "R7": {
+   "calls": 10,
+   "ok": 10,
+   "planned": 10,
+   "status": "ok"
+  }
+ },
+ "sentence": "This label reports what our search found in the sources listed. It is not a judgement of whether the claim is true, and not a judgement of eligibility for any grant. The search may have missed relevant work, for the reasons listed under not_searched.",
+ "stop_rule": {
+  "counted": 6,
+  "first_met_after": 5,
+  "met": true,
+  "overshoot": 1
+ },
+ "stopped_by": "rule",
+ "submitted": "2026-12-22T16:52:52.901772+00:00",
+ "synonyms": {
+  "entity": [
+   "mitogenome",
+   "mitochondrial DNA",
+   "mtDNA"
+  ],
+  "phenomenon": [
+   "genome assembly",
+   "gene annotation",
+   "RNA editing"
+  ],
+  "taxon": [
+   "rambutan"
+  ]
+ },
+ "unlisted_opens": [],
+ "would_change_label": [],
+ "would_change_label_text": []
+}

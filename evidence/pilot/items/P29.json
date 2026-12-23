@@ -1,0 +1,84 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Cheese bacterial community makeup may differ by sample-origin country, which might account for 37% of variation and still track makeup once five dominant lactic acid genera are removed.",
+ "slots": {
+  "taxon": "Bacteria",
+  "entity": "cheese bacterial community composition",
+  "phenomenon": "makeup differs by origin country, also after removing dominant lactic acid genera",
+  "direction_or_number": "36.6% of variation in community makeup explained by country, across 73 amplicon BioProjects from 20 countries",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Bacteria"
+ ],
+ "methods": [
+  "Assigning 16S amplicon reads to bacterial genera",
+  "Permutation test of country against community dissimilarity",
+  "Comparing within-country spread of community profiles"
+ ],
+ "key_numbers": [
+  "Country explained 37% (R2 0.37) of variation in community makeup among 73 amplicon BioProjects from 20 countries; unequal within-country spread may partly underlie it.",
+  "Without five dominant lactic acid genera, country explained R2 0.36; across 1000 balanced draws (eight countries, three BioProjects each), 99% were significant."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1093/ismeco/ycae095",
+   "title": "A comprehensive, large-scale analysis of \"terroir\" cheese and milk microbiota reveals profiles strongly shaped by both geographical and human factors."
+  },
+  {
+   "id": "doi:10.1128/spectrum.00933-25",
+   "title": "Mapping bacterial microbiota variations in raw milk: geographic and type-specific insights."
+  },
+  {
+   "id": "doi:10.1038/s41598-021-97373-6",
+   "title": "Microbial transfers from permanent grassland ecosystems to milk in dairy farms in the Comté cheese area."
+  },
+  {
+   "id": "doi:10.1101/gr.121285.111",
+   "title": "Microbial domestication signatures of Lactococcus lactis can be reproduced by experimental evolution."
+  },
+  {
+   "id": "doi:10.1038/nature24621",
+   "title": "A communal catalogue reveals Earth's multiscale microbial diversity."
+  },
+  {
+   "id": "doi:10.1038/nbt.1823",
+   "title": "Minimum information about a marker gene sequence (MIMARKS) and minimum information about any (x) sequence (MIxS) specifications."
+  },
+  {
+   "id": "doi:10.1038/s41564-017-0062-x",
+   "title": "Detecting macroecological patterns in bacterial communities across independent studies of global soils."
+  },
+  {
+   "id": "doi:10.1111/j.1541-0420.2005.00440.x",
+   "title": "Distance-based tests for homogeneity of multivariate dispersions."
+  },
+  {
+   "id": "doi:10.1007/s004420100716",
+   "title": "Ecologically meaningful transformations for ordination of species data."
+  },
+  {
+   "id": "doi:10.1038/s41587-019-0209-9",
+   "title": "Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2."
+  },
+  {
+   "id": "doi:10.3389/fmicb.2017.02224",
+   "title": "Microbiome Datasets Are Compositional: And This Is Not Optional."
+  },
+  {
+   "id": "doi:10.1073/pnas.1317377110",
+   "title": "Microbial biogeography of wine grapes is conditioned by cultivar, vintage, and climate."
+  },
+  {
+   "id": "doi:10.7554/elife.61644",
+   "title": "The diversity and function of sourdough starter microbiomes."
+  },
+  {
+   "id": "doi:10.1186/s12866-025-04413-6",
+   "title": "Ecological factors that drive microbial communities in culturally diverse fermented foods."
+  }
+ ],
+ "nonce": "ddfa73121ac3d07a1864fd129ab9b804",
+ "references_removed": 1
+}}

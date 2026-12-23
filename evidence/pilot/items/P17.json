@@ -1,0 +1,85 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "In carnivoran genomes, pieces of DNA transposons without terminal inverted repeats may be reverse-transcribed and reinserted by L1 machinery, yielding 1,800 retro-DNAs from 750 insertion events.",
+ "slots": {
+  "taxon": "Carnivora",
+  "entity": "retro-DNAs: DNA transposon fragments with no terminal inverted repeats",
+  "phenomenon": "DNA transposon pieces copied via RNA, then inserted by L1 machinery",
+  "direction_or_number": "1,750 retro-DNAs across ten carnivoran genomes including dog, grouping into 748 unique insertion events",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "carnivorans",
+  "domestic dog",
+  "canids",
+  "felids"
+ ],
+ "methods": [
+  "Comparing ten genomes for recent transposon insertions",
+  "Checking retro-DNAs and parent copies for transcription"
+ ],
+ "key_numbers": [
+  "1,800 retro-DNAs, with target duplications of at least 8 bp and no inverted repeats, cluster into 750 unique insertions across ten carnivoran genomes.",
+  "Of 750 unique retro-DNAs, 180 (24%) carry possible polyA tails; at least 40% of the 1,800 copies sit in genes or promoters, mostly introns."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1016/0092-8674(93)90078-5",
+   "title": "Reverse transcription of R2Bm RNA is primed by a nick at the chromosomal target site: a mechanism for non-LTR retrotransposition."
+  },
+  {
+   "id": "doi:10.1093/emboj/cdf592",
+   "title": "Human L1 element target-primed reverse transcription in vitro."
+  },
+  {
+   "id": "doi:10.1128/mcb.21.4.1429-1439.2001",
+   "title": "Human L1 retrotransposition: cis preference versus trans complementation."
+  },
+  {
+   "id": "doi:10.1093/hmg/ddt225",
+   "title": "Enrichment of processed pseudogene transcripts in L1-ribonucleoprotein particles."
+  },
+  {
+   "id": "doi:10.1101/gr.071886.107",
+   "title": "Multiple waves of recent DNA transposon activity in the bat, Myotis lucifugus."
+  },
+  {
+   "id": "doi:10.1101/gr.278569.123",
+   "title": "Large-scale genomic analysis of the domestic dog informs biological discovery."
+  },
+  {
+   "id": "doi:10.1101/gr.278546.123",
+   "title": "Toward telomere-to-telomere cat genomes for precision medicine and conservation biology."
+  },
+  {
+   "id": "doi:10.1038/s41588-023-01548-y",
+   "title": "Single-haplotype comparative genomics provides insights into lineage-specific structural variation during cat evolution."
+  },
+  {
+   "id": "doi:10.1073/pnas.1932072100",
+   "title": "Evolution's cauldron: duplication, deletion, and rearrangement in the mouse and human genomes."
+  },
+  {
+   "id": "doi:10.1093/gbe/evx170",
+   "title": "Phylogenetic Conflict in Bears Identified by Automated Discovery of Transposable Element Insertions in Low-Coverage Genomes."
+  },
+  {
+   "id": "doi:10.1186/s12864-024-10344-9",
+   "title": "Disregarding multimappers leads to biases in the functional assessment of NGS data."
+  },
+  {
+   "id": "doi:10.1093/gbe/evu204",
+   "title": "Rolling-circle transposons catalyze genomic innovation in a mammalian lineage."
+  },
+  {
+   "id": "doi:10.1186/s13100-018-0137-0",
+   "title": "Can-SINE dynamics in the giant panda and three other Caniformia genomes."
+  },
+  {
+   "id": "doi:10.1101/gr.276828.122",
+   "title": "Recent, full-length gene retrocopies are common in canids."
+  }
+ ],
+ "nonce": "979758c5419ee4c8813dd07be7cbdfb7"
+}}

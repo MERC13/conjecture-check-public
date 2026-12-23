@@ -1,0 +1,67 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "In ageing Danio rerio muscle, rDNA repeat number and rDNA methylation might drop together, with old fish carrying less 18S methylation than young ones (p = 0.024).",
+ "slots": {
+  "taxon": "Danio rerio",
+  "entity": "rDNA repeat copy number and methylation of the 18S coding region",
+  "phenomenon": "rDNA copies and rDNA methylation both decrease in older fish muscle",
+  "direction_or_number": "Old fish have lower 18S coding-region methylation than young fish (p = 0.024)",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Danio rerio"
+ ],
+ "methods": [
+  "Counting rDNA copies in public whole-genome reads",
+  "Old versus young rDNA methylation from bisulfite reads",
+  "Permutation tests of age differences and correlation"
+ ],
+ "key_numbers": [
+  "Methylation of the 18S coding region was lower in old than in young zebrafish muscle, p = 0.024.",
+  "Across young and old zebrafish, rDNA copy number rose with 18S methylation (Spearman's rho 0.84, p = 0.004); acute insults lacked this coordinated pattern."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1073/pnas.1416878112",
+   "title": "Concerted copy number variation balances ribosomal DNA dosage in human and mouse genomes."
+  },
+  {
+   "id": "doi:10.1128/mcb.00368-20",
+   "title": "Age-Dependent Ribosomal DNA Variations in Mice."
+  },
+  {
+   "id": "doi:10.1073/pnas.0437971100",
+   "title": "Aging results in hypermethylation of ribosomal DNA in sperm and liver of male rats."
+  },
+  {
+   "id": "doi:10.1038/s41598-020-80049-y",
+   "title": "Thousands of high-quality sequencing samples fail to show meaningful correlation between 5S and 45S ribosomal DNA arrays in humans."
+  },
+  {
+   "id": "doi:10.4161/epi.25797",
+   "title": "Mapping the zebrafish brain methylome using reduced representation bisulfite sequencing."
+  },
+  {
+   "id": "doi:10.1186/1471-2105-6-35",
+   "title": "Two-part permutation tests for DNA methylation and microarray data."
+  },
+  {
+   "id": "doi:10.1016/j.ygeno.2022.110430",
+   "title": "A new method for determining ribosomal DNA copy number shows differences between Saccharomyces cerevisiae populations."
+  },
+  {
+   "id": "doi:10.1261/rna.061515.117",
+   "title": "Expression of distinct maternal and somatic 5.8S, 18S, and 28S rRNA types during zebrafish development."
+  },
+  {
+   "id": "doi:10.3390/ijms25116166",
+   "title": "Zebrafish as a Human Muscle Model for Studying Age-Dependent Sarcopenia and Frailty."
+  },
+  {
+   "id": "doi:10.1152/japplphysiol.00489.2015",
+   "title": "The effects of age and resistance loading on skeletal muscle ribosome biogenesis."
+  }
+ ],
+ "nonce": "6026449a0ed4b16b4a86849b1b124db9"
+}}

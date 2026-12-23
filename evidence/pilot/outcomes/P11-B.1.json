@@ -1,0 +1,110 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.7717/peerj.21825"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.7717/peerj.21825"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "entity",
+  "work": "doi:10.1099/mgen.0.001767"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "phenomenon",
+  "work": "doi:10.1099/mgen.0.001767"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "direction",
+  "work": "doi:10.1099/mgen.0.001767"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 1,
+  "slot": "direction",
+  "work": "doi:10.1099/mgen.0.001767"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 3,
+  "slot": "entity",
+  "work": "doi:10.7554/elife.71402"
+ },
+ {
+  "credited": true,
+  "id": "q8",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 3,
+  "slot": "phenomenon",
+  "work": "doi:10.7554/elife.71402"
+ },
+ {
+  "credited": false,
+  "id": "q9",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 4,
+  "slot": "entity",
+  "work": "doi:10.1128/jb.174.20.6471-6478.1992"
+ },
+ {
+  "credited": false,
+  "id": "q10",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 4,
+  "slot": "phenomenon",
+  "work": "doi:10.1128/jb.174.20.6471-6478.1992"
+ },
+ {
+  "credited": false,
+  "id": "q11",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 6,
+  "slot": "entity",
+  "work": "doi:10.1016/j.cell.2016.06.020"
+ },
+ {
+  "credited": true,
+  "id": "q12",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 6,
+  "slot": "phenomenon",
+  "work": "doi:10.1016/j.cell.2016.06.020"
+ }
+]

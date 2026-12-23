@@ -1,0 +1,72 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Ribosome footprints from Leishmania donovani promastigotes may mark 70 unannotated protein-coding genes inside HU3 transcripts labelled non-coding, and call for corrected models of about 600 annotated genes.",
+ "slots": {
+  "taxon": "Leishmania donovani",
+  "entity": "protein-coding genes missing from the HU3 genome annotation",
+  "phenomenon": "Ribosome footprints evenly cover reading frames inside transcripts labelled non-coding",
+  "direction_or_number": "70 more protein-coding genes than the earlier HU3 annotation listed, proposed from footprint-covered frames",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Leishmania donovani"
+ ],
+ "methods": [
+  "Counting footprint reads on non-coding transcripts and UTRs",
+  "Matching even read coverage to six-frame candidate ORFs",
+  "Comparing proposed proteins with orthologues across Leishmania genomes"
+ ],
+ "key_numbers": [
+  "70 protein-coding genes missing from the HU3 annotation were proposed among 2,300 transcripts labelled non-coding, each carrying 20-plus footprints spread evenly over a frame.",
+  "About 600 gene models were revised, 590 by extending the coding sequence upstream; 300 putative upstream ORFs turned up in 260 transcripts."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1016/j.csbj.2020.11.058",
+   "title": "Leishmania: Responding to environmental signals and challenges without regulated transcription."
+  },
+  {
+   "id": "doi:10.3390/ncrna8040054",
+   "title": "Current Status of Regulatory Non-Coding RNAs Research in the Tritryp."
+  },
+  {
+   "id": "doi:10.1126/science.1168978",
+   "title": "Genome-wide analysis in vivo of translation with nucleotide resolution using ribosome profiling."
+  },
+  {
+   "id": "doi:10.7554/elife.04106",
+   "title": "Genome-wide regulatory dynamics of translation in the Plasmodium falciparum asexual blood stages."
+  },
+  {
+   "id": "doi:10.1038/nmeth.3688",
+   "title": "Detecting actively translated open reading frames in ribosome profiling data."
+  },
+  {
+   "id": "doi:10.1016/j.jprot.2013.04.021",
+   "title": "Moving from unsequenced to sequenced genome: reanalysis of the proteome of Leishmania donovani."
+  },
+  {
+   "id": "doi:10.1016/j.jare.2023.05.004",
+   "title": "Transcriptional and translational landscape fine-tune genome annotation and explores translation control in cotton."
+  },
+  {
+   "id": "doi:10.7554/elife.03523",
+   "title": "Long non-coding RNAs as a source of new peptides."
+  },
+  {
+   "id": "doi:10.1073/pnas.0810916106",
+   "title": "Upstream open reading frames cause widespread reduction of protein expression and are polymorphic among humans."
+  },
+  {
+   "id": "doi:10.3390/genes14030610",
+   "title": "Nanopore-Based Direct RNA Sequencing of the Trypanosoma brucei Transcriptome Identifies Novel lncRNAs."
+  },
+  {
+   "id": "doi:10.1093/nar/gkx1130",
+   "title": "An update on sORFs.org: a repository of small ORFs identified by ribosome profiling."
+  }
+ ],
+ "nonce": "40d717c4903c9d3b908a238a42acda2b",
+ "references_removed": 2
+}}

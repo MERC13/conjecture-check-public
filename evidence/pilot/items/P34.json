@@ -1,0 +1,66 @@
+{
+ "claim": "Some stalked ciliates may build each codon by splicing a 1-nt exon to a following 2-nt exon, in long arrays that could encode stretches of protein.",
+ "data_inputs": [
+  "PRJNA1288714",
+  "PRJNA428772",
+  "PRJNA573114"
+ ],
+ "key_numbers": [
+  "In the proposed frame, TGA appeared 8 times across three species versus about 200 expected after shuffling.",
+  "Of predicted joined-exon sequences, 75% of 820 (Epistylis), 67% of 440 (Vorticella) and 55% of 1,100 (Campanella) appeared in two or more RNA reads."
+ ],
+ "lineage": null,
+ "methods": [
+  "Detecting short-intron arrays in long DNA reads",
+  "Matching predicted joined sequences to RNA reads"
+ ],
+ "nonce": "a4da05d1e29aba75ffe03c2ac95d044c",
+ "organisms": [
+  "Epistylis hentscheli",
+  "Vorticella campanula",
+  "Campanella sinica"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1038/srep18087"
+  },
+  {
+   "id": "doi:10.1016/j.xgen.2025.100853"
+  },
+  {
+   "id": "doi:10.1016/j.funbio.2011.11.009"
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0161476"
+  },
+  {
+   "id": "doi:10.1016/j.cub.2016.12.057"
+  },
+  {
+   "id": "doi:10.1093/molbev/msag252"
+  },
+  {
+   "id": "doi:10.1073/pnas.2536061123"
+  },
+  {
+   "id": "doi:10.1093/molbev/msw166"
+  },
+  {
+   "id": "doi:10.1038/nature14475"
+  },
+  {
+   "id": "doi:10.1093/nar/gkx661"
+  },
+  {
+   "id": "doi:10.1073/pnas.94.8.3811"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "TGA only 8 times versus about 199 expected in proposed frame",
+  "entity": "arrays of 1- and 2-nucleotide exons",
+  "phenomenon": "Splicing joins two sub-codon exons into each codon, encoding protein stretches",
+  "secondary": [],
+  "taxon": "stalked ciliates"
+ },
+ "references_removed": 3
+}

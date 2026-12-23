@@ -1,0 +1,62 @@
+{
+ "claim": "A soil acidobacterium, DASYKS01 sp040005235, and some relatives may carry all three animal enzymes for xylose-extended O-glucosylation, most convincingly an XXYLT1-like gene, acting on bacterial EGF repeats.",
+ "data_inputs": [],
+ "key_numbers": [
+  "The truncated 270-residue bacterial protein shares 54% identity with chicken and 52% with shrew and shark XXYLT1.",
+  "31 of 35 cassette-adjacent EGF repeats in 12 relatives' genomes (focal excluded) had the motif, versus 7 of 72 elsewhere across Acidobacteriota."
+ ],
+ "lineage": null,
+ "methods": [
+  "phmmer PDB search and BLASTP pairwise identities",
+  "Conservation check at presumed catalytic residues"
+ ],
+ "nonce": "bb45b288134dbc9c6a8a2853e8a66eca",
+ "organisms": [
+  "DASYKS01 sp040005235",
+  "UBA5704",
+  "Acidobacteriota"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1038/s41467-017-00255-7"
+  },
+  {
+   "id": "doi:10.1074/jbc.c109.065409"
+  },
+  {
+   "id": "doi:10.1038/nchembio.1927"
+  },
+  {
+   "id": "doi:10.1074/jbc.m111.302406"
+  },
+  {
+   "id": "doi:10.1093/nar/gkab1045"
+  },
+  {
+   "id": "doi:10.1093/nar/gkab776"
+  },
+  {
+   "id": "doi:10.1126/science.ade2574"
+  },
+  {
+   "id": "doi:10.1016/j.jbc.2021.101055"
+  },
+  {
+   "id": "doi:10.1074/jbc.m504783200"
+  },
+  {
+   "id": "doi:10.1126/science.1261093"
+  },
+  {
+   "id": "doi:10.1074/jbc.m117.800102"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "bacterial fragment 52-54% identical to vertebrate XXYLT1 proteins",
+  "entity": "EGF-repeat O-glucosylation extended by xylose",
+  "phenomenon": "Bacterial enzymes attach glucose plus two xyloses to bacterial EGF repeats",
+  "secondary": [],
+  "taxon": "DASYKS01 sp040005235"
+ },
+ "references_removed": 3
+}

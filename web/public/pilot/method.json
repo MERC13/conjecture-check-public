@@ -1,0 +1,47 @@
+{
+ "items": 40,
+ "published": 15,
+ "altered": 10,
+ "entries": 15,
+ "publishedFound": 14,
+ "entryRelated": 13,
+ "entryNone": 2,
+ "groups": {
+  "related": 8,
+  "split": 2,
+  "unsupported": 3,
+  "none": 2
+ },
+ "searches": 27,
+ "listed": 518,
+ "opened": 17,
+ "quotes": 545,
+ "quotesFound": 545,
+ "checks": 973,
+ "supported": 672,
+ "notSupported": 263,
+ "unsettled": 38,
+ "third": 9,
+ "audits": 80,
+ "refused": 54,
+ "easy": 13,
+ "recognised": 4,
+ "unrecognisedFound": 11,
+ "spotted": 41,
+ "spottedOf": 45,
+ "eligible": 138,
+ "swapped": {
+  "not_buildable": 1,
+  "screen": 16
+ },
+ "catalog": 270,
+ "heldBack": 131,
+ "files": [
+  "logs/runs/m2-score.json",
+  "logs/runs/m2-scored-runs.json",
+  "logs/runs/m2-section-5-3-round-2.json",
+  "evidence/pilot/draw.jsonl",
+  "evidence/pilot/verify",
+  "evidence/pilot/outcomes"
+ ]
+}

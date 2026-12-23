@@ -1,0 +1,182 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "taxon",
+  "work": "doi:10.3897/compcytogen.20.198500"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.3897/compcytogen.20.198500"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "taxon",
+  "work": "doi:10.3897/compcytogen.20.198500"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.3897/compcytogen.20.198500"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.3897/compcytogen.20.198500"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "direction",
+  "work": "doi:10.3897/compcytogen.20.198500"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "verified",
+  "quote_index": 3,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.3897/compcytogen.20.198500"
+ },
+ {
+  "credited": false,
+  "id": "q8",
+  "outcome": "verified",
+  "quote_index": 3,
+  "rating_index": 0,
+  "slot": "direction",
+  "work": "doi:10.3897/compcytogen.20.198500"
+ },
+ {
+  "credited": false,
+  "id": "q9",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "entity",
+  "work": "doi:10.1159/000545902"
+ },
+ {
+  "credited": false,
+  "id": "q10",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "phenomenon",
+  "work": "doi:10.1159/000545902"
+ },
+ {
+  "credited": false,
+  "id": "q11",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 1,
+  "slot": "entity",
+  "work": "doi:10.1159/000545902"
+ },
+ {
+  "credited": false,
+  "id": "q12",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "taxon",
+  "work": "doi:10.3897/compcytogen.v6i4.4058"
+ },
+ {
+  "credited": false,
+  "id": "q13",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "entity",
+  "work": "doi:10.3897/compcytogen.v6i4.4058"
+ },
+ {
+  "credited": false,
+  "id": "q14",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "phenomenon",
+  "work": "doi:10.3897/compcytogen.v6i4.4058"
+ },
+ {
+  "credited": false,
+  "id": "q15",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 3,
+  "slot": "taxon",
+  "work": "doi:10.3897/compcytogen.v11i4.14928"
+ },
+ {
+  "credited": false,
+  "id": "q16",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 3,
+  "slot": "entity",
+  "work": "doi:10.3897/compcytogen.v11i4.14928"
+ },
+ {
+  "credited": false,
+  "id": "q17",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 3,
+  "slot": "phenomenon",
+  "work": "doi:10.3897/compcytogen.v11i4.14928"
+ },
+ {
+  "credited": false,
+  "id": "q18",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 4,
+  "slot": "entity",
+  "work": "doi:10.3390/genes15081026"
+ },
+ {
+  "credited": false,
+  "id": "q19",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 4,
+  "slot": "phenomenon",
+  "work": "doi:10.3390/genes15081026"
+ },
+ {
+  "credited": false,
+  "id": "q20",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 4,
+  "slot": "phenomenon",
+  "work": "doi:10.3390/genes15081026"
+ }
+]

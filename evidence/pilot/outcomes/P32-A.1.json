@@ -1,0 +1,83 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "entity",
+  "work": "doi:10.1073/pnas.0609106104"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 1,
+  "slot": "phenomenon",
+  "work": "doi:10.1073/pnas.0609106104"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 3,
+  "slot": "entity",
+  "work": "doi:10.3389/fimmu.2024.1524471"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 3,
+  "slot": "phenomenon",
+  "work": "doi:10.3389/fimmu.2024.1524471"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 4,
+  "slot": "taxon",
+  "work": "doi:10.1073/pnas.0507074103"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 4,
+  "slot": "entity",
+  "work": "doi:10.1073/pnas.0507074103"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 4,
+  "slot": "entity",
+  "work": "doi:10.1073/pnas.0507074103"
+ },
+ {
+  "credited": false,
+  "id": "q8",
+  "outcome": "unverified",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "entity",
+  "work": "doi:10.1101/2023.09.04.556186"
+ },
+ {
+  "credited": false,
+  "id": "q9",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 15,
+  "slot": "phenomenon",
+  "work": "doi:10.1101/2023.09.04.556186"
+ }
+]

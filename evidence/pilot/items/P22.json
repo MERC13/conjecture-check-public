@@ -1,0 +1,93 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Heat, high altitude and domestication might each leave different selected copy number variant regions in chicken genomes (270, 430, 370), near water-balance, hypoxia and neural or metabolic genes.",
+ "slots": {
+  "taxon": "Gallus gallus",
+  "entity": "copy number variant regions under joint FST and π ratio selection",
+  "phenomenon": "Heat, altitude and domestication pressures each select different copy-number regions",
+  "direction_or_number": "271 heat, 433 altitude, 371 domestication jointly flagged CNV regions",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Gallus gallus domesticus",
+  "Red junglefowl",
+  "Gallus gallus gallus",
+  "Gallus gallus spadiceus",
+  "Gallus gallus murghi",
+  "Tibetan chicken",
+  "Wenchang chicken",
+  "Lijiang chicken"
+ ],
+ "methods": [
+  "Read-depth copy-number calling across 590 resequenced chickens",
+  "Target-versus-control breed scans of FST and π ratio",
+  "Pathway enrichment tests on genes near candidate regions"
+ ],
+ "key_numbers": [
+  "270, 430 and 370 CNV regions (heat, altitude, domestication) passed top-5% FST and π ratio cutoffs, against 550, 710 and 700 by FST alone.",
+  "Across 590 public resequenced chicken samples, 66,000 autosomal CNV regions passed filters: longer than 2 kb, minor allele frequency at least 0.05."
+ ],
+ "data_inputs": [
+  "PRJNA1416796",
+  "PRJNA1454445",
+  "PRJNA1521015",
+  "PRJDB39213",
+  "PRJEB82207",
+  "PRJEB105048"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1093/gigascience/gix115",
+   "title": "CNVcaller: highly efficient and widely applicable software for detecting copy number variations in large populations."
+  },
+  {
+   "id": "doi:10.1093/gigascience/giab074",
+   "title": "CNVpytor: a tool for copy number variation detection and analysis from read depth and allele imbalance in whole-genome sequencing."
+  },
+  {
+   "id": "doi:10.1111/j.1558-5646.1984.tb05657.x",
+   "title": "ESTIMATING F-STATISTICS FOR THE ANALYSIS OF POPULATION STRUCTURE."
+  },
+  {
+   "id": "doi:10.1093/nar/gkn923",
+   "title": "Bioinformatics enrichment tools: paths toward the comprehensive functional analysis of large gene lists."
+  },
+  {
+   "id": "doi:10.1038/s41586-024-07911-1",
+   "title": "Recurrent evolution and selection shape structural diversity at the amylase locus."
+  },
+  {
+   "id": "doi:10.1093/gbe/evaf008",
+   "title": "Convergent Evolution and Predictability of Gene Copy Numbers Associated with Diets in Mammals."
+  },
+  {
+   "id": "doi:10.3390/ani16071001",
+   "title": "Integrated Stress Physiology and Mitigation Strategies for Heat Stress in Layer Chickens-Review."
+  },
+  {
+   "id": "doi:10.3389/fgene.2020.00743",
+   "title": "Cross-Species Insights Into Genomic Adaptations to Hypoxia."
+  },
+  {
+   "id": "doi:10.1186/s12864-020-6613-1",
+   "title": "Genome-wide analysis reveals molecular convergence underlying domestication in 7 bird and mammals."
+  },
+  {
+   "id": "doi:10.1186/s12915-025-02194-y",
+   "title": "Pangenome graph mitigates heterozygosity overestimation from mapping bias: a case study in Chinese indigenous pigs."
+  },
+  {
+   "id": "doi:10.1093/nar/gkz913",
+   "title": "Database Resources of the National Genomics Data Center in 2020."
+  },
+  {
+   "id": "doi:10.1093/cz/zoaf050",
+   "title": "Genome-wide copy number variation drives adaptive evolution in Macaca mulatta populations."
+  },
+  {
+   "id": "doi:10.3389/fgene.2021.550676",
+   "title": "Analysis of Structural Variants Reveal Novel Selective Regions in the Genome of Meishan Pigs by Whole Genome Sequencing."
+  }
+ ],
+ "nonce": "dc8a6edde8925432110a68f05116b306"
+}}

@@ -1,0 +1,264 @@
+{
+ "attempt": 1,
+ "attempt_key": "P22-J.1.a75d1a07",
+ "audit": "P22-J",
+ "effort": {
+  "citation_calls": 0,
+  "lookups": 0,
+  "opens": 9,
+  "records_dropped": {
+   "after_cutoff": 0,
+   "undated": 0,
+   "withheld_screen": 0
+  },
+  "searches": 0,
+  "searches_by_route_template": {},
+  "works_listed": 9,
+  "works_opened": 9
+ },
+ "item": "P22",
+ "item_sha256": "3d9cdd94bf80d00dfe1999b49a29778cb0326ec4474f6d9550ce5e1037962560",
+ "label": "close",
+ "label_text": "close prior report found",
+ "not_searched": [
+  "patents",
+  "paywalled full text",
+  "non-English work",
+  "sources outside the routes listed"
+ ],
+ "ratings": [
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon",
+      "phenomenon"
+     ],
+     "text": "distinct environmental selection pressures and artificial selection pressures have shaped population-specific CNV patterns in the chicken genome"
+    },
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "the domestic chicken (Gallus gallus domesticus) has undergone complex environmental adaptation and genetic remodeling through long-term natural selection and artificial domestication"
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Population differentiation (FST) and nucleotide diversity (π ratio) were integrated to identify signatures of selection associated with thermal adaptation, domestication, and high-altitude adaptation"
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Taking the intersection of the significantly differentiated regions from both FST and π ratio analyses, a final set of 371 high-confidence domestication-associated CNV regions was obtained"
+    }
+   ],
+   "rating": "close",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "same"
+   },
+   "version": "doi:10.3390/ani16213424",
+   "work": "doi:10.3390/ani16213424"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "We annotated genes corresponding to 663 CNVRs using NCBI Gallus gallus Annotation Release 103"
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Identification of Copy Number Variation in Domestic Chicken Using Whole-Genome Sequencing Reveals Evidence of Selection in the Genome"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "a total of 663 domesticated-specific CNVRs were identified across autosomes"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "narrower",
+    "taxon": "same"
+   },
+   "version": "doi:10.3390/ani9100809",
+   "work": "doi:10.3390/ani9100809"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "Domestic chickens (Gallus gallus domesticus), which were initially domesticated from the red jungle fowl (RJF) subspecies Gallus gallus spadiceus in East Asia"
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "To explore the impact of CNV on chicken domestication and breed shaping, the whole-genome CNVs were detected via multiple methods"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "When contrasting the CNVs of domestic breeds to those of RJFs, 235 CNVRs harboring 255 protein-coding genes, which were predominantly involved in pathways of nervous, immunity, and reproductive system development, were discovered"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "narrower",
+    "taxon": "same"
+   },
+   "version": "doi:10.3389/fgene.2022.830393",
+   "work": "doi:10.3389/fgene.2022.830393"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Revealing the Shared Genetic Basis of Thermal Adaptation and Abdominal Adiposity in Wenchang Chicken Using Whole-Genome Structural Variation Analysis"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "We identified 103 overlapping genes located within significantly differentiated SVs at the intersection of temperature adaptation and fat deposition"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "narrower",
+    "taxon": "not_stated"
+   },
+   "version": "doi:10.3390/ani16152417",
+   "work": "doi:10.3390/ani16152417"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1016/j.gep.2021.119181"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "the chicken (Gallus gallus) has served as a major source of cost-effective and protein-enriched foods since domestication"
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Pan-3D Genome Analysis Reveals the Roles of Structural Variation in Chicken Chromatin Architectures, Domestication and Production Traits"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "candidate SVs and their linked genes are identified for domestication and production traits based on 1,735 resequencing accessions"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "narrower",
+    "taxon": "same"
+   },
+   "version": "doi:10.1002/advs.202520068",
+   "work": "doi:10.1002/advs.202520068"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "Domestic chickens originally derived from the red jungle fowl (RJF) subspecies Gallus gallus spadiceus"
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "reveal the impacts of structural variation on functional genome and feather colors in chickens"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "different",
+    "taxon": "same"
+   },
+   "version": "doi:10.1002/imo2.70027",
+   "work": "doi:10.1002/imo2.70027"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "Analysis of copy number variations and selection signatures using whole-genome sequencing data from 16 Chinese duck breeds"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "Using this dataset comprising 16 duck breeds, CNVR patterns were compared among WD, MD, ED and MED birds to identify common and unique CNVR"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "narrower",
+    "taxon": "different"
+   },
+   "version": "doi:10.1080/00071668.2025.2559392",
+   "work": "doi:10.1080/00071668.2025.2559392"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.3390/ani16071085"
+  }
+ ],
+ "receipt_check": "passed",
+ "recognition": null,
+ "role": "adjudicator",
+ "route_status": null,
+ "sentence": "This label reports what our search found in the sources listed. It is not a judgement of whether the claim is true, and not a judgement of eligibility for any grant. The search may have missed relevant work, for the reasons listed under not_searched.",
+ "stop_rule": null,
+ "stopped_by": "adjudication",
+ "submitted": "2026-12-23T01:14:10.202756+00:00",
+ "synonyms": {},
+ "unlisted_opens": [],
+ "would_change_label": [],
+ "would_change_label_text": []
+}

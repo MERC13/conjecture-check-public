@@ -1,0 +1,300 @@
+{
+ "attempt": 1,
+ "attempt_key": "P32-B.1.bfa9adaa",
+ "audit": "P32-B",
+ "effort": {
+  "citation_calls": 10,
+  "lookups": 13,
+  "opens": 7,
+  "records_dropped": {
+   "after_cutoff": 0,
+   "undated": 2,
+   "withheld_screen": 5
+  },
+  "searches": 24,
+  "searches_by_route_template": {
+   "R1:T1": 1,
+   "R1:T2": 1,
+   "R1:T5": 1,
+   "R1:T6.1": 1,
+   "R1:T6.2": 1,
+   "R1:T6.3": 1,
+   "R1:T7": 1,
+   "R1:free": 4,
+   "R2:T1": 1,
+   "R2:T2": 1,
+   "R2:free": 1,
+   "R3:T1": 1,
+   "R4:T1": 3,
+   "R4:free": 1,
+   "R6:free": 5
+  },
+  "works_listed": 505,
+  "works_opened": 19
+ },
+ "item": "P32",
+ "item_sha256": "2609a61d8032cb3c981bd02dc005e413bdd3cca9ea063e40afb613f2d19c9114",
+ "label": "related",
+ "label_text": "related prior work found",
+ "not_searched": [
+  "patents",
+  "paywalled full text",
+  "non-English work",
+  "sources outside the routes listed"
+ ],
+ "ratings": [
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "Here, we show that marsupials have an additional TCR (TCRmu) that has V, D, and J that are either somatically recombined, as in conventional TCRs"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.1073/pnas.0609106104",
+   "work": "doi:10.1073/pnas.0609106104"
+  },
+  {
+   "basis": "attributed",
+   "quotes": [
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "The opossum TRM locus is located on chromosome 3q, unlinked to the conventional TCR loci"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "The N-terminal V domain of the TCRμ chain is encoded by an exon assembled by recombination of Vμ, Dμ and Jμ gene segments to create a highly diverse, clonally specific repertoire."
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.1007/s00251-023-01320-w",
+   "work": "doi:10.1007/s00251-023-01320-w"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "This novel locus contains V, D, and J gene segments that undergo V(D)J recombination, albeit with a limited number of gene segments in most squamate species."
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.3389/fimmu.2024.1524471",
+   "work": "doi:10.3389/fimmu.2024.1524471"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.4049/jimmunol.0902774"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1073/pnas.0507074103"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1007/s00251-020-01183-5"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1073/pnas.1010166107"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1371/journal.pbio.0060157"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/gbe/evad028"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/s41598-026-67205-6"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "We describe a population of γμTCRs found exclusively in non-eutherian mammals that consist of a two-domain (Vγ-Cγ) γ-chain paired to a three-domain (Vμ-Vμj-Cμ) μ-chain."
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "γμTCRs were characterized by restricted diversity in the Vγ and Vμj domains and a highly diverse unpaired Vμ domain."
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "different"
+   },
+   "version": "doi:10.1126/science.abe7070",
+   "work": "doi:10.1126/science.abe7070"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1073/pnas.1600674113"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1126/sciadv.adw1273"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.32607/actanaturae.27905"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/jimmun/vkag192"
+  },
+  {
+   "rating": "unrelated",
+   "work": "pmid:42358008"
+  },
+  {
+   "rating": "unrelated",
+   "work": "pmid:28433528"
+  },
+  {
+   "rating": "unrelated",
+   "work": "pmid:26537385"
+  },
+  {
+   "rating": "unrelated",
+   "work": "pmid:42946918"
+  }
+ ],
+ "receipt_check": "passed",
+ "recognition": {
+  "pointer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "recognised": false
+ },
+ "role": "auditor",
+ "route_status": {
+  "R1": {
+   "failed": 0,
+   "ok": 7,
+   "planned": 7,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R2": {
+   "failed": 0,
+   "ok": 2,
+   "planned": 2,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R3": {
+   "failed": 0,
+   "ok": 1,
+   "planned": 1,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R4": {
+   "failed": 0,
+   "ok": 0,
+   "planned": 1,
+   "rate_limited": 1,
+   "skipped_budget": 0,
+   "status": "rate_limited"
+  },
+  "R5": {
+   "failed": 0,
+   "ok": 12,
+   "planned": 13,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok",
+   "withheld": 1
+  },
+  "R6": {
+   "failed": 0,
+   "ok": 5,
+   "planned": 5,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R7": {
+   "calls": 10,
+   "ok": 8,
+   "planned": 8,
+   "status": "ok"
+  }
+ },
+ "sentence": "This label reports what our search found in the sources listed. It is not a judgement of whether the claim is true, and not a judgement of eligibility for any grant. The search may have missed relevant work, for the reasons listed under not_searched.",
+ "stop_rule": {
+  "counted": 5,
+  "first_met_after": 5,
+  "met": true,
+  "overshoot": 0
+ },
+ "stopped_by": "rule",
+ "submitted": "2026-12-22T21:41:27.501569+00:00",
+ "synonyms": {
+  "entity": [
+   "novel TCR locus",
+   "TCR-like locus",
+   "fifth antigen receptor locus"
+  ],
+  "phenomenon": [
+   "V(D)J recombination",
+   "TCR-like chain",
+   "pre-T cell receptor alpha"
+  ],
+  "taxon": [
+   "Selachimorpha",
+   "Selachii",
+   "dogfish"
+  ]
+ },
+ "unlisted_opens": [],
+ "would_change_label": [
+  "same_phenomenon_publication",
+  "database_record"
+ ],
+ "would_change_label_text": [
+  "a publication or preprint reporting the same Somatic rearrangement producing a fifth TCR-like chain or V-bearing pre-T alpha relative in sharks",
+  "a database record linking extra V-D-J locus and Somatic rearrangement producing a fifth TCR-like chain or V-bearing pre-T alpha relative"
+ ]
+}

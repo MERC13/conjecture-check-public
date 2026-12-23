@@ -1,0 +1,104 @@
+[
+ {
+  "agent_definition_sha256": "7a9cdb387a70e352c1f0a9561fdc263e1e1ae2b234dbdd66d4bc97a2ae8e19c4",
+  "agent_model": "claude-opus-5-5",
+  "code_files": 36,
+  "code_sha256": "5efde049d6f63a2141a2e2644bf1940f3d1e44f2f42cde297a7902db9b99b911",
+  "model": "claude-opus-5-5",
+  "prompt_template_sha256": {
+   "adjudicator": "747d534afeed4b477ba69d471be8769bfe47d5f57cfc272f61efd3e08f767e3c",
+   "auditor": "3b608c4aeb199a26c8bea182670e633c303cc1873fcd77b849629d7ca3fc9dcc",
+   "checker": "c5d16347595db00b3ab81baebf27965f4c5231e90de9cf0af74840f808d803da",
+   "judge": "9160ff182ba76b794c5e7e70488df4cc8e4e1d25cd25ca067704a928f26e062d",
+   "spotter": "deef65ee9a89e6fd2fe7cba92d0330c3290094690f00d1b506fd79f0798173db",
+   "verifier": "fd19033656d5da01f82c23f4cff76e66511cbd008053de150363775373bb8be9",
+   "writer": "80d1bc2e04c9a3175cdc4187328ecb88d9100e99795e6aad675fa252f0e613f5"
+  },
+  "protocol_sha256": "6be227b801ca2471980f954673de6e28c4ad68c3e7ea7cb1c5b4d31bb97966a4",
+  "python": "3.13.14",
+  "secret_sha256": "5c7c7c558fe2cc62dcc19cd08935f7ae8cccad493467090aaa52af5bf05dfacb",
+  "step": "protocol freeze (D38)",
+  "t": "2026-12-21T21:07:55+00:00",
+  "tests": "890 passed"
+ },
+ {
+  "agent_definition_sha256": "7a9cdb387a70e352c1f0a9561fdc263e1e1ae2b234dbdd66d4bc97a2ae8e19c4",
+  "code_sha256": "8fafc64fea3a5c437b367c2b792d44abd831ad0dd46239d92d95a39eff6740b5",
+  "model": "claude-opus-5-5",
+  "protocol_sha256": "ec8554964e064bc22826a84e6404eb6893b53d3ee014f7f53bd8b08dac305f35",
+  "python": "3.13.14",
+  "step": "amendment A1 (D39)",
+  "t": "2026-12-21T21:54:15+00:00",
+  "tests": "893 passed"
+ },
+ {
+  "agent_definition_sha256": "7a9cdb387a70e352c1f0a9561fdc263e1e1ae2b234dbdd66d4bc97a2ae8e19c4",
+  "code_sha256": "9f29bd8ceb35fca6ddd766445cb153cbc3f33fbddf25e25220de17021f7a2c06",
+  "model": "claude-opus-5-5",
+  "protocol_sha256": "907ac0098912ce44d986b4a9a3710d172dd1c1b34944169e727ad5d1801d0cbc",
+  "python": "3.13.14",
+  "step": "amendment A2 (D40)",
+  "t": "2026-12-21T22:29:37+00:00",
+  "tests": "894 passed"
+ },
+ {
+  "agent_definition_sha256": "10fe41b20f33c47a167e46a04e11abbce58f93f97d757a4ab429c0d42951b81e",
+  "code_sha256": "9c9ff01dd6b7c0010b311a0103f481ddc4c27643bffabcfa65e1328e05b6f418",
+  "model": "claude-opus-5-5",
+  "protocol_sha256": "93a82e82d384cf5a1490e4f8b74a21a449d529fb46125e9ddbb8f9e9dd1beb04",
+  "python": "3.13.14",
+  "step": "amendment A3 (D41)",
+  "t": "2026-12-22T02:20:51+00:00",
+  "tests": "898 passed"
+ },
+ {
+  "agent_definition_sha256": "10fe41b20f33c47a167e46a04e11abbce58f93f97d757a4ab429c0d42951b81e",
+  "code_sha256": "9c9ff01dd6b7c0010b311a0103f481ddc4c27643bffabcfa65e1328e05b6f418",
+  "model": "claude-opus-5-5",
+  "protocol_sha256": "93a82e82d384cf5a1490e4f8b74a21a449d529fb46125e9ddbb8f9e9dd1beb04",
+  "python": "3.13.17",
+  "step": "python build changed, code and protocol unchanged (D42)",
+  "t": "2026-12-22T04:34:07+00:00",
+  "tests": "898 passed"
+ },
+ {
+  "agent_definition_sha256": "10fe41b20f33c47a167e46a04e11abbce58f93f97d757a4ab429c0d42951b81e",
+  "code_sha256": "591a3157b1f37a4986a9937ed9aaddfae8c9f662bd8669d0132f0b6b2e2863e3",
+  "model": "claude-opus-5-5",
+  "protocol_sha256": "6bfb44109da692ade5e7a18a617d2300d8bf0d5d406c0cd944052657021c4ee1",
+  "python": "3.13.17",
+  "step": "amendment A4 (D43)",
+  "t": "2026-12-22T06:14:05+00:00",
+  "tests": "899 passed"
+ },
+ {
+  "agent_definition_sha256": "10fe41b20f33c47a167e46a04e11abbce58f93f97d757a4ab429c0d42951b81e",
+  "code_sha256": "c9735b0da81b2c36d1690dcff0ead6f77546c175e4a5abe0f2a9154187752001",
+  "model": "claude-opus-5-5",
+  "protocol_sha256": "2e1bec6a5d163f3a84e91fa26a2cf3b9a1c5a8b835a21cd9e1f77a7ccfe65bde",
+  "python": "3.13.17",
+  "step": "amendment A5 (D44)",
+  "t": "2026-12-22T08:13:33+00:00",
+  "tests": "904 passed"
+ },
+ {
+  "agent_definition_sha256": "10fe41b20f33c47a167e46a04e11abbce58f93f97d757a4ab429c0d42951b81e",
+  "code_sha256": "fd9848a778ffd0eab3db89d30eb2aa307ffe64c80b66ed38fabfde1a3d1003ec",
+  "model": "claude-opus-5-5",
+  "protocol_sha256": "1fb32a39a45276836f8997b16612796532919af499a00d66837018883dbcf58e",
+  "python": "3.13.17",
+  "step": "amendment A6 (D46)",
+  "t": "2026-12-22T09:27:13+00:00",
+  "tests": "907 passed"
+ },
+ {
+  "agent_definition_sha256": "10fe41b20f33c47a167e46a04e11abbce58f93f97d757a4ab429c0d42951b81e",
+  "code_sha256": "aacfa7527911727a1c2e99030abf057a69259e69059acffa9c58c91cbabed36a",
+  "model": "claude-opus-5-5",
+  "protocol_sha256": "a049be5f74fd6d1156f08583da784e08de58080d05667bd38283d185561b1415",
+  "python": "3.13.17",
+  "step": "amendment A7 (D48)",
+  "t": "2026-12-22T15:26:03+00:00",
+  "tests": "912 passed"
+ }
+]

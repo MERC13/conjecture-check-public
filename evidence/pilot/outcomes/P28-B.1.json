@@ -1,0 +1,110 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.1371/journal.pbio.1001213"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.1371/journal.pbio.1001213"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 11,
+  "slot": "entity",
+  "work": "doi:10.1073/pnas.0502859102"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 11,
+  "slot": "phenomenon",
+  "work": "doi:10.1073/pnas.0502859102"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 13,
+  "slot": "entity",
+  "work": "doi:10.1074/jbc.m111.230094"
+ },
+ {
+  "credited": true,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 13,
+  "slot": "phenomenon",
+  "work": "doi:10.1074/jbc.m111.230094"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 16,
+  "slot": "entity",
+  "work": "doi:10.1016/b978-0-12-407757-7.00017-7"
+ },
+ {
+  "credited": true,
+  "id": "q8",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 16,
+  "slot": "phenomenon",
+  "work": "doi:10.1016/b978-0-12-407757-7.00017-7"
+ },
+ {
+  "credited": false,
+  "id": "q9",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 17,
+  "slot": "entity",
+  "work": "doi:10.1016/s0378-1119(98)00142-5"
+ },
+ {
+  "credited": false,
+  "id": "q10",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 17,
+  "slot": "phenomenon",
+  "work": "doi:10.1016/s0378-1119(98)00142-5"
+ },
+ {
+  "credited": false,
+  "id": "q11",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 18,
+  "slot": "entity",
+  "work": "doi:10.1021/acssynbio.1c00278"
+ },
+ {
+  "credited": true,
+  "id": "q12",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 18,
+  "slot": "phenomenon",
+  "work": "doi:10.1021/acssynbio.1c00278"
+ }
+]

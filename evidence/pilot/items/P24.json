@@ -1,0 +1,67 @@
+{
+ "claim": "A common, frameshifted reference allele of human SRL may lower cardiac and skeletal-muscle levels of long-form sarcalumenin and make most of it shorter, because splicing partly bypasses the frameshift.",
+ "data_inputs": [
+  "SRP439857",
+  "SRP526608",
+  "SRP602591",
+  "SRP614107"
+ ],
+ "key_numbers": [
+  "Among 58 heterozygotes called at an exploratory cutoff via a linked marker, heart/muscle reference-allele exon reads were 0.39-fold the deletion allele's (95% CI 0.35-0.44).",
+  "Among long-read adult heart and muscle transcripts, 700 of 760 reference-allele long-form mRNAs (92%) encoded the shortened form or proteins of comparable length."
+ ],
+ "lineage": null,
+ "methods": [
+  "Translating both alleles and locating the stop codon",
+  "Comparing macaque exon ends and primate spacing"
+ ],
+ "nonce": "ba8bea54704208ca42878964565eb5d5",
+ "organisms": [
+  "human"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1007/s00439-024-02715-9"
+  },
+  {
+   "id": "doi:10.1126/science.1215040"
+  },
+  {
+   "id": "doi:10.1093/database/baw124"
+  },
+  {
+   "id": "doi:10.1101/gr.246462.118"
+  },
+  {
+   "id": "doi:10.1074/jbc.m406618200"
+  },
+  {
+   "id": "doi:10.1038/s41467-022-32821-z"
+  },
+  {
+   "id": "doi:10.1038/s42256-024-00801-1"
+  },
+  {
+   "id": "doi:10.1038/s41588-025-02087-4"
+  },
+  {
+   "id": "doi:10.1093/cvr/cvm019"
+  },
+  {
+   "id": "doi:10.1152/ajpheart.00946.2008"
+  },
+  {
+   "id": "doi:10.1016/j.molcel.2006.05.018"
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0059333"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "reference allele gives 0.39 times deletion allele's long-form exon reads (exploratory heterozygote calls)",
+  "entity": "long form of sarcalumenin",
+  "phenomenon": "Two reference copies give less long-form protein, mostly a shortened version",
+  "secondary": [],
+  "taxon": "human"
+ }
+}

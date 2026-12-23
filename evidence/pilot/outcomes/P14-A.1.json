@@ -1,0 +1,74 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.2147/ptt.s545695"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.2147/ptt.s545695"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.2147/ptt.s545695"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 0,
+  "slot": "direction",
+  "work": "doi:10.2147/ptt.s545695"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 8,
+  "slot": "entity",
+  "work": "doi:10.1093/molbev/mst128"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 8,
+  "slot": "phenomenon",
+  "work": "doi:10.1093/molbev/mst128"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 10,
+  "slot": "entity",
+  "work": "doi:10.1093/genetics/159.3.1191"
+ },
+ {
+  "credited": false,
+  "id": "q8",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 10,
+  "slot": "phenomenon",
+  "work": "doi:10.1093/genetics/159.3.1191"
+ }
+]

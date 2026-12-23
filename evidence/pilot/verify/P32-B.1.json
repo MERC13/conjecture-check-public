@@ -1,0 +1,40 @@
+{
+ "checks": [
+  {
+   "quote_index": 1,
+   "rating_index": 0,
+   "status": "found",
+   "where": "europepmc_abstract"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 1,
+   "status": "found",
+   "where": "fulltext"
+  },
+  {
+   "quote_index": 2,
+   "rating_index": 1,
+   "status": "found",
+   "where": "fulltext"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 2,
+   "status": "found",
+   "where": "europepmc_abstract"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 10,
+   "status": "found",
+   "where": "europepmc_abstract"
+  },
+  {
+   "quote_index": 2,
+   "rating_index": 10,
+   "status": "found",
+   "where": "europepmc_abstract"
+  }
+ ]
+}

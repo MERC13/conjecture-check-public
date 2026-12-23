@@ -1,0 +1,83 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "entity",
+  "work": "doi:10.1038/s41586-023-06933-5"
+ },
+ {
+  "credited": true,
+  "id": "q2",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 0,
+  "slot": "phenomenon",
+  "work": "doi:10.1038/s41586-023-06933-5"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "entity",
+  "work": "pmcid:PMC13174262"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 2,
+  "slot": "phenomenon",
+  "work": "pmcid:PMC13174262"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 3,
+  "slot": "taxon",
+  "work": "doi:10.1038/s41467-019-11312-8"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 3,
+  "slot": "entity",
+  "work": "doi:10.1038/s41467-019-11312-8"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 9,
+  "slot": "entity",
+  "work": "doi:10.1038/s41598-020-77381-8"
+ },
+ {
+  "credited": true,
+  "id": "q8",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 9,
+  "slot": "phenomenon",
+  "work": "doi:10.1038/s41598-020-77381-8"
+ },
+ {
+  "credited": false,
+  "id": "q9",
+  "outcome": "not_supported",
+  "quote_index": 2,
+  "rating_index": 9,
+  "slot": "taxon",
+  "work": "doi:10.1038/s41598-020-77381-8"
+ }
+]

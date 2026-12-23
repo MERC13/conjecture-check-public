@@ -1,0 +1,67 @@
+{
+ "claim": "LINE-1 may have reverse transcribed mature egg piRNAs into short genomic inserts in primates and guinea pigs; one scan found 6,300 such mouse lemur inserts versus 84 in a reversed control.",
+ "data_inputs": [
+  "PRJNA1050220",
+  "PRJNA1392617",
+  "PRJNA1474875",
+  "PRJNA272542",
+  "PRJNA506245",
+  "PRJNA603337"
+ ],
+ "key_numbers": [
+  "In a single scan, mouse lemur had 6,300 qualifying inserts against 84 in the backward-sequence control, a control that may underestimate background.",
+  "Sense-strand matches to main egg piRNA clusters covered 38% of mouse lemur, 39% of guinea pig and 11% of human inserts."
+ ],
+ "lineage": null,
+ "methods": [
+  "Scan of mammal genomes for piRNA-sized inserts",
+  "Matching inserts to clusters, random-window control"
+ ],
+ "nonce": "c011dcd356a23b764f02f86f489db5a7",
+ "organisms": [
+  "Microcebus murinus",
+  "human",
+  "guinea pig",
+  "macaque",
+  "lemurs",
+  "Varecia rubra",
+  "aye-aye",
+  "marmoset"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1371/journal.pgen.0020205"
+  },
+  {
+   "id": "doi:10.1016/j.xgen.2026.101165"
+  },
+  {
+   "id": "doi:10.1038/s41467-019-11312-8"
+  },
+  {
+   "id": "doi:10.1186/s13059-024-03214-w"
+  },
+  {
+   "id": "doi:10.1101/gr.219022.116"
+  },
+  {
+   "id": "doi:10.1101/gad.1803909"
+  },
+  {
+   "id": "doi:10.1038/s41586-023-06933-5"
+  },
+  {
+   "id": "doi:10.1126/sciadv.1501482"
+  },
+  {
+   "id": "doi:10.1101/gr.180802.114"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "6,319 such inserts in mouse lemur, versus 84 in the backward-sequence control",
+  "entity": "retrotransposon LINE-1 and egg piRNAs",
+  "phenomenon": "egg piRNAs reverse transcribed back into genomic DNA as short inserts",
+  "secondary": [],
+  "taxon": "primates and guinea pigs"
+ }
+}

@@ -1,0 +1,3283 @@
+{
+ "link": "https://conjectures.claude.com/c/",
+ "heldBack": 131,
+ "groups": {
+  "related": 8,
+  "split": 2,
+  "unsupported": 3,
+  "none": 2
+ },
+ "entries": [
+  {
+   "n": 1,
+   "t": "Some stalked ciliates may assemble codons by splicing arrays of tens to hundreds of 1- and 2-nucleotide exons"
+  },
+  {
+   "n": 2,
+   "t": "Frameshifted chloroplast genes in some Cladophora algae may yield in-frame mRNAs that lack the inserted nucleotides"
+  },
+  {
+   "n": 4,
+   "t": "Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid"
+  },
+  {
+   "n": 5,
+   "t": "Genes of the alga Emiliania huxleyi may carry a modified base mainly on their sense strand"
+  },
+  {
+   "n": 6,
+   "t": "Short protein repeats may specify the DNA targets of some Dam-related methyltransferases in tailed phages"
+  },
+  {
+   "n": 7,
+   "t": "CRISPR-like arrays in diverse microbes may capture whole foreign genes"
+  },
+  {
+   "n": 8,
+   "t": "Lamprey antibody-producing cells may routinely lose heterozygosity from the antibody gene VLRB to the telomere"
+  },
+  {
+   "n": 9,
+   "t": "A mouse gut bacterium may vary a surface protein by accurately copying dozens of stored templates"
+  },
+  {
+   "n": 10,
+   "t": "Some soil protists may recode their mitochondrial RNA from U to G at hundreds of sites"
+  },
+  {
+   "n": 11,
+   "t": "Some Bacteroides with a predicted defense cassette may bear an unidentified DNA modification at RGATCY sites"
+  },
+  {
+   "n": 12,
+   "t": "A gut phage recombinase may shuffle nonidentical repeats within a gene"
+  },
+  {
+   "n": 13,
+   "t": "Some bacteria may import the di-iron cofactor of their [FeFe]-hydrogenase instead of building it"
+  },
+  {
+   "n": 14,
+   "t": "Unlike other mammals, some jerboas may lack gamma-delta T cells through loss of their receptor genes"
+  },
+  {
+   "n": 15,
+   "t": "Some genes in the marine alga Storeatula may evolve by shuffling exons only one codon long"
+  },
+  {
+   "n": 17,
+   "t": "Paddle worms may trans-splice signal-peptide-like exons onto RNAs from genes on other chromosomes"
+  },
+  {
+   "n": 18,
+   "t": "A sesame L1 retrotransposon may copy many host mRNAs into ribosomal DNA"
+  },
+  {
+   "n": 19,
+   "t": "A freshwater myxobacterium may restore dozens of interrupted kinase genes by precisely excising DNA elements"
+  },
+  {
+   "n": 20,
+   "t": "Ribosomes in amphipod testes may insert glutamine at several stop codons along certain mRNAs"
+  },
+  {
+   "n": 21,
+   "t": "Treble-clef zinc fingers of some bacterial genomic islands may read insertion sites segment by segment"
+  },
+  {
+   "n": 22,
+   "t": "Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family"
+  },
+  {
+   "n": 23,
+   "t": "Some repeat proteins of Wolbachia and insects may recognize insect rRNA genes one base per repeat"
+  },
+  {
+   "n": 24,
+   "t": "A marine kinetoplastid may build some mitochondrial mRNAs from overlapping guide RNA templates rather than from genes"
+  },
+  {
+   "n": 25,
+   "t": "The human noncoding RNA LINC03112 may encode a peptide conserved across jawed vertebrates"
+  },
+  {
+   "n": 26,
+   "t": "Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RNase L"
+  },
+  {
+   "n": 27,
+   "t": "A wastewater phage may replace both adenine and thymine in its DNA with modified bases"
+  },
+  {
+   "n": 28,
+   "t": "A landfill virus, and perhaps its clade, may replace most DNA adenine with an unidentified modified adenine"
+  },
+  {
+   "n": 29,
+   "t": "Viral tRNAs with two anticodon-like loops may read 8–16 nucleotides as a single codon"
+  },
+  {
+   "n": 30,
+   "t": "Mitochondria of two marine protists may encode most prolines with four-base codons"
+  },
+  {
+   "n": 31,
+   "t": "A family of phage nucleases may use short RNA guides to cut DNA at 8-bp sites"
+  },
+  {
+   "n": 32,
+   "t": "The natural substrate of Escherichia coli’s second β-galactosidase, Ebg, may be galactosyl-hydroxylysine from collagen"
+  },
+  {
+   "n": 33,
+   "t": "Some stony corals may encode catalytically active homologs of the bacterial restriction enzyme Eco29kI"
+  },
+  {
+   "n": 34,
+   "t": "Animal genomes contain inteins that may move between DNA polymerase genes of Polinton transposons"
+  },
+  {
+   "n": 35,
+   "t": "The common ancestor of sponges and cnidarians may have retained the histidine biosynthesis pathway"
+  },
+  {
+   "n": 36,
+   "t": "Some bdelloid rotifers may make chorismate through a complete shikimate pathway encoded in their own genomes"
+  },
+  {
+   "n": 37,
+   "t": "Wolbachia TALE-like proteins may cause targeted, heritable mutations in insect rRNA genes"
+  },
+  {
+   "n": 38,
+   "t": "Hummingbirds may have lost both MHC class I antigen presentation and CD8 T cells"
+  },
+  {
+   "n": 39,
+   "t": "Some Mucorales molds may inherit a giant-virus-derived genome split into hundreds of small extrachromosomal DNAs"
+  },
+  {
+   "n": 40,
+   "t": "RNA editing of a green-algal endosymbiont’s mRNA may turn many stop-codon-rich transcripts into protein-coding mRNAs within marine plankton"
+  },
+  {
+   "n": 42,
+   "t": "Some large phages may read the quadruplet CGGN as a single codon for leucine or glutamate"
+  },
+  {
+   "n": 43,
+   "t": "A natural glycine tRNA may read four-base codons in an order of gut bacteria"
+  },
+  {
+   "n": 44,
+   "t": "Long zinc-finger arrays in some giant viruses may direct fused nucleases to specific DNA sequences"
+  },
+  {
+   "n": 45,
+   "t": "Two proteins of some aquatic phages may pair residue by residue as long antiparallel strands"
+  },
+  {
+   "n": 46,
+   "t": "Trans-splicing may provide hundreds of unrelated proteins with signal peptides in acantharians or their symbionts"
+  },
+  {
+   "n": 48,
+   "t": "SR1 bacteria with a variant genetic code may carry genes that their bacterial hosts translate"
+  },
+  {
+   "n": 49,
+   "t": "Moth and butterfly chromosomes may be partly built by joining short fragments of other chromosomes"
+  },
+  {
+   "n": 50,
+   "t": "Sea cucumbers may expand their genome’s coding capacity by assembling diverse receptors through somatic transposition"
+  },
+  {
+   "n": 51,
+   "t": "Some phage GIY-YIG nucleases may recognize DNA through a code of two bases per protein repeat"
+  },
+  {
+   "n": 52,
+   "t": "Sharks and their relatives may delete CD3 genes in somatic cells by excising a piggyBac transposon"
+  },
+  {
+   "n": 53,
+   "t": "In some brown algae, an EsV-1-7 repeat protein may direct meiotic crossovers to specific DNA sequences"
+  },
+  {
+   "n": 54,
+   "t": "Naidid worms may precisely excise DNA between direct repeats in nerve cells"
+  },
+  {
+   "n": 55,
+   "t": "Gar cells may switch expression between two CD2-family genes by somatic DNA inversion"
+  },
+  {
+   "n": 56,
+   "t": "Some bacterial proteins may recognize phage genes using tandem repeats that each match three codons"
+  },
+  {
+   "n": 57,
+   "t": "An uncultured kinetoplastid may insert guanosine or inosine, not just uridine, into its mitochondrial mRNAs"
+  },
+  {
+   "n": 58,
+   "t": "Some archaea may splice Cas12f tracrRNA to crRNA much as they join tRNA exons"
+  },
+  {
+   "n": 59,
+   "t": "Phage nuclease-like proteins may use tandem DUF7487 repeats to recognize a neighboring gene codon by codon"
+  },
+  {
+   "n": 60,
+   "t": "Bdelloid rotifers may precisely excise hundreds of DNA segments from the genome in most of their cells"
+  },
+  {
+   "n": 63,
+   "t": "Bacterial tRNAs with D loops exceeding 100 nucleotides may form a family encoded near extra synthetases"
+  },
+  {
+   "n": 65,
+   "t": "Repeated RSEΦR motifs may mark linkers or protease cleavage sites in large proteins of Omnitrophales bacteria"
+  },
+  {
+   "n": 66,
+   "t": "A fungal mitochondrial code may split normally synonymous codons AGU and AGC between serine and arginine"
+  },
+  {
+   "n": 67,
+   "t": "Valine tRNAs may routinely skip stop codons to continue translation in some fungal mitochondria"
+  },
+  {
+   "n": 68,
+   "t": "Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes"
+  },
+  {
+   "n": 69,
+   "t": "The tRNA-splicing enzymes EndA and RtcB may also splice many mRNAs in Asgard archaea"
+  },
+  {
+   "n": 70,
+   "t": "A sea-floor euglenid may edit cytidine to uridine at about 90 conserved positions in nuclear rRNA"
+  },
+  {
+   "n": 72,
+   "t": "A natural tRNA encoded by soil viruses may decode five bases as one amino acid"
+  },
+  {
+   "n": 73,
+   "t": "Several tarsonemid mites may restore reading frames by excising short transposon-like elements from somatic DNA"
+  },
+  {
+   "n": 74,
+   "t": "Ribosomes of Symbiodiniaceae algae may translate some retrotransposons by stepping back one base at stop codons"
+  },
+  {
+   "n": 75,
+   "t": "Megabase chromosome segments may be ordered differently in haploid and somatic cells of the placozoan Trichoplax"
+  },
+  {
+   "n": 76,
+   "t": "Some receptors of soil bacteria may recognize individual peptide residues through pockets that coevolve with them"
+  },
+  {
+   "n": 77,
+   "t": "Polintons, DNA viruses of a tunicate, may store antisense gene fragments in CRISPR-like arrays"
+  },
+  {
+   "n": 78,
+   "t": "Some giant phages may diversify a protein by copying stored DNA cassettes into its gene"
+  },
+  {
+   "n": 79,
+   "t": "Some deep-sea bristlemouth fishes may inherit just one heavy-chain and one light-chain antibody gene, both preassembled"
+  },
+  {
+   "n": 80,
+   "t": "A brook lamprey may somatically rebuild incomplete immunoglobulin V-type genes from donor segments"
+  },
+  {
+   "n": 81,
+   "t": "A divergent aspartyl-tRNA synthetase may enable bacteria to translate a gene with 11–20 stop codons"
+  },
+  {
+   "n": 82,
+   "t": "Some phage and bacterial TIGR-Tas guides may recognize overlapping half-sites, and others may target protein-coding DNA"
+  },
+  {
+   "n": 83,
+   "t": "A prophage group I ribozyme lacking a 5′ exon may naturally circularize its downstream RNA"
+  },
+  {
+   "n": 84,
+   "t": "Hundreds of helical-repeat proteins may each specify one T-to-G change in a peat protist’s mitochondrial RNA"
+  },
+  {
+   "n": 85,
+   "t": "RNA of some toti-like viruses may enter the nucleus and acquire host exons by trans-splicing"
+  },
+  {
+   "n": 86,
+   "t": "Amoebophrya-like protists may read some UAG stop codons as alanine and skip the next nucleotide"
+  },
+  {
+   "n": 87,
+   "t": "An RNA-editing enzyme may have directed heritable mitochondrial DNA mutations in abaca and related bananas"
+  },
+  {
+   "n": 88,
+   "t": "A caddisfly may trans-splice noncoding RNAs onto mRNAs from many Z-linked genes, almost exclusively in males"
+  },
+  {
+   "n": 89,
+   "t": "Normally synonymous codons UGU and UGC may encode cysteine and tryptophan, respectively, in pygmy woodlouse mitochondria"
+  },
+  {
+   "n": 90,
+   "t": "Some gut phages may use codon choice to space chemical marks along one DNA strand"
+  },
+  {
+   "n": 92,
+   "t": "Tandem arrays of one-codon exons may encode a variable segment in fungal proteins with the HET cell-death domain"
+  },
+  {
+   "n": 93,
+   "t": "Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA"
+  },
+  {
+   "n": 94,
+   "t": "Incomplete genes in a pencil urchin may yield CUB domains with a variable, aromatic-rich face"
+  },
+  {
+   "n": 95,
+   "t": "A diversity-generating retroelement in equid gut bacteria may rewrite entire peptide cores behind a conserved leader"
+  },
+  {
+   "n": 97,
+   "t": "Nicks or labile bases in template-strand DNA may mark RNA editing sites in Filamoeba mitochondria"
+  },
+  {
+   "n": 98,
+   "t": "Some phages and mobile elements may use host CRISPR guides to chemically modify their own DNA"
+  },
+  {
+   "n": 99,
+   "t": "Nascent proteins of some dinoflagellates may influence which guanines are modified in their own mRNAs"
+  },
+  {
+   "n": 100,
+   "t": "Some double-stranded RNA viruses of plants may have introns that the host spliceosome removes"
+  },
+  {
+   "n": 101,
+   "t": "The parasite Toxoplasma gondii may lower its minimum intron length for splicing in early oocysts"
+  },
+  {
+   "n": 103,
+   "t": "Some algae, protists, ferns, and conifers may have two additional SMC families that form a complex"
+  },
+  {
+   "n": 104,
+   "t": "Sea anemones may somatically assemble and diversify a split SRCR receptor gene using silent exon copies"
+  },
+  {
+   "n": 105,
+   "t": "A cyanobacterial CRISPR system may acquire spacers from foreign mRNA cleaved on translating ribosomes"
+  },
+  {
+   "n": 108,
+   "t": "Some lake phages may encode part of a protein in CRISPR-like spacers copied from host chromosomes"
+  },
+  {
+   "n": 109,
+   "t": "Foraminifera may sense shortages of individual charged tRNAs through ribosomal frameshifts that produce dedicated zinc-finger proteins"
+  },
+  {
+   "n": 110,
+   "t": "Some gut Clostridia may acquire genes from other bacteria by reverse transcribing whole mRNAs"
+  },
+  {
+   "n": 111,
+   "t": "Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids"
+  },
+  {
+   "n": 112,
+   "t": "Horse gut bacteria may use distinct DNA sequences to encode near-exact fragments of host antibodies"
+  },
+  {
+   "n": 113,
+   "t": "The parasitic worm Neoechinorhynchus agilis may remove hairpin-forming introns from its mRNAs without the spliceosome"
+  },
+  {
+   "n": 114,
+   "t": "A ciliate long noncoding RNA may donate a spliced leader and select some targets by base-pairing"
+  },
+  {
+   "n": 115,
+   "t": "Ectocarpales brown seaweeds may shuffle receptor exons into new, heritable combinations at an intronic palindrome"
+  },
+  {
+   "n": 117,
+   "t": "Fungal helicases encoded near chromosome ends may also contain the fold of tyrosine recombinases"
+  },
+  {
+   "n": 118,
+   "t": "Some soil virus tRNAs may read the stop codon UAG as part of a four-nucleotide codon"
+  },
+  {
+   "n": 119,
+   "t": "DNA methylation in Naegleria amoebae may target gapped palindromes that span about one helical turn"
+  },
+  {
+   "n": 120,
+   "t": "Some uncultured DNA viruses may organize long stretches of their genomes in 7-bp steps"
+  },
+  {
+   "n": 121,
+   "t": "The mitochondria of some parasitoid wasps may read CU as a two-base codon for threonine"
+  },
+  {
+   "n": 122,
+   "t": "Corals, some early-diverging fungi and social amoebae may use a third spliceosome to remove rare introns"
+  },
+  {
+   "n": 123,
+   "t": "Pigeon lice may excise giant Crypton transposons from somatic DNA but retain them in sperm"
+  },
+  {
+   "n": 125,
+   "t": "A marine ciliate may produce seasonal protein variants by shifting the boundaries of programmed DNA deletions"
+  },
+  {
+   "n": 126,
+   "t": "Some tailed phages may modify specific DNA motifs using a radical SAM enzyme"
+  },
+  {
+   "n": 127,
+   "t": "The lysine codons AAA and AAG may specify different forms of lysine in some soil bacteria"
+  },
+  {
+   "n": 128,
+   "t": "A reverse transcriptase in gut Alistipes bacteria may mutate surface-protein genes by recopying their 3′ ends"
+  },
+  {
+   "n": 129,
+   "t": "The plasmid repressor Upf31 may methylate DNA at a fixed distance outside its binding site"
+  },
+  {
+   "n": 131,
+   "t": "Some mucosal bacteria may acquire CRISPR spacers even from the chromosomes of their animal hosts"
+  },
+  {
+   "n": 132,
+   "t": "Some giant DNA elements of lake bacteria may read the isoleucine codon AUA mostly as leucine"
+  },
+  {
+   "n": 133,
+   "t": "Some mobile genes in marine plankton may partly encode their own insertion sites in TAL-like repeats"
+  },
+  {
+   "n": 134,
+   "t": "A green algal mobile element may target different DNA motifs depending on its last exon"
+  },
+  {
+   "n": 135,
+   "t": "Some insect Helitron transposases may recognize their transposon’s 5′ end through a modular code"
+  },
+  {
+   "n": 136,
+   "t": "Some bacteria may iodinate specific tryptophan and phenylalanine residues in their proteins"
+  },
+  {
+   "n": 137,
+   "t": "Repeat proteins of some Asgard archaea may recognize short peptides encoded by neighboring genes"
+  },
+  {
+   "n": 138,
+   "t": "A group I intron may persist solely as RNA by reverse splicing into a hypovirus genome"
+  },
+  {
+   "n": 139,
+   "t": "Xylose-extended O-glucosylation of EGF repeats, described only in animals, may also occur in acidobacteria"
+  },
+  {
+   "n": 140,
+   "t": "Rare reverse transcriptase–Cas1 fusions lacking neighboring CRISPR arrays may insert whole genes between dif-like sites"
+  },
+  {
+   "n": 141,
+   "t": "Some ciliate LINE retrotransposons may cleave off telomere-capped chromosome ends to prime reverse transcription"
+  },
+  {
+   "n": 142,
+   "t": "A parasitic dinoflagellate may use the plant PPR code to select adenosines for mitochondrial RNA editing"
+  },
+  {
+   "n": 143,
+   "t": "Many Asgard archaea encode a permuted 5S rRNA that may be circularized after transcription"
+  },
+  {
+   "n": 144,
+   "t": "Intronless human HSP70 mRNAs may be trans-spliced onto transcripts of hundreds of distant genes"
+  },
+  {
+   "n": 145,
+   "t": "Pentatricopeptide-like repeats may couple RNA recognition to cyclic nucleotide signaling in some bacteria and archaea"
+  },
+  {
+   "n": 146,
+   "t": "The sole DNA polymerase δ gene of Conidiobolus coronatus may reside on extrachromosomal DNA"
+  },
+  {
+   "n": 148,
+   "t": "In some termite guts, a flagellate’s mRNAs may be edited mainly at adenosines followed by uridine"
+  },
+  {
+   "n": 150,
+   "t": "Group I intron-like elements may splice themselves onto fungal and protist RNAs and spread via retrotransposons"
+  },
+  {
+   "n": 151,
+   "t": "Some Patescibacteria may replicate their chromosomes with a family A DNA polymerase instead of DnaE"
+  },
+  {
+   "n": 152,
+   "t": "De novo 3–4-bp duplications in human genomic hotspots may be predominantly maternal, unlike most germline mutations"
+  },
+  {
+   "n": 153,
+   "t": "Hypermutation of untranscribed DNA may have depleted TA dinucleotides across two-fifths of a diatom genome"
+  },
+  {
+   "n": 155,
+   "t": "The nuclear genomes of dinoflagellates may encode a native family of prokaryotic-type Argonautes"
+  },
+  {
+   "n": 156,
+   "t": "The small noncoding RNA Arisong may form a ribonucleoprotein with a ubiquitin-conjugating enzyme homolog"
+  },
+  {
+   "n": 157,
+   "t": "A deaminase secreted by some Colletotrichum fungi may edit the mRNA of walnut and other hosts"
+  },
+  {
+   "n": 158,
+   "t": "The mitochondria of some truffles and morels may have acquired capsid genes from tailed bacteriophages"
+  },
+  {
+   "n": 161,
+   "t": "X11, an uncultured lineage from coastal mud, may branch between Asgard archaea and eukaryotes"
+  },
+  {
+   "n": 163,
+   "t": "Bacterial ligases that attach spermidine to small peptides may also modify proteins encoded by neighboring genes"
+  },
+  {
+   "n": 164,
+   "t": "Oncaeid copepods may excise transposon-filled intron segments and even exons from within genes in somatic cells"
+  },
+  {
+   "n": 165,
+   "t": "Some soil bacteria may encode antisense RNAs that silence their own mistranslating tRNAs"
+  },
+  {
+   "n": 166,
+   "t": "Most mosses and some hornworts may have an inflammasome-like module in which an NLR-fused caspase cleaves gasdermin"
+  },
+  {
+   "n": 168,
+   "t": "Restriction-like nucleases may cut DNA at short palindromes in sponge, sea anemone, and catshark samples"
+  },
+  {
+   "n": 169,
+   "t": "A herpesvirus of bichir fish may donate one exon to hundreds of host mRNAs by trans-splicing"
+  },
+  {
+   "n": 170,
+   "t": "A naturally split jelly-roll domain may enable one protein to bind dozens of exported bacterial proteins"
+  },
+  {
+   "n": 171,
+   "t": "A deaminase from the fungal pathogen Beauveria may edit fat-body mRNAs in infected fruit flies"
+  },
+  {
+   "n": 172,
+   "t": "A permuted group II ribozyme and its partner protein may nick plasmid DNA to initiate conjugation"
+  },
+  {
+   "n": 174,
+   "t": "Pseudouridine synthase fusion proteins may mediate site-specific G-to-C editing of chloroplast mRNAs in coral algae"
+  },
+  {
+   "n": 175,
+   "t": "Some spliceosomal introns in fungi and protists may contain the RNA that catalyzes their own splicing"
+  },
+  {
+   "n": 176,
+   "t": "Some archaeal Fic proteins may bind their own promoters through a small β-sheet domain"
+  },
+  {
+   "n": 177,
+   "t": "Beyond replication origins, GC skew may mark repeat arrays and alignment breaks in a gut bacterium"
+  },
+  {
+   "n": 178,
+   "t": "Thousands of bacterial and archaeal proteins may bind DNA palindromes within their own coding sequences"
+  },
+  {
+   "n": 180,
+   "t": "The threonine codon ACA may encode the noncanonical amino acid cysteate in some peat bacteria"
+  },
+  {
+   "n": 181,
+   "t": "A ciliate may have turned an aerobic bacterium into an organelle using an N-terminal targeting sequence"
+  },
+  {
+   "n": 182,
+   "t": "A freshwater giant virus may use two genetic codes with mutually exclusive stop codons"
+  },
+  {
+   "n": 183,
+   "t": "CRISPR-associated transposons in Azospirillum, Endozoicomonas and a cyanobacterium may replace host DNA between two guide targets"
+  },
+  {
+   "n": 184,
+   "t": "The swamp guppy may make heritable A-to-G edits in the DNA of its SINE retrotransposons"
+  },
+  {
+   "n": 186,
+   "t": "Some molds may cleave mRNAs at a seven-nucleotide motif and circularize the upstream fragments"
+  },
+  {
+   "n": 187,
+   "t": "A bacterial group II intron may join surface-protein exons transcribed from distant chromosomal sites"
+  },
+  {
+   "n": 188,
+   "t": "Peptide repeats in a Bifidobacterium protein family may pair by a one-to-one code, like DNA bases"
+  },
+  {
+   "n": 189,
+   "t": "CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the protein"
+  },
+  {
+   "n": 191,
+   "t": "Some inovirus-like phages may use their own tRNA to read a serine codon as glycine"
+  },
+  {
+   "n": 192,
+   "t": "A ciliate LINE reverse transcriptase may assemble from two protein halves encoded by separately inserting elements"
+  },
+  {
+   "n": 193,
+   "t": "A few genes in some Bacteroidota may use the stop codon UGA to encode glycine"
+  },
+  {
+   "n": 198,
+   "t": "Three genes controlling recombination hot spots in the fungus Neurospora may encode relatives of homing endonucleases"
+  },
+  {
+   "n": 199,
+   "t": "Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate"
+  },
+  {
+   "n": 200,
+   "t": "Some viral tRNAs may conserve a second isoleucine anticodon sequence on an extra hairpin"
+  },
+  {
+   "n": 201,
+   "t": "Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites"
+  },
+  {
+   "n": 202,
+   "t": "Some inserts in phage tRNA transcripts may be excised by a protein rather than a ribozyme"
+  },
+  {
+   "n": 204,
+   "t": "Fruit flies may transcribe DNA from their resident Wolbachia bacteria and splice the resulting RNA"
+  },
+  {
+   "n": 206,
+   "t": "A single mobile element may use separate integrases to insert into bacterial and DPANN archaeal chromosomes"
+  },
+  {
+   "n": 207,
+   "t": "An extra V-D-J locus in some sharks may encode a fifth T-cell receptor-like chain"
+  },
+  {
+   "n": 208,
+   "t": "Some bacteria may encode distant homologs of Orai, the calcium channel that activates T cells"
+  },
+  {
+   "n": 212,
+   "t": "Maverick viruses integrated in hagfish chromosomes may encode a restriction enzyme that cuts the sequence GTNAC"
+  },
+  {
+   "n": 213,
+   "t": "Hammerhead ribozymes from viruses or satellite RNAs may cleave the spliced leader of Euglena mRNAs"
+  },
+  {
+   "n": 216,
+   "t": "Two lineages of sediment RNA viruses may infect Asgard archaea, previously linked only to DNA viruses"
+  },
+  {
+   "n": 217,
+   "t": "Some land-plant proteins induced by microbes may be related to bacterial SLATT anti-phage proteins"
+  },
+  {
+   "n": 218,
+   "t": "Some Bacillota prophages may direct host type III CRISPR systems against lytic transcripts of related phages"
+  },
+  {
+   "n": 219,
+   "t": "The nitroplast, a nitrogen-fixing organelle, may import an algal methyltransferase to modify its ribosomal RNA"
+  },
+  {
+   "n": 220,
+   "t": "The translated ORF cXnorep39 may be an extra retroviral gene retained by monkeys and possibly apes"
+  },
+  {
+   "n": 221,
+   "t": "Bacterial mobile elements with one nearly guanine-free strand may acquire a modified guanine from phages"
+  },
+  {
+   "n": 222,
+   "t": "Ribosomes may bypass hairpin inserts that interrupt conserved genes in a few marine SAR11 bacteria"
+  },
+  {
+   "n": 223,
+   "t": "A deaminase of oomycetes and diatoms may contain a relative of the prokaryotic CRISPR sensor CARF"
+  },
+  {
+   "n": 224,
+   "t": "Mitochondrial ribosomes of foraminifer-like protists may bypass up to about 50 unspliced inserts in one gene"
+  },
+  {
+   "n": 225,
+   "t": "Resolvases, known for separating fused DNA circles, may also assemble gene cassette arrays in flavobacteria"
+  },
+  {
+   "n": 226,
+   "t": "Some unlinked genes in a calcareous sponge may share 3′ coding exons by trans-splicing"
+  },
+  {
+   "n": 228,
+   "t": "A GIY-YIG nuclease with a sigma-54-like domain may promote length changes in bacterial simple sequence repeats"
+  },
+  {
+   "n": 229,
+   "t": "Spadefoots and mustache toads may have lost BRCA1, a DNA repair gene essential in mice"
+  },
+  {
+   "n": 230,
+   "t": "Some IS1380 transposons may use their own RNA to guide a DDE transposase to tRNA genes"
+  },
+  {
+   "n": 231,
+   "t": "A Y1 transposase may diversify cyanobacterial GUN4 sensor genes by triggering replacement of their 3′ ends"
+  },
+  {
+   "n": 232,
+   "t": "Genomic imprinting may silence the maternal allele of dozens of genes in adult peanut leaves"
+  },
+  {
+   "n": 233,
+   "t": "Magnetic fields from neuronal currents may directly shift MRI phase during human sleep slow waves"
+  },
+  {
+   "n": 234,
+   "t": "Some nucleases of gut bacteria may use two zinc-finger arrays to recognize conserved phage genes"
+  },
+  {
+   "n": 235,
+   "t": "Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase ε"
+  },
+  {
+   "n": 237,
+   "t": "Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some Bacteroidales"
+  },
+  {
+   "n": 238,
+   "t": "Some CRISPR-Cas13a systems may use an inherited guide to detect Phycocordibacterales bacteria by their ribosomal RNA"
+  },
+  {
+   "n": 239,
+   "t": "Some root bacteria may use T-DNAs tipped with telomere repeats to transform fungi in nature"
+  },
+  {
+   "n": 242,
+   "t": "Patescibacteriota may harbor small, overlooked genetic elements that stack in tandem without encoding a recombinase"
+  },
+  {
+   "n": 243,
+   "t": "Natural CRISPR arrays may acquire spacers from DNA made by the antiphage reverse transcriptase DRT2"
+  },
+  {
+   "n": 245,
+   "t": "Bacteria of many phyla may use an inherited phage terminase to transfer chromosomal fragments between cells"
+  },
+  {
+   "n": 246,
+   "t": "An archaeal selenoprotein mRNA may obtain its selenocysteine insertion hairpin by pairing with a separate RNA"
+  },
+  {
+   "n": 247,
+   "t": "Some cyanobacteria may harbor small hairpin-ended DNAs encoding both a DNA polymerase and a telomere resolvase"
+  },
+  {
+   "n": 250,
+   "t": "Collodarian radiolarians may use the reading frame to target inherited premature stop codons for RNA editing"
+  },
+  {
+   "n": 252,
+   "t": "Some pangolins and jerboas may have independently lost the widely conserved immune checkpoint receptor PD-1"
+  },
+  {
+   "n": 254,
+   "t": "Mortierellaceae soil fungi may inherit and transcribe the needle genes of a bacterial contractile injection system"
+  },
+  {
+   "n": 255,
+   "t": "Several branches of gut Gubaphages may carry a dense cytosine modification that largely spares GCA"
+  },
+  {
+   "n": 256,
+   "t": "A family of nuclear-encoded repeat proteins may help mealybug mitochondrial ribosomes translate across frameshift mutations"
+  },
+  {
+   "n": 257,
+   "t": "Many BEL/Pao retrotransposons may use RNA splicing to build their own reverse transcription primers"
+  },
+  {
+   "n": 258,
+   "t": "Some algal RNA viruses may encode RNases that cut at trinucleotides their own genomes nearly lack"
+  },
+  {
+   "n": 260,
+   "t": "Some group II introns of Loki-type Asgard archaea may self-splice after a noncanonical 3′-terminal guanosine"
+  },
+  {
+   "n": 261,
+   "t": "Hypervariable box C/D snoRNA-like guides may target mRNAs of strain-variable genes in two marine algae"
+  },
+  {
+   "n": 262,
+   "t": "A single histone octamer may bridge the ends of Sola1 transposons through a split nucleosome-positioning sequence"
+  },
+  {
+   "n": 264,
+   "t": "Phages may encode solitary restriction enzymes that target sites missing from their own genomes"
+  },
+  {
+   "n": 265,
+   "t": "Some gut phages may encode an initiator tRNA that starts translation at the arginine codon AGG"
+  },
+  {
+   "n": 266,
+   "t": "Spacing between divergently transcribed bacterial genes may evolve preferentially by whole turns of the DNA helix"
+  },
+  {
+   "n": 269,
+   "t": "A protein encoded beside a sigma factor in diverse bacteria may be a miniature RNA polymerase"
+  },
+  {
+   "n": 270,
+   "t": "A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein"
+  },
+  {
+   "n": 271,
+   "t": "Cnidarian relatives of excitatory ionotropic glutamate receptors may be ligand-gated potassium channels"
+  },
+  {
+   "n": 272,
+   "t": "Some array-less mycobacterial CRISPR systems may encode a guide RNA that targets their own plasmids"
+  },
+  {
+   "n": 273,
+   "t": "Five inner-ear hair-cell genes that humans lack may have been lost together repeatedly in other mammals"
+  },
+  {
+   "n": 274,
+   "t": "Eremothecium fungi may have domesticated the mobile-element nuclease Fanzor2 together with its guide RNA"
+  },
+  {
+   "n": 275,
+   "t": "Some bacteria may use a U32 protein to bypass an O₂-requiring step of sterol synthesis"
+  },
+  {
+   "n": 276,
+   "t": "A third variable nucleotide may let some VIPR guide RNAs pair with DNA without gaps"
+  },
+  {
+   "n": 277,
+   "t": "Small DNA viruses in soil and peat may divide their genomes into hundreds of circular segments"
+  },
+  {
+   "n": 278,
+   "t": "Bacterial defense proteins may use ADAR1-like domains to sense viral Z-DNA"
+  },
+  {
+   "n": 279,
+   "t": "The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria"
+  },
+  {
+   "n": 280,
+   "t": "Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense"
+  },
+  {
+   "n": 281,
+   "t": "A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin"
+  },
+  {
+   "n": 282,
+   "t": "Cas12f-like phage proteins with a degenerate RuvC may cut DNA with a fused GIY-YIG domain"
+  },
+  {
+   "n": 283,
+   "t": "Nature has fused some Fanzors to nucleic acid-modifying enzymes, as labs do with Cas9"
+  },
+  {
+   "n": 284,
+   "t": "Some archaeal relatives of the RNA-guided DNA nuclease TnpB may instead cleave their host’s tRNAs"
+  },
+  {
+   "n": 286,
+   "t": "Horizontal transfer may have repeatedly moved multi-kilobase DNA segments between families of corals and anemones"
+  },
+  {
+   "n": 287,
+   "t": "Unusually long CRISPR repeats in some bacteria may have a built-in tracrRNA for guiding Cas9"
+  },
+  {
+   "n": 288,
+   "t": "The tyrosine tRNA intron of some archaea may guide pseudouridylation of its own tRNA precursor"
+  },
+  {
+   "n": 289,
+   "t": "Lanternfishes and three other fish lineages may lack luteinizing hormone, the usual trigger of ovulation"
+  },
+  {
+   "n": 290,
+   "t": "Public samples of the mouse cancer line MC38 may derive from at least four unrelated tumors"
+  },
+  {
+   "n": 291,
+   "t": "Some gut Clostridia may have lost release factor 1 and reassigned stop codon UAG to glutamate"
+  },
+  {
+   "n": 292,
+   "t": "Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan"
+  },
+  {
+   "n": 293,
+   "t": "Eukaryote-like tubulins of a marine bacterium may fold without the chaperonin CCT"
+  },
+  {
+   "n": 294,
+   "t": "Copepod proteins with mirrored cysteine spacing may fold into exceptionally long β-hairpins held by disulfide ladders"
+  },
+  {
+   "n": 295,
+   "t": "Membrane proteins from bacteria lacking the signal recognition particle may still need it when heterologously expressed"
+  },
+  {
+   "n": 296,
+   "t": "Widespread retrotransposition may have scattered conserved genes from ancestral linkage groups in several invertebrate lineages"
+  },
+  {
+   "n": 297,
+   "t": "Spiders and horseshoe crabs may assemble BTB–zinc-finger mRNAs by trans-splicing exons from different chromosomes"
+  },
+  {
+   "n": 298,
+   "t": "Many obelisks, viroid-like RNAs of bacteria, may have a stem-loop promoter within their Oblin-1 gene"
+  },
+  {
+   "n": 300,
+   "t": "The retrotransposon LINE-1 may copy mature egg piRNAs into the genomes of primates and guinea pigs"
+  },
+  {
+   "n": 301,
+   "t": "Bacterial DUF6261 proteins of unknown function may bind the tandem DNA repeats beside their genes"
+  },
+  {
+   "n": 302,
+   "t": "The leucine codon UUA may serve as a fourth stop codon in a clade of myxobacteria"
+  },
+  {
+   "n": 303,
+   "t": "Some bacterial mobile elements may encode several RNA loops that each recognize a different insertion site"
+  },
+  {
+   "n": 304,
+   "t": "RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies"
+  },
+  {
+   "n": 305,
+   "t": "A retrocopy in paternally cloned ants may derive from maternal mRNA of another species"
+  },
+  {
+   "n": 306,
+   "t": "Split inteins in some phage ribonucleotide reductases may have N-terminal fragments of only 12 residues"
+  },
+  {
+   "n": 307,
+   "t": "Rep fused to a family A DNA polymerase may initiate rolling-circle replication of mobile elements"
+  },
+  {
+   "n": 308,
+   "t": "Some microbial RNAs from marine sediment may be densely deaminated at both cytidines and adenosines"
+  },
+  {
+   "n": 310,
+   "t": "A genome-reduced bacterium with bioluminescence genes may be inherited by the luminous tunicate Pyrosoma atlanticum"
+  },
+  {
+   "n": 311,
+   "t": "Contractile injection systems of some bacteria may carry an RNA polymerase as cargo"
+  },
+  {
+   "n": 312,
+   "t": "Hundreds of single-gene RNAs in plankton may form an RNA genome tenfold larger than any known"
+  },
+  {
+   "n": 313,
+   "t": "Thousands of protein families in some large T4-like phages may carry N-terminal head-targeting signals"
+  },
+  {
+   "n": 314,
+   "t": "Some bacteria may coat segments of their own chromosomes with homologs of archaeal rod-virus capsid proteins"
+  },
+  {
+   "n": 315,
+   "t": "Some bacteria may encode a homolog of p52, the TFIIH subunit that anchors XPB in eukaryotes"
+  },
+  {
+   "n": 316,
+   "t": "A circularly permuted group II ribozyme may trans-splice itself onto RNAs of its Thermus host"
+  },
+  {
+   "n": 317,
+   "t": "Some Thoeris antiphage systems may cleave NAD+ with a homolog of the fungal cell-death domain HET"
+  },
+  {
+   "n": 318,
+   "t": "A marine alga may naturally fuse a DNA deaminase and uracil-DNA glycosylase to zinc fingers"
+  },
+  {
+   "n": 319,
+   "t": "Some animal transposases may use a single α-helix to read both DNA turns of a nucleosome"
+  },
+  {
+   "n": 320,
+   "t": "A small protein and its guide RNA may replace primase in some Bacteroidota mobile elements"
+  },
+  {
+   "n": 321,
+   "t": "Telomerase protein and RNA genes may travel together on mobile elements and help build host telomeres"
+  },
+  {
+   "n": 322,
+   "t": "The cytokinesis protein MITD1 may promote motif-specific mRNA excision events in human cells"
+  },
+  {
+   "n": 323,
+   "t": "Some mobile elements of Desulfobulbales bacteria may be inserted by CRISPR-guided tyrosine recombinases"
+  },
+  {
+   "n": 324,
+   "t": "Tetraneura aphids carry chromosomal cassettes whose RNA may enter the root cells of foxtail millet"
+  }
+ ],
+ "audited": [
+  {
+   "n": 1,
+   "status": "unsupported",
+   "third": false,
+   "papers": [
+    {
+     "t": "A single-nucleotide exon found in Arabidopsis",
+     "a": "Guo L",
+     "j": "Sci Rep",
+     "y": 2015,
+     "u": "https://doi.org/10.1038/srep18087",
+     "holds": false,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "narrower",
+      "phenomenon": "narrower",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Here we report that the Anaphase Promoting Complex subunit 11 (APC11) gene in Arabidopsis thaliana carries a constitutive single-nucleotide exon",
+       "ok": [],
+       "no": [
+        "entity"
+       ]
+      },
+      {
+       "q": "intron splicing surrounding the single-nucleotide exon is effective in both Arabidopsis and rice",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Morphogenesis, starvation, and light responses in a mushroom-forming fungus revealed by long-read sequencing and extensive expression profiling",
+     "a": "Hegedüs B",
+     "j": "Cell genomics",
+     "y": 2025,
+     "u": "https://doi.org/10.1016/j.xgen.2025.100853",
+     "holds": false,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "narrower",
+      "phenomenon": "narrower",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Notably, 89 gene models have at least one exon ≤3 nt (1 nt, 13 exons in 13 genes; 2 nt, 57 exons in 50 genes; 3 nt, 27 exons in 26 genes)",
+       "ok": [],
+       "no": [
+        "entity"
+       ]
+      },
+      {
+       "q": "an alternative stop codon is created in 63 gene models when the microexon is omitted",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "The Ultimate Micro-Exon: A Single Nucleotide Exon Is Required to Assemble Cytochrome P450 CYP621A Orthologs from Fusarium Species",
+     "a": "Nelson DR",
+     "j": "Int J Mol Sci",
+     "y": 2026,
+     "u": "https://doi.org/10.3390/ijms27041979",
+     "holds": false,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "narrower",
+      "phenomenon": "narrower",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "we report the identification of an unprecedented one-nucleotide exon required for the correct assembly of CYP621A P450 genes from multiple Fusarium species",
+       "ok": [],
+       "no": [
+        "entity"
+       ]
+      },
+      {
+       "q": "The micro-exon encodes the central nucleotide of the glycine codon in the highly conserved PKG motif",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Pervasive misannotation of microexons that are evolutionarily conserved and crucial for gene function in plants",
+     "a": "Yu H",
+     "j": "Nature communications",
+     "y": 2022,
+     "u": "https://doi.org/10.1038/s41467-022-28449-8",
+     "holds": false,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "narrower",
+      "phenomenon": "narrower",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "In our study, two well-conserved clusters of 1-nt microexons were detected by our RNA-seq pipeline and extended prediction approach",
+       "ok": [],
+       "no": [
+        "entity"
+       ]
+      },
+      {
+       "q": "Annotations lacking these 1-nt microexons predict proteins with shorter or different N-terminal peptides",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    }
+   ],
+   "searches": [
+    30,
+    32
+   ],
+   "listed": [
+    513,
+    586
+   ],
+   "opened": [
+    21,
+    15
+   ],
+   "seconds": [
+    2422,
+    1884
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P34.json",
+    "evidence/pilot/queries/P34-A.1.ce3e7b1d.jsonl",
+    "evidence/pilot/receipts/P34-A.1.ce3e7b1d.json",
+    "evidence/pilot/verify/P34-A.1.json",
+    "evidence/pilot/outcomes/P34-A.1.json",
+    "evidence/pilot/queries/P34-B.1.70842519.jsonl",
+    "evidence/pilot/receipts/P34-B.1.70842519.json",
+    "evidence/pilot/verify/P34-B.1.json",
+    "evidence/pilot/outcomes/P34-B.1.json"
+   ]
+  },
+  {
+   "n": 2,
+   "status": "unsupported",
+   "third": true,
+   "papers": [
+    {
+     "t": "Comparative Plastid Genomics of Green-Colored Dinoflagellates Unveils Parallel Genome Compaction and RNA Editing",
+     "a": "Matsuo E",
+     "j": "Front Plant Sci",
+     "y": 2022,
+     "u": "https://doi.org/10.3389/fpls.2022.918543",
+     "holds": false,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "broader",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "a frameshift hinders the recovery of the continuous PsaA-coding region in the genome",
+       "ok": [],
+       "no": [
+        "entity"
+       ]
+      },
+      {
+       "q": "the single reading frame encoding the entire PsaA was recovered post-transcriptionally by the insertion of two consecutive nucleotides",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    }
+   ],
+   "searches": [
+    26,
+    40
+   ],
+   "listed": [
+    163,
+    605
+   ],
+   "opened": [
+    11,
+    14
+   ],
+   "seconds": [
+    1230,
+    1705
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P30.json",
+    "evidence/pilot/queries/P30-A.1.3d83289f.jsonl",
+    "evidence/pilot/receipts/P30-A.1.3d83289f.json",
+    "evidence/pilot/verify/P30-A.1.json",
+    "evidence/pilot/outcomes/P30-A.1.json",
+    "evidence/pilot/queries/P30-B.1.a6bfed18.jsonl",
+    "evidence/pilot/receipts/P30-B.1.a6bfed18.json",
+    "evidence/pilot/verify/P30-B.1.json",
+    "evidence/pilot/outcomes/P30-B.1.json",
+    "evidence/pilot/receipts/P30-J.1.cfa3eda8.json"
+   ]
+  },
+  {
+   "n": 18,
+   "status": "related",
+   "third": false,
+   "papers": [
+    {
+     "t": "LINE-1-like retrotransposons contribute to RNA-based gene duplication in dicots",
+     "a": "Zhu Z",
+     "j": "Sci Rep",
+     "y": 2016,
+     "u": "https://doi.org/10.1038/srep24755",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "broader",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "LINE-1-like retrotransposons contribute to RNA-based gene duplication in dicots",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      },
+      {
+       "q": "we show that in addition to LTR retrotransposons, L1-like machinery also contributes to the formation of retrocopies in dicots",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Parallel relaxation of stringent RNA recognition in plant and mammalian L1 retrotransposons",
+     "a": "Ohshima K",
+     "j": "Molecular biology and evolution",
+     "y": 2012,
+     "u": "https://doi.org/10.1093/molbev/mss147",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "broader",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "plant L1-clade LINEs, just as mammalian L1s, mobilize both short interspersed elements (SINEs) and certain messenger RNA",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "RNA-Mediated Gene Duplication and Retroposons: Retrogenes, LINEs, SINEs, and Sequence Specificity",
+     "a": "Ohshima K",
+     "j": "Int J Evol Biol",
+     "y": 2013,
+     "u": "https://doi.org/10.1155/2013/424726",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "broader",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "plant L1-clade LINEs presumably recognize the 3′-poly(A) tail of RNA, thereby mobilizing SINEs with a poly(A) tail and mRNA",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    }
+   ],
+   "searches": [
+    31,
+    38
+   ],
+   "listed": [
+    504,
+    614
+   ],
+   "opened": [
+    19,
+    18
+   ],
+   "seconds": [
+    1676,
+    1856
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P19.json",
+    "evidence/pilot/queries/P19-A.1.27df837f.jsonl",
+    "evidence/pilot/receipts/P19-A.1.27df837f.json",
+    "evidence/pilot/verify/P19-A.1.json",
+    "evidence/pilot/outcomes/P19-A.1.json",
+    "evidence/pilot/queries/P19-B.1.38d9dfe6.jsonl",
+    "evidence/pilot/receipts/P19-B.1.38d9dfe6.json",
+    "evidence/pilot/verify/P19-B.1.json",
+    "evidence/pilot/outcomes/P19-B.1.json"
+   ]
+  },
+  {
+   "n": 54,
+   "status": "related",
+   "third": false,
+   "papers": [
+    {
+     "t": "The mechanistic and evolutionary diversity of programmed DNA elimination",
+     "a": "Duharcourt S",
+     "j": "Nature reviews. Genetics",
+     "y": 2026,
+     "u": "https://doi.org/10.1038/s41576-026-01004-7",
+     "holds": true,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_stated",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "In Oxytricha, over 100,000 IESs and Tc1/mariner-related elements are precisely excised between short direct repeats",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Programmed Genome Rearrangements in the Ciliate Oxytricha",
+     "a": "Yerlici VT",
+     "j": "Microbiology spectrum",
+     "y": 2014,
+     "u": "https://doi.org/10.1128/microbiolspec.mdna3-0025-2014",
+     "holds": true,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_stated",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "IESs are commonly flanked by 2–20 base-pair regions of microhomology called",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      },
+      {
+       "q": "suggest a strong mechanistic preference for recombination between pointers, with one copy of the pointer retained in the MAC DNA",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "The Paramecium germline genome provides a niche for intragenic parasitic DNA: evolutionary dynamics of internal eliminated sequences",
+     "a": "Arnaiz O",
+     "j": "PLoS genetics",
+     "y": 2012,
+     "u": "https://doi.org/10.1371/journal.pgen.1002984",
+     "holds": true,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_stated",
+      "entity": "narrower",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "The IESs are invariably flanked by two TA dinucleotides whereas only one TA is found at the MAC chromosome junction after IES excision",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      },
+      {
+       "q": "these rearrangements include precise excision of unique-copy Internal Eliminated Sequences (IES) from the somatic DNA",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": []
+      },
+      {
+       "q": "Over 90% of the IESs are shorter than 150 bp",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Extrachromosomal microDNAs and chromosomal microdeletions in normal tissues",
+     "a": "Shibata Y",
+     "j": "Science (New York, N.Y.)",
+     "y": 2012,
+     "u": "https://doi.org/10.1126/science.1213307",
+     "holds": false,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_stated",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Direct repeats were observed at both ends of 25 of the 30 microdeletions",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      },
+      {
+       "q": "Chromosomal loci that are enriched sources of microDNA in the adult brain are somatically mosaic for microdeletions that appear to arise from the excision of microDNAs",
+       "ok": [],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Massive colonization of protein-coding exons by selfish genetic elements in Paramecium germline genomes",
+     "a": "Sellis D",
+     "j": "PLoS biology",
+     "y": 2021,
+     "u": "https://doi.org/10.1371/journal.pbio.3001309",
+     "holds": false,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_stated",
+      "entity": "narrower",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "the consensus found adjacent to the TA dinucleotide at IES ends",
+       "ok": [],
+       "no": []
+      },
+      {
+       "q": "approximately 45,000 unique, short, interspersed internal eliminated sequences (IESs) are precisely removed from intergenic and coding regions",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Elevated recombination rates in transcriptionally active DNA",
+     "a": "Thomas BJ",
+     "j": "Cell",
+     "y": 1989,
+     "u": "https://doi.org/10.1016/0092-8674(89)90584-9",
+     "holds": false,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_stated",
+      "entity": "same",
+      "phenomenon": "broader",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "We have examined the effect of RNA polymerase II-dependent transcription on recombination between directly repeated sequences of the GAL10 gene",
+       "ok": [],
+       "no": [
+        "entity"
+       ]
+      },
+      {
+       "q": "Direct repeat recombination leading either to plasmid loss or conversion was examined in isogenic strains",
+       "ok": [
+        "entity"
+       ],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Surveying DNA Elements within Functional Genes of Heterocyst-Forming Cyanobacteria",
+     "a": "Hilton JA",
+     "j": "PloS one",
+     "y": 2016,
+     "u": "https://doi.org/10.1371/journal.pone.0156034",
+     "holds": false,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_stated",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Many heterocyst-forming cyanobacteria have DNA elements interrupting key N2 fixation genes, elements that are excised during heterocyst differentiation",
+       "ok": [],
+       "no": [
+        "entity",
+        "phenomenon"
+       ]
+      },
+      {
+       "q": "A slight fluctuation in the start positions of direct repeats within a variant was due to the varying lengths of the direct repeat",
+       "ok": [],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Recurrent patterns of TOP1-mediated neuronal genomic damage shared by major neurodegenerative disorders",
+     "a": "Zhou Z",
+     "j": "Cell",
+     "y": 2026,
+     "u": "https://doi.org/10.1016/j.cell.2026.06.013",
+     "holds": false,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_stated",
+      "entity": "narrower",
+      "phenomenon": "broader",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "deletions with microhomology or at least 2 repeat units occurred most frequently within TNT motifs",
+       "ok": [],
+       "no": [
+        "entity"
+       ]
+      },
+      {
+       "q": "Single-cell whole-genome sequencing of 469 neurons from C9ORF72 ALS, C9ORF72 FTD, AD, and control brains revealed increased somatic single-nucleotide variants",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Contrasting somatic mutation patterns in aging human neurons and oligodendrocytes",
+     "a": "Ganz J",
+     "j": "Cell",
+     "y": 2024,
+     "u": "https://doi.org/10.1016/j.cell.2024.02.025",
+     "holds": false,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "same",
+      "entity": "broader",
+      "phenomenon": "broader",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Unlike sSNVs, indels accumulated more slowly in OLs than in neurons",
+       "ok": [],
+       "no": [
+        "direction",
+        "entity",
+        "phenomenon"
+       ]
+      },
+      {
+       "q": "ID4, a signature representing ≥2 bp deletions and associated with transcriptional mutagenesis",
+       "ok": [],
+       "no": [
+        "entity"
+       ]
+      }
+     ]
+    }
+   ],
+   "searches": [
+    33,
+    27
+   ],
+   "listed": [
+    918,
+    763
+   ],
+   "opened": [
+    17,
+    17
+   ],
+   "seconds": [
+    1688,
+    1647
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P35.json",
+    "evidence/pilot/queries/P35-A.1.26cb2d35.jsonl",
+    "evidence/pilot/receipts/P35-A.1.26cb2d35.json",
+    "evidence/pilot/verify/P35-A.1.json",
+    "evidence/pilot/outcomes/P35-A.1.json",
+    "evidence/pilot/queries/P35-B.1.0b2aa998.jsonl",
+    "evidence/pilot/receipts/P35-B.1.0b2aa998.json",
+    "evidence/pilot/verify/P35-B.1.json",
+    "evidence/pilot/outcomes/P35-B.1.json"
+   ]
+  },
+  {
+   "n": 94,
+   "status": "none",
+   "third": false,
+   "papers": [],
+   "searches": [
+    19,
+    34
+   ],
+   "listed": [
+    191,
+    315
+   ],
+   "opened": [
+    5,
+    8
+   ],
+   "seconds": [
+    887,
+    1486
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P03.json",
+    "evidence/pilot/queries/P03-A.1.49b87a7d.jsonl",
+    "evidence/pilot/receipts/P03-A.1.49b87a7d.json",
+    "evidence/pilot/verify/P03-A.1.json",
+    "evidence/pilot/outcomes/P03-A.1.json",
+    "evidence/pilot/queries/P03-B.1.0710a10e.jsonl",
+    "evidence/pilot/receipts/P03-B.1.0710a10e.json",
+    "evidence/pilot/verify/P03-B.1.json",
+    "evidence/pilot/outcomes/P03-B.1.json"
+   ]
+  },
+  {
+   "n": 121,
+   "status": "split",
+   "third": false,
+   "papers": [
+    {
+     "t": "More discussion of minimalist species descriptions and clarifying some misconceptions contained in Meier et al. 2021",
+     "a": "Sharkey MJ",
+     "j": "ZooKeys",
+     "y": 2022,
+     "u": "https://doi.org/10.3897/zookeys.1110.85491",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "not_stated",
+      "taxon": "same"
+     },
+     "quotes": [
+      {
+       "q": "In the case of Agathidinae, we have consistently recovered the −1 frameshift in taxa from widely divergent localities",
+       "ok": [
+        "entity",
+        "taxon"
+       ],
+       "no": []
+      },
+      {
+       "q": "Single base-pair deletions are known characteristics for members of the braconid subfamily Agathidinae",
+       "ok": [
+        "entity",
+        "taxon"
+       ],
+       "no": []
+      }
+     ]
+    }
+   ],
+   "searches": [
+    37,
+    24
+   ],
+   "listed": [
+    374,
+    128
+   ],
+   "opened": [
+    28,
+    20
+   ],
+   "seconds": [
+    1764,
+    1430
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P18.json",
+    "evidence/pilot/queries/P18-A.1.9a2a3cfb.jsonl",
+    "evidence/pilot/receipts/P18-A.1.9a2a3cfb.json",
+    "evidence/pilot/verify/P18-A.1.json",
+    "evidence/pilot/outcomes/P18-A.1.json",
+    "evidence/pilot/queries/P18-B.1.ccd98e3a.jsonl",
+    "evidence/pilot/receipts/P18-B.1.ccd98e3a.json",
+    "evidence/pilot/verify/P18-B.1.json",
+    "evidence/pilot/outcomes/P18-B.1.json"
+   ]
+  },
+  {
+   "n": 139,
+   "status": "none",
+   "third": false,
+   "papers": [],
+   "searches": [
+    33,
+    33
+   ],
+   "listed": [
+    382,
+    248
+   ],
+   "opened": [
+    13,
+    13
+   ],
+   "seconds": [
+    1493,
+    1462
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P02.json",
+    "evidence/pilot/queries/P02-A.1.25a101af.jsonl",
+    "evidence/pilot/receipts/P02-A.1.25a101af.json",
+    "evidence/pilot/verify/P02-A.1.json",
+    "evidence/pilot/outcomes/P02-A.1.json",
+    "evidence/pilot/queries/P02-B.1.c4fbda37.jsonl",
+    "evidence/pilot/receipts/P02-B.1.c4fbda37.json",
+    "evidence/pilot/verify/P02-B.1.json",
+    "evidence/pilot/outcomes/P02-B.1.json"
+   ]
+  },
+  {
+   "n": 181,
+   "status": "related",
+   "third": false,
+   "papers": [
+    {
+     "t": "Massive Protein Import into the Early-Evolutionary-Stage Photosynthetic Organelle of the Amoeba Paulinella chromatophora",
+     "a": "Singer A",
+     "j": "Current biology : CB",
+     "y": 2017,
+     "u": "https://doi.org/10.1016/j.cub.2017.08.010",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Long imported proteins carry a putative, conserved N-terminal targeting signal, and many specifically fill gaps in chromatophore-encoded metabolic pathways or processes",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Protein import into bacterial endosymbionts and evolving organelles",
+     "a": "Sørensen MES",
+     "j": "The FEBS journal",
+     "y": 2025,
+     "u": "https://doi.org/10.1111/febs.17356",
+     "holds": false,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "long chromatophore‐targeted proteins (lCTPs; > 250 aa) carry a conserved N‐terminal ‘chromatophore transit peptide’ (crTP)",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      },
+      {
+       "q": "hundreds of proteins that derive from EGTs and HGTs, but mostly from the host itself are imported and compensate for functions lost from the chromatophore genome",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "A bipartite chromatophore transit peptide and N-terminal protein processing in the Paulinella chromatophore",
+     "a": "Oberleitner L",
+     "j": "Plant physiology",
+     "y": 2022,
+     "u": "https://doi.org/10.1093/plphys/kiac012",
+     "holds": false,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "narrower",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Chromatophore-targeted proteins exceeding 250 amino acids (aa) carry a conserved N-terminal extension presumably involved in protein targeting, termed the chromatophore transit peptide (crTP)",
+       "ok": [
+        "entity"
+       ],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    }
+   ],
+   "searches": [
+    28,
+    37
+   ],
+   "listed": [
+    497,
+    620
+   ],
+   "opened": [
+    17,
+    22
+   ],
+   "seconds": [
+    1673,
+    2104
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P26.json",
+    "evidence/pilot/queries/P26-A.1.ff36041f.jsonl",
+    "evidence/pilot/receipts/P26-A.1.ff36041f.json",
+    "evidence/pilot/verify/P26-A.1.json",
+    "evidence/pilot/outcomes/P26-A.1.json",
+    "evidence/pilot/queries/P26-B.1.839597cf.jsonl",
+    "evidence/pilot/receipts/P26-B.1.839597cf.json",
+    "evidence/pilot/verify/P26-B.1.json",
+    "evidence/pilot/outcomes/P26-B.1.json"
+   ]
+  },
+  {
+   "n": 207,
+   "status": "related",
+   "third": false,
+   "papers": [
+    {
+     "t": "A unique T cell receptor discovered in marsupials",
+     "a": "Parra ZE",
+     "j": "Proc Natl Acad Sci U S A",
+     "y": 2007,
+     "u": "https://doi.org/10.1073/pnas.0609106104",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "marsupials have an additional TCR (TCRmu) that has V, D, and J that are either somatically recombined, as in conventional TCRs",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Squamate reptiles may have compensated for the lack of γδTCR with a duplication of the TRB locus",
+     "a": "Sampson JM",
+     "j": "Front Immunol",
+     "y": 2024,
+     "u": "https://doi.org/10.3389/fimmu.2024.1524471",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "This novel locus contains V, D, and J gene segments that undergo V(D)J recombination",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Comparative genomics of the T cell receptor μ locus in marsupials and monotremes",
+     "a": "Morrissey KA",
+     "j": "Immunogenetics",
+     "y": 2023,
+     "u": "https://doi.org/10.1007/s00251-023-01320-w",
+     "holds": true,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "The opossum TRM locus is located on chromosome 3q, unlinked to the conventional TCR loci",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      },
+      {
+       "q": "The N-terminal V domain of the TCRμ chain is encoded by an exon assembled by recombination of Vμ, Dμ and Jμ gene segments to create a highly diverse, clonally specific repertoire.",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "An evolutionarily mobile antigen receptor variable region gene: doubly rearranging NAR-TcR genes in sharks",
+     "a": "Criscitiello MF",
+     "j": "Proc Natl Acad Sci U S A",
+     "y": 2006,
+     "u": "https://doi.org/10.1073/pnas.0507074103",
+     "holds": false,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "different",
+      "taxon": "same"
+     },
+     "quotes": [
+      {
+       "q": "doubly rearranging NAR-TcR genes in sharks",
+       "ok": [
+        "taxon"
+       ],
+       "no": [
+        "entity"
+       ]
+      },
+      {
+       "q": "Here we describe the first antigen receptor chain that employs two V domains, which are generated by separate VDJ gene rearrangement events",
+       "ok": [],
+       "no": [
+        "entity"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "A new T Cell Receptor in Squamata Reptiles",
+     "a": "Gambón-Deza F",
+     "j": "bioRxiv",
+     "y": 2023,
+     "u": "https://doi.org/10.1101/2023.09.04.556186",
+     "holds": false,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Through genome analysis, I have discovered a new locus that contains V, J, C, and TM genes that have a similar structure to the classical TCR chains",
+       "ok": [],
+       "no": []
+      },
+      {
+       "q": "I have named this new chain “epsilon,” and it forms a new TCR alpha/epsilon",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "The molecular assembly of the marsupial γμ T cell receptor defines a third T cell lineage",
+     "a": "Morrissey KA",
+     "j": "Science (New York, N.Y.)",
+     "y": 2021,
+     "u": "https://doi.org/10.1126/science.abe7070",
+     "holds": false,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "We describe a population of γμTCRs found exclusively in non-eutherian mammals that consist of a two-domain (Vγ-Cγ) γ-chain paired to a three-domain (Vμ-Vμj-Cμ) μ-chain.",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      },
+      {
+       "q": "γμTCRs were characterized by restricted diversity in the Vγ and Vμj domains and a highly diverse unpaired Vμ domain.",
+       "ok": [],
+       "no": []
+      }
+     ]
+    }
+   ],
+   "searches": [
+    39,
+    24
+   ],
+   "listed": [
+    756,
+    472
+   ],
+   "opened": [
+    22,
+    19
+   ],
+   "seconds": [
+    2084,
+    1724
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P32.json",
+    "evidence/pilot/queries/P32-A.1.4bb241d1.jsonl",
+    "evidence/pilot/receipts/P32-A.1.4bb241d1.json",
+    "evidence/pilot/verify/P32-A.1.json",
+    "evidence/pilot/outcomes/P32-A.1.json",
+    "evidence/pilot/queries/P32-B.1.bfa9adaa.jsonl",
+    "evidence/pilot/receipts/P32-B.1.bfa9adaa.json",
+    "evidence/pilot/verify/P32-B.1.json",
+    "evidence/pilot/outcomes/P32-B.1.json"
+   ]
+  },
+  {
+   "n": 226,
+   "status": "unsupported",
+   "third": false,
+   "papers": [
+    {
+     "t": "Trans-splicing facilitated by RNA pairing greatly expands sDscam isoform diversity but not homophilic binding specificity",
+     "a": "Hou S",
+     "j": "Sci Adv",
+     "y": 2022,
+     "u": "https://doi.org/10.1126/sciadv.abn9458",
+     "holds": false,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "every variable exon cassette engages in trans-splicing with constant exons from another cluster",
+       "ok": [],
+       "no": [
+        "entity",
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trans-splicing as a possible molecular mechanism for the multiple isotype expression of the immunoglobulin gene",
+     "a": "Shimizu A",
+     "j": "The Journal of experimental medicine",
+     "y": 1991,
+     "u": "https://doi.org/10.1084/jem.173.6.1385",
+     "holds": false,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "consisted of properly spliced sequences of the transgenic VHDJH and the endogenous mouse C gamma genes",
+       "ok": [],
+       "no": [
+        "entity",
+        "phenomenon"
+       ]
+      }
+     ]
+    }
+   ],
+   "searches": [
+    31,
+    30
+   ],
+   "listed": [
+    471,
+    571
+   ],
+   "opened": [
+    18,
+    16
+   ],
+   "seconds": [
+    1554,
+    1498
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P16.json",
+    "evidence/pilot/queries/P16-A.1.71e8ca7d.jsonl",
+    "evidence/pilot/receipts/P16-A.1.71e8ca7d.json",
+    "evidence/pilot/verify/P16-A.1.json",
+    "evidence/pilot/outcomes/P16-A.1.json",
+    "evidence/pilot/queries/P16-B.1.4d672364.jsonl",
+    "evidence/pilot/receipts/P16-B.1.4d672364.json",
+    "evidence/pilot/verify/P16-B.1.json",
+    "evidence/pilot/outcomes/P16-B.1.json"
+   ]
+  },
+  {
+   "n": 281,
+   "status": "related",
+   "third": false,
+   "papers": [
+    {
+     "t": "The nutrient sensor CRTC and Sarcalumenin/thinman represent an alternate pathway in cardiac hypertrophy",
+     "a": "Dondi C",
+     "j": "Cell Rep",
+     "y": 2024,
+     "u": "https://doi.org/10.1016/j.celrep.2024.114549",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "different",
+      "taxon": "same"
+     },
+     "quotes": [
+      {
+       "q": "CRTC KD in human induced cardiomyocytes causes a reduction in Srl expression and increased action potential duration",
+       "ok": [
+        "entity",
+        "taxon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Large-scale genome-wide association analyses identify novel genetic loci and mechanisms in hypertrophic cardiomyopathy",
+     "a": "Tadros R",
+     "j": "Nat Genet",
+     "y": 2025,
+     "u": "https://doi.org/10.1038/s41588-025-02087-4",
+     "holds": true,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "different",
+      "taxon": "same"
+     },
+     "quotes": [
+      {
+       "q": "myofibril assembly (SVIL21) and calcium handling and contractility (PDE3A22, SRL23)",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      },
+      {
+       "q": "RNA sequencing (snRNA-seq) data from donor human hearts11",
+       "ok": [
+        "taxon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Genetic association study of QT interval highlights role for calcium signaling pathways in myocardial repolarization",
+     "a": "Arking DE",
+     "j": "Nature genetics",
+     "y": 2014,
+     "u": "https://doi.org/10.1038/ng.3014",
+     "holds": true,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "different",
+      "taxon": "same"
+     },
+     "quotes": [
+      {
+       "q": "the following genes at common variant QT interval loci: ATP2A2, PLN, PRKCA and SRL and SLC8A1",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      },
+      {
+       "q": "determined whether QT-associated SNPs have effects on gene expression in various tissues (eQTLs) or on other human phenotypes",
+       "ok": [
+        "taxon"
+       ],
+       "no": []
+      }
+     ]
+    }
+   ],
+   "searches": [
+    29,
+    34
+   ],
+   "listed": [
+    510,
+    535
+   ],
+   "opened": [
+    16,
+    16
+   ],
+   "seconds": [
+    1717,
+    1704
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P24.json",
+    "evidence/pilot/queries/P24-A.1.92614162.jsonl",
+    "evidence/pilot/receipts/P24-A.1.92614162.json",
+    "evidence/pilot/verify/P24-A.1.json",
+    "evidence/pilot/outcomes/P24-A.1.json",
+    "evidence/pilot/queries/P24-B.1.78314beb.jsonl",
+    "evidence/pilot/receipts/P24-B.1.78314beb.json",
+    "evidence/pilot/verify/P24-B.1.json",
+    "evidence/pilot/outcomes/P24-B.1.json"
+   ]
+  },
+  {
+   "n": 293,
+   "status": "split",
+   "third": false,
+   "papers": [
+    {
+     "t": "Microtubules in bacteria: Ancient tubulins build a five-protofilament homolog of the eukaryotic cytoskeleton",
+     "a": "Pilhofer M",
+     "j": "PLoS Biol",
+     "y": 2011,
+     "u": "https://doi.org/10.1371/journal.pbio.1001213",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "here we show that the tubulin homologs BtubA and BtubB form microtubules in bacteria",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      },
+      {
+       "q": "Since we show that bacterial microtubules can be produced in abundance in vitro without chaperones",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Structure of bacterial tubulin BtubA/B: evidence for horizontal gene transfer",
+     "a": "Schlieper D",
+     "j": "Proc Natl Acad Sci U S A",
+     "y": 2005,
+     "u": "https://doi.org/10.1073/pnas.0502859102",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "The exceptions are BtubA and BtubB from Prosthecobacter, which have higher sequence homology to eukaryotic tubulin than to FtsZ",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      },
+      {
+       "q": "Here we show that some of their properties are different from tubulin, such as weak dimerization and chaperone-independent folding",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "BtubA-BtubB heterodimer is an essential intermediate in protofilament assembly",
+     "a": "Sontag CA",
+     "j": "PLoS One",
+     "y": 2009,
+     "u": "https://doi.org/10.1371/journal.pone.0007253",
+     "holds": true,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Our work and a previous crystal structure suggest that BtubB corresponds to alpha-tubulin and BtubA to beta-tubulin",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      },
+      {
+       "q": "it is clear that no chaperone is necessary for folding the present-day BtubA and BtubB",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Bacterial tubulin distinct loop sequences and primitive assembly properties support its origin from a eukaryotic tubulin ancestor",
+     "a": "Martin-Galiano AJ",
+     "j": "J Biol Chem",
+     "y": 2011,
+     "u": "https://doi.org/10.1074/jbc.m111.230094",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "The structure of the unique bacterial tubulin BtubA/B from Prosthecobacter is very similar to eukaryotic αβ-tubulin but, strikingly, BtubA/B fold without eukaryotic chaperones",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      },
+      {
+       "q": "binding to eukaryotic cytosolic chaperonin, which is absent from the Prosthecobacter dejongeii draft genome",
+       "ok": [],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Purification and assembly of bacterial tubulin BtubA/B and constructs bearing eukaryotic tubulin sequences",
+     "a": "Andreu JM",
+     "j": "Methods Cell Biol",
+     "y": 2013,
+     "u": "https://doi.org/10.1016/b978-0-12-407757-7.00017-7",
+     "holds": false,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "BtubA and BtubB are easily expressed homogeneous polypeptides that fold spontaneously without eukaryotic chaperone requirements, associate into weak BtubA/B heterodimers and assemble forming tubulin-like protofilaments",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": [
+        "entity"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Expression of Reticulomyxa filosa alpha- and beta-tubulins in Escherichia coli yields soluble and partially correctly folded material",
+     "a": "Linder S",
+     "j": "Gene",
+     "y": 1998,
+     "u": "https://doi.org/10.1016/s0378-1119(98)00142-5",
+     "holds": false,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "narrower",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Expression of Reticulomyxa filosa alpha- and beta-tubulins in Escherichia coli yields soluble and partially correctly folded material",
+       "ok": [
+        "entity"
+       ],
+       "no": [
+        "phenomenon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Shaping Liposomes by Cell-Free Expressed Bacterial Microtubules",
+     "a": "Kattan J",
+     "j": "ACS synthetic biology",
+     "y": 2021,
+     "u": "https://doi.org/10.1021/acssynbio.1c00278",
+     "holds": false,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Unlike eukaryotic tubulin, BtubA/B is not dependent on protein chaperones and post-translational modifications, and it can be functionally expressed in Escherichia coli",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": [
+        "entity"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Defensive extrusive ectosymbionts of Euplotidium (Ciliophora) that contain microtubule-like structures are bacteria related to Verrucomicrobia",
+     "a": "Petroni G",
+     "j": "Proc Natl Acad Sci U S A",
+     "y": 2000,
+     "u": "https://doi.org/10.1073/pnas.030438197",
+     "holds": false,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "not_stated",
+      "taxon": "same"
+     },
+     "quotes": [
+      {
+       "q": "Epixenosomes represent marine symbionts in this recently discovered division of the Bacteria",
+       "ok": [],
+       "no": [
+        "taxon"
+       ]
+      },
+      {
+       "q": "and react positively with different antitubulin antibodies, two of which are monoclonal",
+       "ok": [],
+       "no": []
+      }
+     ]
+    }
+   ],
+   "searches": [
+    27,
+    26
+   ],
+   "listed": [
+    523,
+    578
+   ],
+   "opened": [
+    23,
+    19
+   ],
+   "seconds": [
+    2251,
+    1928
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P28.json",
+    "evidence/pilot/queries/P28-A.1.848a5f92.jsonl",
+    "evidence/pilot/receipts/P28-A.1.848a5f92.json",
+    "evidence/pilot/verify/P28-A.1.json",
+    "evidence/pilot/outcomes/P28-A.1.json",
+    "evidence/pilot/queries/P28-B.1.720a26b0.jsonl",
+    "evidence/pilot/receipts/P28-B.1.720a26b0.json",
+    "evidence/pilot/verify/P28-B.1.json",
+    "evidence/pilot/outcomes/P28-B.1.json"
+   ]
+  },
+  {
+   "n": 296,
+   "status": "related",
+   "third": true,
+   "papers": [
+    {
+     "t": "Non-random genomic integration - an intrinsic property of retrogenes in Drosophila?",
+     "a": "Metta M",
+     "j": "BMC Evol Biol",
+     "y": 2010,
+     "u": "https://doi.org/10.1186/1471-2148-10-114",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_stated",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "Consistent with a functional substitution of the degenerated gene by the retrogene, patterns of sequence evolution and gene expression were similar between retroposed and parental genes",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      },
+      {
+       "q": "Like previous studies, our set of retrogenes showed a significant movement off the X-chromosome",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Individual Gene Translocations During Metazoan Evolution",
+     "a": "Lamb TD",
+     "j": "Genome Biol Evol",
+     "y": 2026,
+     "u": "https://doi.org/10.1093/gbe/evag251",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "same",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "we found that 1,355 (28.6%) of these translocated sets had a paucity of exons compared with the orthologous genes in other species, indicating that they probably resulted from retrotransposition",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": [
+        "direction"
+       ]
+      },
+      {
+       "q": "For the retrotransposition events, the results presented in Supplementary Note S9 indicate that around 80% to 85% of the original genes have been lost (or not identified) across bilaterians.",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "The life history of retrocopies illuminates the evolution of new mammalian genes",
+     "a": "Carelli FN",
+     "j": "Genome Res",
+     "y": 2016,
+     "u": "https://doi.org/10.1101/gr.198473.115",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_stated",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "some retrogenes evolved the capacity to temporarily substitute for their parents during the process of male meiotic X inactivation, while others rendered parental functions superfluous, allowing for parental gene loss",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Amphioxus SYCP1: a case of retrogene replacement and co-option of regulatory elements adjacent to the ParaHox cluster",
+     "a": "Garstang MG",
+     "j": "Dev Genes Evol",
+     "y": 2018,
+     "u": "https://doi.org/10.1007/s00427-017-0600-9",
+     "holds": true,
+     "by": [
+      0
+     ],
+     "slots": {
+      "direction": "same",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "a case of retrogene replacement and co-option of regulatory elements adjacent to the ParaHox cluster",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      },
+      {
+       "q": "has inserted next to the ParaHox cluster of amphioxus, whilst the multi-exonic ancestral parental copy has been lost",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": [
+        "direction"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "The genomic origin of the unique chaetognath body plan",
+     "a": "Piovani L",
+     "j": "Nature",
+     "y": 2025,
+     "u": "https://doi.org/10.1038/s41586-025-09403-2",
+     "holds": false,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "no_difference",
+      "entity": "same",
+      "phenomenon": "different",
+      "taxon": "same"
+     },
+     "quotes": [
+      {
+       "q": "The genomic origin of the unique chaetognath body plan.",
+       "ok": [],
+       "no": [
+        "taxon"
+       ]
+      },
+      {
+       "q": "Similarly, we did not detect fewer introns in members of duplicated gene families, ruling out a burst of retrotransposition",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "The genome of the reef-building glass sponge Aphrocallistes vastus provides insights into silica biomineralization",
+     "a": "Francis WR",
+     "j": "R Soc Open Sci",
+     "y": 2023,
+     "u": "https://doi.org/10.1098/rsos.230423",
+     "holds": false,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "same",
+      "entity": "same",
+      "phenomenon": "broader",
+      "taxon": "same"
+     },
+     "quotes": [
+      {
+       "q": "a glass sponge (Porifera: Hexactinellida) that forms large reef structures off the coast of British Columbia",
+       "ok": [],
+       "no": [
+        "taxon"
+       ]
+      },
+      {
+       "q": "As 83 of the 110 genes were single exons, the insertion of novel genes by retrotransposition may be a primary mechanism of breaking synteny",
+       "ok": [
+        "entity"
+       ],
+       "no": [
+        "direction",
+        "phenomenon"
+       ]
+      }
+     ]
+    }
+   ],
+   "searches": [
+    26,
+    25
+   ],
+   "listed": [
+    871,
+    808
+   ],
+   "opened": [
+    19,
+    17
+   ],
+   "seconds": [
+    2232,
+    2452
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P06.json",
+    "evidence/pilot/queries/P06-A.1.eaeafeaa.jsonl",
+    "evidence/pilot/receipts/P06-A.1.eaeafeaa.json",
+    "evidence/pilot/verify/P06-A.1.json",
+    "evidence/pilot/outcomes/P06-A.1.json",
+    "evidence/pilot/queries/P06-B.1.22a94c02.jsonl",
+    "evidence/pilot/receipts/P06-B.1.22a94c02.json",
+    "evidence/pilot/verify/P06-B.1.json",
+    "evidence/pilot/outcomes/P06-B.1.json",
+    "evidence/pilot/receipts/P06-J.1.3bfcbb19.json"
+   ]
+  },
+  {
+   "n": 300,
+   "status": "related",
+   "third": false,
+   "papers": [
+    {
+     "t": "Comparative genomics reveals LINE-1 recombination with diverse RNAs",
+     "a": "Law CT",
+     "j": "Cell Genom",
+     "y": 2026,
+     "u": "https://doi.org/10.1016/j.xgen.2026.101165",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "broader",
+      "taxon": "not_stated"
+     },
+     "quotes": [
+      {
+       "q": "uncover hundreds of LINE-1 insertions fused with diverse host RNAs, including previously unrecognized chimeras with Alu, small RNA, and mRNA sequences",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      },
+      {
+       "q": "we discovered new chimeric insertions involving small RNAs, Alu elements, and mRNA fragments",
+       "ok": [
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "Template and target-site recognition by human LINE-1 in retrotransposition",
+     "a": "Thawani A",
+     "j": "Nature",
+     "y": 2024,
+     "u": "https://doi.org/10.1038/s41586-023-06933-5",
+     "holds": true,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "broader",
+      "taxon": "not_stated"
+     },
+     "quotes": [
+      {
+       "q": "the encoded enzyme (ORF2p) nicks the target DNA to prime reverse transcription of its own or non-self RNAs",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "MicroRNA retrocopies generated via L1-mediated retrotransposition in placental mammals help to reveal how their parental genes were transcribed",
+     "a": "Pan CT",
+     "j": "Sci Rep",
+     "y": 2020,
+     "u": "https://doi.org/10.1038/s41598-020-77381-8",
+     "holds": true,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "broader",
+      "taxon": "same"
+     },
+     "quotes": [
+      {
+       "q": "In mammalian genomes, most retrocopies emerged via the L1 retrotransposition machinery",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      },
+      {
+       "q": "The other recognized microRNA retrotransposition events are primate-specific with mir-373 and mir-498 as their parental genes",
+       "ok": [],
+       "no": [
+        "taxon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Single-cell CAS-seq reveals a class of short PIWI-interacting RNAs in human oocytes",
+     "a": "Yang Q",
+     "j": "Nat Commun",
+     "y": 2019,
+     "u": "https://doi.org/10.1038/s41467-019-11312-8",
+     "holds": false,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "broader",
+      "phenomenon": "different",
+      "taxon": "same"
+     },
+     "quotes": [
+      {
+       "q": "To further investigate the expression of small RNAs in other primates, we sequenced small RNAs in the oocytes of Macaca fascicularis",
+       "ok": [],
+       "no": [
+        "taxon"
+       ]
+      },
+      {
+       "q": "the os-piRNAs have a strong 1U/10 A bias and are enriched on the antisense strands of recently evolved transposable elements",
+       "ok": [
+        "entity"
+       ],
+       "no": []
+      }
+     ]
+    }
+   ],
+   "searches": [
+    29,
+    35
+   ],
+   "listed": [
+    561,
+    648
+   ],
+   "opened": [
+    10,
+    10
+   ],
+   "seconds": [
+    1899,
+    1877
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P20.json",
+    "evidence/pilot/queries/P20-A.1.01f3736b.jsonl",
+    "evidence/pilot/receipts/P20-A.1.01f3736b.json",
+    "evidence/pilot/verify/P20-A.1.json",
+    "evidence/pilot/outcomes/P20-A.1.json",
+    "evidence/pilot/queries/P20-B.1.322d092d.jsonl",
+    "evidence/pilot/receipts/P20-B.1.322d092d.json",
+    "evidence/pilot/verify/P20-B.1.json",
+    "evidence/pilot/outcomes/P20-B.1.json"
+   ]
+  },
+  {
+   "n": 302,
+   "status": "related",
+   "third": false,
+   "papers": [
+    {
+     "t": "Expanded diversity of pedinophytes provides a window into the evolution of the genetic code in organelles",
+     "a": "Barcytė D",
+     "j": "PLoS Genet",
+     "y": 2025,
+     "u": "https://doi.org/10.1371/journal.pgen.1011901",
+     "holds": true,
+     "by": [
+      0,
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "The latter has additionally converted UUA and UUG into termination codons, relying on specific mutations in the mtRF1a protein.",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    },
+    {
+     "t": "A deviant genetic code in the reduced mitochondrial genome of the picoplanktonic green alga Pycnococcus provasolii",
+     "a": "Turmel M",
+     "j": "Journal of molecular evolution",
+     "y": 2010,
+     "u": "https://doi.org/10.1007/s00239-010-9322-6",
+     "holds": true,
+     "by": [
+      1
+     ],
+     "slots": {
+      "direction": "not_applicable",
+      "entity": "same",
+      "phenomenon": "same",
+      "taxon": "different"
+     },
+     "quotes": [
+      {
+       "q": "the unprecedented use of TTA and TTG (normally leucine codons) as stop codons",
+       "ok": [
+        "entity",
+        "phenomenon"
+       ],
+       "no": []
+      }
+     ]
+    }
+   ],
+   "searches": [
+    32,
+    27
+   ],
+   "listed": [
+    375,
+    333
+   ],
+   "opened": [
+    13,
+    12
+   ],
+   "seconds": [
+    1567,
+    1377
+   ],
+   "files": [
+    "evidence/pilot/results.json",
+    "evidence/pilot/items/P08.json",
+    "evidence/pilot/queries/P08-A.1.c7b9ce0f.jsonl",
+    "evidence/pilot/receipts/P08-A.1.c7b9ce0f.json",
+    "evidence/pilot/verify/P08-A.1.json",
+    "evidence/pilot/outcomes/P08-A.1.json",
+    "evidence/pilot/queries/P08-B.1.d3dbe084.jsonl",
+    "evidence/pilot/receipts/P08-B.1.d3dbe084.json",
+    "evidence/pilot/verify/P08-B.1.json",
+    "evidence/pilot/outcomes/P08-B.1.json"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "attempt": 1,
+ "attempt_key": "P30-B.1.a6bfed18",
+ "audit": "P30-B",
+ "effort": {
+  "citation_calls": 2,
+  "lookups": 9,
+  "opens": 9,
+  "records_dropped": {
+   "after_cutoff": 0,
+   "undated": 0,
+   "withheld_screen": 50
+  },
+  "searches": 40,
+  "searches_by_route_template": {
+   "R1:T1": 1,
+   "R1:T2": 1,
+   "R1:T3": 1,
+   "R1:T5": 1,
+   "R1:T6.1": 1,
+   "R1:T6.2": 1,
+   "R1:T6.3": 1,
+   "R1:T7": 1,
+   "R1:free": 16,
+   "R2:T1": 1,
+   "R2:T2": 1,
+   "R2:T3": 1,
+   "R2:free": 2,
+   "R3:T1": 1,
+   "R4:T1": 2,
+   "R4:free": 2,
+   "R6:free": 6
+  },
+  "works_listed": 613,
+  "works_opened": 14
+ },
+ "item": "P30",
+ "item_sha256": "aa20710c912e05e01bdce024089785e62f373e9f0038a85c32d952acbfe4fb94",
+ "label": "related",
+ "label_text": "related prior work found",
+ "not_searched": [
+  "patents",
+  "paywalled full text",
+  "non-English work",
+  "sources outside the routes listed"
+ ],
+ "ratings": [
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1016/j.crvi.2016.04.004"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1111/tpj.14578"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/emboj/cdf610"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/nar/gki820"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "a frameshift hinders the recovery of the continuous PsaA-coding region in the genome"
+    },
+    {
+     "slots": [
+      "phenomenon",
+      "direction"
+     ],
+     "text": "the single reading frame encoding the entire PsaA was recovered post-transcriptionally by the insertion of two consecutive nucleotides"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "broader",
+    "taxon": "different"
+   },
+   "version": "doi:10.3389/fpls.2022.918543",
+   "work": "doi:10.3389/fpls.2022.918543"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/plcell/koab050"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1371/journal.pone.0129396"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1073/pnas.97.13.6986"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1534/genetics.110.118000"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1016/j.cub.2026.02.038"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1016/j.cub.2017.11.004"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1111/jpy.13033"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1186/s12864-021-07598-y"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1016/j.protis.2024.126048"
+  }
+ ],
+ "receipt_check": "passed",
+ "recognition": {
+  "pointer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "recognised": false
+ },
+ "role": "auditor",
+ "route_status": {
+  "R1": {
+   "failed": 0,
+   "ok": 8,
+   "planned": 8,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R2": {
+   "failed": 0,
+   "ok": 3,
+   "planned": 3,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R3": {
+   "failed": 0,
+   "ok": 1,
+   "planned": 1,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R4": {
+   "failed": 0,
+   "ok": 0,
+   "planned": 1,
+   "rate_limited": 1,
+   "skipped_budget": 0,
+   "status": "rate_limited"
+  },
+  "R5": {
+   "failed": 0,
+   "ok": 8,
+   "planned": 9,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok",
+   "withheld": 1
+  },
+  "R6": {
+   "failed": 0,
+   "ok": 6,
+   "planned": 6,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R7": {
+   "calls": 2,
+   "ok": 2,
+   "planned": 2,
+   "status": "ok"
+  }
+ },
+ "sentence": "This label reports what our search found in the sources listed. It is not a judgement of whether the claim is true, and not a judgement of eligibility for any grant. The search may have missed relevant work, for the reasons listed under not_searched.",
+ "stop_rule": {
+  "counted": 18,
+  "first_met_after": 5,
+  "met": true,
+  "overshoot": 13
+ },
+ "stopped_by": "rule",
+ "submitted": "2026-12-22T21:39:55.446038+00:00",
+ "synonyms": {
+  "entity": [
+   "frameshift mutations",
+   "nucleotide insertions",
+   "plastid genes"
+  ],
+  "phenomenon": [
+   "RNA editing",
+   "deletion editing",
+   "transcriptional slippage"
+  ],
+  "taxon": [
+   "Cladophorales",
+   "Cladophora glomerata",
+   "Cladophoraceae"
+  ]
+ },
+ "unlisted_opens": [],
+ "would_change_label": [
+  "same_phenomenon_publication",
+  "broader_narrower_group_publication"
+ ],
+ "would_change_label_text": [
+  "a publication or preprint reporting the same transcripts omit the genomic insertions, so reading frames stay intact in Cladophora",
+  "a publication reporting transcripts omit the genomic insertions, so reading frames stay intact in a broader or narrower group than Cladophora"
+ ]
+}

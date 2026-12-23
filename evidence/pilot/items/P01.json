@@ -1,0 +1,94 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Whether Cannabis sativa plants are monoecious or dioecious might not depend on their mitochondrial haplotype: 60 of 73 fell in one haplotype lacking any monoecious member, while other haplotypes mixed both forms.",
+ "slots": {
+  "taxon": "Cannabis sativa",
+  "entity": "mitochondrial genome haplotypes",
+  "phenomenon": "monoecious and dioecious plants share haplotypes instead of splitting by haplotype",
+  "direction_or_number": "60 of 73 plants in the largest of eight haplotypes, monoecious plants absent",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Cannabis sativa",
+  "hemp-type Cannabis sativa",
+  "marijuana-type Cannabis sativa"
+ ],
+ "methods": [
+  "Mitochondrial SNPs called from whole-genome reads",
+  "Haplotype groups checked against monoecious or dioecious type",
+  "Gene order compared among four mitogenomes"
+ ],
+ "key_numbers": [
+  "60 of 73 Cannabis sativa plants fell in the largest of eight haplotypes, with no monoecious member; five members had undetermined sex.",
+  "Two monoecious and two dioecious hemp mitogenomes each carried about 60 genes; versus dioecious Carmagnola, the others showed 100% to 100% identity."
+ ],
+ "data_inputs": [
+  "PRJDB39129",
+  "PRJNA992911",
+  "PRJNA1238824",
+  "PRJNA992900"
+ ],
+ "references": [
+  {
+   "id": "doi:10.3390/ijms25158372",
+   "title": "A Systematic Review and Developmental Perspective on Origin of CMS Genes in Crops."
+  },
+  {
+   "id": "doi:10.1093/aob/mcp141",
+   "title": "Recent advances in the study of gynodioecy: the interface of theory and empiricism."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-73233-7",
+   "title": "An X-linked sex determination mechanism in cannabis and hop."
+  },
+  {
+   "id": "doi:10.3390/plants15111643",
+   "title": "Hermaphroditism in Cannabis sativa L.: Impacts, Inducers, and Industry Implications."
+  },
+  {
+   "id": "doi:10.1126/sciadv.abg2286",
+   "title": "Large-scale whole-genome resequencing unravels the domestication history of Cannabis sativa."
+  },
+  {
+   "id": "doi:10.1093/g3journal/jkac209",
+   "title": "Genome-wide polymorphism and genic selection in feral and domesticated lineages of Cannabis sativa."
+  },
+  {
+   "id": "doi:10.1038/s41586-025-09065-0",
+   "title": "Domesticated cannabinoid synthases amid a wild mosaic cannabis pangenome."
+  },
+  {
+   "id": "doi:10.1186/s12864-025-11206-8",
+   "title": "HapNetworkView: a tool for haplotype network exploration and visualization."
+  },
+  {
+   "id": "doi:10.1111/pbi.70249",
+   "title": "Advance in the assembly of the plant mitochondrial genomes using high-throughput DNA sequencing data of total cellular DNAs."
+  },
+  {
+   "id": "doi:10.1093/genetics/iyab039",
+   "title": "Detecting de novo mitochondrial mutations in angiosperms with highly divergent evolutionary rates."
+  },
+  {
+   "id": "doi:10.1073/pnas.182267799",
+   "title": "Ancient mitochondrial haplotypes and evidence for intragenic recombination in a gynodioecious plant."
+  },
+  {
+   "id": "doi:10.1098/rspb.2005.3464",
+   "title": "Emergence of gynodioecy in wild beet (Beta vulgaris ssp. maritima L.): a genealogical approach using chloroplastic nucleotide sequences."
+  },
+  {
+   "id": "doi:10.1186/s13059-025-03717-0",
+   "title": "The evolutionary dynamics of organellar pan-genomes in Arabidopsis thaliana."
+  },
+  {
+   "id": "doi:10.1111/jipb.13968",
+   "title": "The cytonuclear interactions during grapevine domestication."
+  },
+  {
+   "id": "doi:10.1186/s12870-026-09766-2",
+   "title": "Mitogenomic variation across cultivated and wild beet (Beta vulgaris L.) accessions reveals patterns associated with cytoplasmic male sterility."
+  }
+ ],
+ "nonce": "4052758dc291ed9a4c21ca18d485b558"
+}}

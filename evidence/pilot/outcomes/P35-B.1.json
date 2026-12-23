@@ -1,0 +1,65 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 4,
+  "slot": "entity",
+  "work": "doi:10.1126/science.1213307"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "unverified",
+  "quote_index": 2,
+  "rating_index": 4,
+  "slot": "phenomenon",
+  "work": "doi:10.1126/science.1213307"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "unverified",
+  "quote_index": 1,
+  "rating_index": 8,
+  "slot": "entity",
+  "work": "doi:10.1371/journal.pbio.3001309"
+ },
+ {
+  "credited": true,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 8,
+  "slot": "phenomenon",
+  "work": "doi:10.1371/journal.pbio.3001309"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "entity",
+  "work": "pmid:23071448"
+ },
+ {
+  "credited": true,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 15,
+  "slot": "phenomenon",
+  "work": "pmid:23071448"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "not_supported",
+  "quote_index": 3,
+  "rating_index": 15,
+  "slot": "phenomenon",
+  "work": "pmid:23071448"
+ }
+]

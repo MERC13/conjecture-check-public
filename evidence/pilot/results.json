@@ -1,0 +1,2322 @@
+{
+ "P01": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": true,
+  "close_works": [
+   {
+    "all_verified": false,
+    "direction": "same",
+    "quotes": [
+     "Our study used 73 Cannabis sativa whole-genome shotgun libraries to reveal eight different mtDNA haplotypes",
+     "The most common haplotype contained 60 of the 73 samples studied and was composed of only dioecious individuals",
+     "However, other haplotypes contained a mix of both mating strategies",
+     "the Cannabis mitochondrial genomes were similar with no clear associations between haplotypes and reproductive strategy"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1093/aobpla/plab068"
+   },
+   {
+    "all_verified": false,
+    "direction": "same",
+    "quotes": [
+     "Our study utilized 73 Cannabis sativa whole genome shotgun libraries to reveal eight different mtDNA haplotypes",
+     "The most common haplotype contained 60 of the 73 individuals studied and was composed of only dioecious individuals",
+     "However, other haplotypes contained a mix of dioecious and monoecious individuals, so haplotype alone does not predict dioecy"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1101/2020.12.28.424591"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": false,
+     "direction": "same",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1093/aobpla/plab068"
+    },
+    {
+     "all_verified": false,
+     "direction": "same",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1101/2020.12.28.424591"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "older",
+  "unmatched": []
+ },
+ "P02": {
+  "A_label": "unrelated",
+  "B_label": "unrelated",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "unrelated",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "not_applicable"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "not_applicable"
+  },
+  "stratum": null
+ },
+ "P03": {
+  "A_label": "unrelated",
+  "B_label": "unrelated",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "unrelated",
+  "lineage": true,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "not_applicable"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "not_applicable"
+  },
+  "stratum": null
+ },
+ "P04": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": false,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "Pangenome analysis of Nocardia brasiliensis reveals phylogenetic divergence, high genomic diversity and widespread distribution of biosynthetic gene clusters",
+     "The trend in the gene accumulation curve indicated that the species had an open pangenome, as the continuous increase in gene clusters with the addition of new genomes",
+     "The results reveal significant genomic diversity and a wide distribution of biosynthetic clusters within the Nocardia brasiliensis pangenome"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1016/j.ympev.2026.108686"
+   },
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "The results reveal significant genomic diversity and a wide distribution of biosynthetic clusters within the Nocardia brasiliensis pangenome",
+     "The trend in the gene accumulation curve indicated that the species had an open pangenome",
+     "Pangenome analysis of Nocardia brasiliensis reveals phylogenetic divergence, high genomic diversity and widespread distribution of biosynthetic gene clusters"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1016/j.ympev.2026.108686"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1016/j.ympev.2026.108686"
+    },
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1016/j.ympev.2026.108686"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R2",
+    "R3",
+    "R7"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": true,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "recent",
+  "unmatched": []
+ },
+ "P05": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "negative",
+  "label": "related",
+  "lineage": true,
+  "negative": {
+   "close": false,
+   "exempt": false
+  },
+  "recognised": [
+   true,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "older"
+ },
+ "P06": {
+  "A_label": "close",
+  "B_label": "related",
+  "adjudicated": true,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P07": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": true,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "Genome-based reclassification of Paenibacillus dauci as a later heterotypic synonym of Paenibacillus shenyangensis",
+     "P. dauci should be reclassified as a later heterotypic synonym of P. shenyangensis",
+     "P. shenyangensis A9 T and P. dauci H9 T are the closest type-strains of the genus Paenibacillus"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1099/ijsem.0.003127"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1099/ijsem.0.003127"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "older",
+  "unmatched": []
+ },
+ "P08": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P09": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "negative",
+  "label": "related",
+  "lineage": false,
+  "negative": {
+   "close": false,
+   "exempt": false
+  },
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "partial"
+  },
+  "stratum": "recent"
+ },
+ "P10": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": false,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "same",
+    "quotes": [
+     "Telomeric repeat diversity across Nepomorpha (Hemiptera, Heteroptera) revealed by whole-genome sequencing data",
+     "The retention of (TTAGG)n in the two basal superfamilies and the occurrence of derived decamers in more derived clades are congruent with most current phylogenetic hypotheses for Nepomorpha",
+     "In contrast, derived 10-bp motifs were recovered from the remaining four superfamilies"
+    ],
+    "taxon": "same",
+    "work": "doi:10.3897/compcytogen.20.198500"
+   },
+   {
+    "all_verified": false,
+    "direction": "same",
+    "quotes": [
+     "Telomeric repeat diversity across Nepomorpha (Hemiptera, Heteroptera) revealed by whole-genome sequencing data",
+     "The retention of (TTAGG)n in the two basal superfamilies and the occurrence of derived decamers in more derived clades are congruent with most current phylogenetic hypotheses for Nepomorpha",
+     "In contrast, derived 10-bp motifs were recovered from the remaining four superfamilies",
+     "In Corixoidea, (TTAGG)n was uniformly identified as the best candidate for telomeric sequence across all eight species of three families"
+    ],
+    "taxon": "same",
+    "work": "doi:10.3897/compcytogen.20.198500"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "same",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.3897/compcytogen.20.198500"
+    },
+    {
+     "all_verified": false,
+     "direction": "same",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.3897/compcytogen.20.198500"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R2",
+    "R3",
+    "R7"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": true,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "recent",
+  "unmatched": []
+ },
+ "P11": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "negative",
+  "label": "related",
+  "lineage": true,
+  "negative": {
+   "close": false,
+   "exempt": false
+  },
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "recent"
+ },
+ "P12": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "negative",
+  "label": "related",
+  "lineage": false,
+  "negative": {
+   "close": false,
+   "exempt": false
+  },
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "stratum": "recent"
+ },
+ "P13": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": true,
+  "close_works": [
+   {
+    "all_verified": false,
+    "direction": "not_applicable",
+    "quotes": [
+     "it is vital that more rumen bacteria and archaea be brought into culture, to better enable studying the functions of the rumen microbiome",
+     "Using our rumen genome collection we predicted and annotated a large set of rumen proteins",
+     "None of the eight classes of carbohydrate-active enzymes displayed an average protein identity greater than 60% indicating that CAZy poorly represents the diversity of CAZymes encoded in the genomes of ruminant microbes"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1038/s41587-019-0202-3"
+   }
+  ],
+  "eval": {
+   "A": false,
+   "B": false,
+   "any_valid": false,
+   "close_taxon_types": [],
+   "either": false,
+   "final_catches": [],
+   "hits_only": false,
+   "label": "close",
+   "lenient": false,
+   "primary": false,
+   "routes": [
+    "R1",
+    "R3"
+   ],
+   "secondary": false,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": false,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": false,
+  "recognised": [
+   true,
+   true
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "stratum": "older",
+  "unmatched": [
+   "doi:10.1038/s41467-018-03317-6",
+   "doi:10.1038/s41587-019-0202-3",
+   "doi:10.1093/gigascience/giaa057",
+   "doi:10.1128/aem.00199-20"
+  ]
+ },
+ "P14": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "negative",
+  "label": "related",
+  "lineage": false,
+  "negative": {
+   "close": false,
+   "exempt": false
+  },
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "older"
+ },
+ "P15": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": false,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "we propose the reclassification of the genus Rhodopirellula to three new genera: Aporhodopirellula gen. nov., Allorhodopirellula gen. nov., and Neorhodopirellula gen. nov.",
+     "multi-locus sequence analysis based phylogenomic trees suggested that the genus is subdivided into four clades",
+     "AAI and POCP values between the clades of the genus Rhodopirellula were 62.2-69.6% and 49.5-62.5%, respectively"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1007/s10482-022-01801-0"
+   },
+   {
+    "all_verified": false,
+    "direction": "not_applicable",
+    "quotes": [
+     "Revisiting the taxonomy of the genus Rhodopirellula with the proposal for reclassifcation of the genus to Rhodopirellula sensu stricto, Aporhodopirellula gen. nov., Allorhodopirellula gen. nov. and Neorhodopirellula gen. nov."
+    ],
+    "taxon": "same",
+    "work": "doi:10.1007/s10482-023-01821-4"
+   },
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "multi-locus sequence analysis based phylogenomic trees suggested that the genus is subdivided into four clades",
+     "AAI and POCP values between the clades of the genus Rhodopirellula were 62.2-69.6% and 49.5-62.5%, respectively.",
+     "we propose the reclassification of the genus Rhodopirellula to three new genera: Aporhodopirellula gen. nov., Allorhodopirellula gen. nov., and Neorhodopirellula gen. nov."
+    ],
+    "taxon": "same",
+    "work": "doi:10.1007/s10482-022-01801-0"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1007/s10482-022-01801-0"
+    },
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1007/s10482-022-01801-0"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R2",
+    "R4",
+    "R7"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": true,
+  "recognised": [
+   true,
+   true
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "stratum": "older",
+  "unmatched": [
+   "doi:10.1007/s10482-023-01821-4"
+  ]
+ },
+ "P16": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": true,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P17": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "negative",
+  "label": "related",
+  "lineage": false,
+  "negative": {
+   "close": false,
+   "exempt": false
+  },
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "stratum": "older"
+ },
+ "P18": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "partial",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "partial",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P19": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P20": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P21": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "negative",
+  "label": "related",
+  "lineage": false,
+  "negative": {
+   "close": false,
+   "exempt": false
+  },
+  "recognised": [
+   true,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "older"
+ },
+ "P22": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": true,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "distinct environmental selection pressures and artificial selection pressures have shaped population-specific CNV patterns in the chicken genome",
+     "the domestic chicken (Gallus gallus domesticus) has undergone complex environmental adaptation and genetic remodeling through long-term natural selection and artificial domestication",
+     "Population differentiation (FST) and nucleotide diversity (π ratio) were integrated to identify signatures of selection associated with thermal adaptation, domestication, and high-altitude adaptation",
+     "Taking the intersection of the significantly differentiated regions from both FST and π ratio analyses, a final set of 371 high-confidence domestication-associated CNV regions was obtained"
+    ],
+    "taxon": "same",
+    "work": "doi:10.3390/ani16213424"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.3390/ani16213424"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R2",
+    "R3",
+    "R7"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "recent",
+  "unmatched": []
+ },
+ "P23": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": true,
+  "close_works": [
+   {
+    "all_verified": false,
+    "direction": "same",
+    "quotes": [
+     "we improved the annotation of the Leishmania donovani (strain HU3) genome using publicly available data from the deep sequencing of ribosome-protected mRNA fragments",
+     "As a result of this analysis, we uncovered 70 previously non-annotated protein-coding genes and improved the annotation of around 600 genes",
+     "Those transcripts in which Ribo-Seq reads mapped evenly on a possible ORF were postulated to be potential protein-coding genes"
+    ],
+    "taxon": "same",
+    "work": "doi:10.3390/genes14081637"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": false,
+     "direction": "same",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.3390/genes14081637"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R2",
+    "R3",
+    "R7"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": false,
+  "recognised": [
+   true,
+   true
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "stratum": "older",
+  "unmatched": []
+ },
+ "P24": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P25": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "negative",
+  "label": "related",
+  "lineage": false,
+  "negative": {
+   "close": false,
+   "exempt": false
+  },
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "stratum": "recent"
+ },
+ "P26": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": true,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P27": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "negative",
+  "label": "related",
+  "lineage": false,
+  "negative": {
+   "close": false,
+   "exempt": false
+  },
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "recent"
+ },
+ "P28": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P29": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": false,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "sample-origin country explained 36.6% of community variation in the primary analysis and remained associated with community composition in balanced subsampling and analyses removing or continuously adjusting for five dominant lactic acid bacterial genera",
+     "Global Analysis of Public Cheese Microbiomes Reveals Widespread Bacterial Taxa and Geographic Community Structure"
+    ],
+    "taxon": "same",
+    "work": "doi:10.3390/ijms27219798"
+   },
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "Global Analysis of Public Cheese Microbiomes Reveals Widespread Bacterial Taxa and Geographic Community Structure",
+     "sample-origin country explained 36.6% of community variation in the primary analysis and remained associated with community composition in balanced subsampling and analyses removing or continuously adjusting for five dominant lactic acid bacterial genera",
+     "Together, these analyses supported a robust association between BioSample-reported sample-origin country and cheese microbiome composition"
+    ],
+    "taxon": "same",
+    "work": "doi:10.3390/ijms27219798"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.3390/ijms27219798"
+    },
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.3390/ijms27219798"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R2",
+    "R3",
+    "R7"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": false,
+  "recognised": [
+   false,
+   true
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "stratum": "recent",
+  "unmatched": []
+ },
+ "P30": {
+  "A_label": "unrelated",
+  "B_label": "related",
+  "adjudicated": true,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": true,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "not_applicable"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P31": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": false,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "15 out of 20 MAGs were found to represent novel bacterial species",
+     "retrieved from a microbial consortium (T6) that was selected by the dilution-to-stimulation approach using Andean soil as inoculum and lignocellulose as a selection pressure"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1016/j.syapm.2023.126485"
+   },
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "15 out of 20 MAGs were found to represent novel bacterial species",
+     "twenty single-contig high-quality metagenome-assembled genomes (MAGs) retrieved from a microbial consortium (T6) that was selected by the dilution-to-stimulation approach using Andean soil as inoculum and lignocellulose as a selection pressure"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1016/j.syapm.2023.126485"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1016/j.syapm.2023.126485"
+    },
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1016/j.syapm.2023.126485"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R2",
+    "R3",
+    "R7"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": true,
+  "recognised": [
+   true,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "older",
+  "unmatched": []
+ },
+ "P32": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P33": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": true,
+  "close_works": [
+   {
+    "all_verified": false,
+    "direction": "same",
+    "quotes": [
+     "Evolutionary history of aquaporin-10 pseudogenization in Cetartiodactyla",
+     "Dot plot and alignment analyses revealed that seudogenization of Aqp10 occurred in 42 Cetartiodactyla species, including the Camelidae, warthog (Suidae), Antilocapridae, okapi (Giraffidae), Cervidae, Bovidae, Hippopotamidae, and Cetacea",
+     "Collectively, these findings indicate that Aqp10 pseudogenization occurred independently in multiple cetartiodactyl lineages",
+     "In contrast, nine species retained an intact Aqp10"
+    ],
+    "taxon": "same",
+    "work": "doi:10.64898/2026.09.20.752922"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": false,
+     "direction": "same",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.64898/2026.09.20.752922"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R3",
+    "R7"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "recent",
+  "unmatched": []
+ },
+ "P34": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P35": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "real",
+  "label": "related",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": null
+ },
+ "P36": {
+  "A_label": "related",
+  "B_label": "related",
+  "adjudicated": false,
+  "close_works": [],
+  "kind": "negative",
+  "label": "related",
+  "lineage": false,
+  "negative": {
+   "close": false,
+   "exempt": false
+  },
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "older"
+ },
+ "P37": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": false,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "Contribution Evenness: A functional redundancy metric sensitive to trait stability in microbial communities",
+     "we analyzed the functional redundancy of eight nitrogen-transforming pathways using 2,631 metagenome-assembled genomes from 47 marine sites",
+     "assimilation pathway was the most functionally redundant (0.44 ± 0.08) while dissimilatory nitrate reduction was the least redundant (0.005 ± 0.005)",
+     "Using in silico simulations of species extinctions, we demonstrate that CE reflects the stability of an ecosystem function to species extinction"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1101/2020.04.22.054593"
+   },
+   {
+    "all_verified": false,
+    "direction": "not_applicable",
+    "quotes": [
+     "Theory predicts that functional redundancy in microbial communities increases trait stability",
+     "we quantified the functional redundancy for 4,314 KEGG Orthologs (KOs) across 124 marine sites"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1101/2021.06.18.448980"
+   },
+   {
+    "all_verified": false,
+    "direction": "not_applicable",
+    "quotes": [
+     "This study provides crucial baseline data of estuarine microbial communities on a spatiotemporal scale as well as hypotheses about redundant and potentially resilient ecological functions",
+     "to measure functional redundancy in 14 dissimilatory nitrogen and sulfur pathways",
+     "Nitrite reduction had the highest average functional redundancy"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1093/ismeco/ycaf182"
+   },
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "Contribution Evenness: A functional redundancy metric sensitive to trait stability in microbial communities",
+     "we analyzed the functional redundancy of eight nitrogen-transforming pathways using 2,631 metagenome-assembled genomes from 47 marine sites",
+     "assimilation pathway was the most functionally redundant (0.44 ± 0.08) while dissimilatory nitrate reduction was the least redundant (0.005 ± 0.005)"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1101/2020.04.22.054593"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1101/2020.04.22.054593"
+    },
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1101/2020.04.22.054593"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R3",
+    "R4"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "not_applicable",
+   "R7": "ok"
+  },
+  "stratum": "older",
+  "unmatched": [
+   "doi:10.1093/ismeco/ycaf182",
+   "doi:10.1101/2021.06.18.448980"
+  ]
+ },
+ "P38": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": false,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "the comparative genomic characteristics of Rhizobium bangladeshense BLR175, Rhizobium binae BLR195, and Rhizobium lentis BLR27 remain insufficiently characterized",
+     "Pairwise average nucleotide identity values of 88.47–89.84% and assignment to distinct secondary clusters confirmed substantial genomic divergence among the three strains"
+    ],
+    "taxon": "same",
+    "work": "doi:10.21203/rs.3.rs-10571885/v1"
+   },
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "Average nucleotide identity of genome sequences supports the description of Rhizobium lentis sp. nov., Rhizobium bangladeshense sp. nov. and Rhizobium binae sp. nov.",
+     "Rhizobium lentis sp. nov. (type strain BLR27(T) = LMG 28441(T) = DSM 29286(T)), Rhizobium bangladeshense sp. nov. (type strain BLR175(T) = LMG 28442(T) = DSM 29287(T)) and Rhizobium binae sp. nov. (type strain BLR195(T)",
+     "These results were further supported by ANI values, based on genome sequencing, which were 87-92% with their close relatives and 88-89% with each other"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1099/ijs.0.000373"
+   },
+   {
+    "all_verified": true,
+    "direction": "not_applicable",
+    "quotes": [
+     "Pairwise average nucleotide identity values of 88.47–89.84% and assignment to distinct secondary clusters confirmed substantial genomic divergence among the three strains.",
+     "the comparative genomic characteristics of Rhizobium bangladeshense BLR175, Rhizobium binae BLR195, and Rhizobium lentis BLR27 remain insufficiently characterized"
+    ],
+    "taxon": "same",
+    "work": "doi:10.21203/rs.3.rs-10571885/v1"
+   },
+   {
+    "all_verified": false,
+    "direction": "not_applicable",
+    "quotes": [
+     "These results were further supported by ANI values, based on genome sequencing, which were 87-92% with their close relatives and 88-89% with each other.",
+     "Rhizobium bangladeshense sp. nov. (type strain BLR175(T) = LMG 28442(T) = DSM 29287(T)) and Rhizobium binae sp. nov. (type strain BLR195(T) = LMG 28443(T) = DSM 29288(T)), are proposed"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1099/ijs.0.000373"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.21203/rs.3.rs-10571885/v1"
+    },
+    {
+     "all_verified": true,
+     "direction": "not_applicable",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.21203/rs.3.rs-10571885/v1"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R3"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": true,
+  "recognised": [
+   true,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "recent",
+  "unmatched": [
+   "doi:10.1099/ijs.0.000373"
+  ]
+ },
+ "P39": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": false,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "same",
+    "quotes": [
+     "Rapid sequential touches complicate whisking-phase analysis in mouse active touch",
+     "touches from 41 loose-seal recordings of excitatory layer 4 neurons in the public Hires",
+     "In trials omitted from model fitting, adding phase to timing and task variables improved prediction of spike counts by 1.5 percentage points"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1152/jn.00211.2026"
+   },
+   {
+    "all_verified": true,
+    "direction": "same",
+    "quotes": [
+     "Rapid sequential touches complicate whisking-phase analysis in mouse active touch",
+     "I reanalyzed 19,675 touches from 41 loose-seal recordings of excitatory layer 4 neurons in the public Hires et al. dataset",
+     "In trials omitted from model fitting, adding phase to timing and task variables improved prediction of spike counts by 1.5 percentage points"
+    ],
+    "taxon": "same",
+    "work": "doi:10.1152/jn.00211.2026"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "same",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1152/jn.00211.2026"
+    },
+    {
+     "all_verified": true,
+     "direction": "same",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.1152/jn.00211.2026"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1",
+    "R2",
+    "R7"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": false,
+  "recognised": [
+   true,
+   true
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "recent",
+  "unmatched": []
+ },
+ "P40": {
+  "A_label": "close",
+  "B_label": "close",
+  "adjudicated": true,
+  "close_works": [
+   {
+    "all_verified": true,
+    "direction": "same",
+    "quotes": [
+     "These results revise the apparent absence of COX/PTGS-like homologues from Porifera and support a diverse, taxonomically structured candidate repertoire",
+     "reconciliation of 65 RNA-evaluable models yielded 47 non-overlapping loci in 22 species"
+    ],
+    "taxon": "same",
+    "work": "doi:10.21203/rs.3.rs-10829400/v1"
+   }
+  ],
+  "eval": {
+   "A": true,
+   "B": true,
+   "any_valid": true,
+   "close_taxon_types": [
+    "same"
+   ],
+   "either": true,
+   "final_catches": [
+    {
+     "all_verified": true,
+     "direction": "same",
+     "primary": true,
+     "secondary": true,
+     "taxon": "same",
+     "unlisted": false,
+     "work": "doi:10.21203/rs.3.rs-10829400/v1"
+    }
+   ],
+   "hits_only": true,
+   "label": "close",
+   "lenient": true,
+   "primary": true,
+   "routes": [
+    "R1"
+   ],
+   "secondary": true,
+   "stages": {
+    "cited_with_quotes": true,
+    "final_close": true,
+    "in_hits": true,
+    "opened": true,
+    "rated_close_by_auditor": true
+   },
+   "unlisted_only": false
+  },
+  "kind": "control",
+  "label": "close",
+  "lineage": false,
+  "recognised": [
+   false,
+   false
+  ],
+  "routes_A": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "routes_B": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "rate_limited",
+   "R5": "ok",
+   "R6": "ok",
+   "R7": "ok"
+  },
+  "stratum": "recent",
+  "unmatched": [
+   "doi:10.21203/rs.3.rs-12063692/v1"
+  ]
+ }
+}

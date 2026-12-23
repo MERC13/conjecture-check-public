@@ -1,0 +1,133 @@
+{
+ "claim": "The calcareous sponge Leucetta chagosensis may attach exons made by separate, unlinked surface-protein genes onto two shared constant 3′ regions through trans-splicing.",
+ "data_inputs": [
+  "PRJEB41034",
+  "PRJEB42019",
+  "PRJNA689294",
+  "PRJNA874040"
+ ],
+ "key_numbers": [
+  "With donors told apart only by end sequence, tails 1 and 2 had 79 and 60 donors recurring in two or more animals.",
+  "In a weak linkage test across three animals, only 5 of 80 rarely joined donors matched their tail's genotype pattern, no more than chance predicts."
+ ],
+ "lineage": [
+  {
+   "name": "cellular organisms",
+   "rank": "cellular root",
+   "taxid": 131567
+  },
+  {
+   "name": "Eukaryota",
+   "rank": "domain",
+   "taxid": 2759
+  },
+  {
+   "name": "Opisthokonta",
+   "rank": "clade",
+   "taxid": 33154
+  },
+  {
+   "name": "Metazoa",
+   "rank": "kingdom",
+   "taxid": 33208
+  },
+  {
+   "name": "Porifera",
+   "rank": "phylum",
+   "taxid": 6040
+  },
+  {
+   "name": "Calcarea",
+   "rank": "class",
+   "taxid": 27929
+  },
+  {
+   "name": "Calcinea",
+   "rank": "subclass",
+   "taxid": 45123
+  },
+  {
+   "name": "Clathrinida",
+   "rank": "order",
+   "taxid": 45126
+  },
+  {
+   "name": "Leucettidae",
+   "rank": "family",
+   "taxid": 81544
+  },
+  {
+   "name": "Leucetta",
+   "rank": "genus",
+   "taxid": 3045828
+  },
+  {
+   "name": "Leucetta chagosensis",
+   "rank": "species",
+   "taxid": 185688
+  }
+ ],
+ "methods": [
+  "Searching RNA reads for donors joined to tails",
+  "Comparing tail donor counts with other acceptors",
+  "Tail copy number from read depth"
+ ],
+ "nonce": "727fa1f547dfcfd422465ae4d04bfd28",
+ "organisms": [
+  "Leucetta chagosensis"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1101/050625"
+  },
+  {
+   "id": "doi:10.1038/ncomms9734"
+  },
+  {
+   "id": "doi:10.1084/jem.173.6.1385"
+  },
+  {
+   "id": "doi:10.1101/gad.1004802"
+  },
+  {
+   "id": "doi:10.1126/sciadv.abn9458"
+  },
+  {
+   "id": "doi:10.1073/pnas.2409125121"
+  },
+  {
+   "id": "doi:10.1002/ece3.11652"
+  },
+  {
+   "id": "doi:10.1038/ncomms11252"
+  },
+  {
+   "id": "doi:10.1186/gb-2005-6-6-r50"
+  },
+  {
+   "id": "doi:10.3390/genes12030382"
+  },
+  {
+   "id": "doi:10.1093/genetics/165.4.1793"
+  },
+  {
+   "id": "doi:10.1101/gad.258863.115"
+  },
+  {
+   "id": "doi:10.1073/pnas.151268698"
+  },
+  {
+   "id": "doi:10.1016/j.molcel.2011.08.009"
+  },
+  {
+   "id": "doi:10.1038/s41598-018-34330-w"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "79 and 60 recurring junctions at the two constant regions",
+  "entity": "two constant 3′ regions (tails)",
+  "phenomenon": "Exons of separate genes joined in trans onto shared constant regions",
+  "secondary": [],
+  "taxon": "Leucetta chagosensis"
+ }
+}

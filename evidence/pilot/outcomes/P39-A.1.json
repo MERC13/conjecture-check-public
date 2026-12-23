@@ -1,0 +1,128 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 11,
+  "slot": "taxon",
+  "work": "doi:10.1152/jn.00211.2026"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 11,
+  "slot": "entity",
+  "work": "doi:10.1152/jn.00211.2026"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 3,
+  "rating_index": 11,
+  "slot": "phenomenon",
+  "work": "doi:10.1152/jn.00211.2026"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 3,
+  "rating_index": 11,
+  "slot": "direction",
+  "work": "doi:10.1152/jn.00211.2026"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 12,
+  "slot": "taxon",
+  "work": "doi:10.1371/journal.pone.0287174"
+ },
+ {
+  "credited": false,
+  "id": "q6",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 12,
+  "slot": "entity",
+  "work": "doi:10.1371/journal.pone.0287174"
+ },
+ {
+  "credited": false,
+  "id": "q7",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 13,
+  "slot": "taxon",
+  "work": "doi:10.1016/j.cub.2020.05.064"
+ },
+ {
+  "credited": false,
+  "id": "q8",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 13,
+  "slot": "entity",
+  "work": "doi:10.1016/j.cub.2020.05.064"
+ },
+ {
+  "credited": false,
+  "id": "q9",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 14,
+  "slot": "taxon",
+  "work": "doi:10.7554/elife.06619"
+ },
+ {
+  "credited": false,
+  "id": "q10",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 14,
+  "slot": "entity",
+  "work": "doi:10.7554/elife.06619"
+ },
+ {
+  "credited": false,
+  "id": "q11",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "taxon",
+  "work": "doi:10.1371/journal.pcbi.1005576"
+ },
+ {
+  "credited": false,
+  "id": "q12",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "entity",
+  "work": "doi:10.1371/journal.pcbi.1005576"
+ },
+ {
+  "credited": false,
+  "id": "q13",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 16,
+  "slot": "entity",
+  "work": "doi:10.1038/nn.2283"
+ },
+ {
+  "credited": false,
+  "id": "q14",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 16,
+  "slot": "phenomenon",
+  "work": "doi:10.1038/nn.2283"
+ }
+]

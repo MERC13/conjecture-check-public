@@ -1,0 +1,72 @@
+{
+ "P05": {
+  "changed": "direction",
+  "source": "pmid:32658920",
+  "before": "at least two insect-derived subfamilies present",
+  "after": "at least two insect-derived mariner subfamilies absent, as in other Hydra species",
+  "before_file_sha256": "5705c537aeb321ed9fb6c6195d385bc21abdc65aeb2d535ff15568250e9bdb7f"
+ },
+ "P09": {
+  "changed": "direction",
+  "source": "ppr:PPR1393130",
+  "before": "3,984 shared sites, overlap enriched with odds ratio 5.765",
+  "after": "3,984 shared peak sites; overlap depleted against chance expectation, odds ratio 0.173",
+  "before_file_sha256": "079ad177c6ca8944521eef386520c0a2093ec0dca1d0f1d7cc056a2b09cdfca5"
+ },
+ "P11": {
+  "changed": "taxon",
+  "source": "pmid:42574061",
+  "before": "Eggerthellaceae",
+  "after": "Fusobacteriaceae",
+  "before_file_sha256": "9cffb519eade5ffeb4afa01d7ea17990772e27ec675b45f6d94cb503d56ac78d"
+ },
+ "P12": {
+  "changed": "direction",
+  "source": "pmid:42392368",
+  "before": "82 % of 252 species absent",
+  "after": "82 % of 252 representative species present in existing global food microbiome databases",
+  "before_file_sha256": "ed62c6d4495af18c0734a980a5efb8c1bb6e78dc51e48b749c131aab26ce0187"
+ },
+ "P14": {
+  "changed": "taxon",
+  "source": "pmid:41030460",
+  "before": "Homo sapiens",
+  "after": "Danio rerio",
+  "before_file_sha256": "edf65a708b048dce25e20eb3da24e6f8fd62effb694bbc1c9f322544a69c2492"
+ },
+ "P17": {
+  "changed": "taxon",
+  "source": "ppr:PPR118322",
+  "before": "primates",
+  "after": "Carnivora",
+  "before_file_sha256": "b7ef5cec9bcd29191a84ae415f6109169c616ddb075b45af0b821655774ff242"
+ },
+ "P21": {
+  "changed": "taxon",
+  "source": "pmid:30385856",
+  "before": "Saccharomyces cerevisiae",
+  "after": "Arabidopsis thaliana",
+  "before_file_sha256": "ffde999f151d6b2102969e9cabec9382c8e22c19c839564399a69672e75be3f2"
+ },
+ "P25": {
+  "changed": "taxon",
+  "source": "ppr:PPR1300419",
+  "before": "Mus musculus",
+  "after": "Danio rerio",
+  "before_file_sha256": "da8ec3e31f6c734e7a8174d96cf0a98a8a0a59b9466492c96687d1f3c8c1a391"
+ },
+ "P27": {
+  "changed": "direction",
+  "source": "pmid:42842295",
+  "before": "36.9% of mapped metabolites well predicted, higher than other approaches",
+  "after": "5.5% of curated-mapped metabolites predicted well, lower than 16S 9.9%, reference shotgun 14.2%, contigs 36.9%",
+  "before_file_sha256": "b6c5e11a44ebc7c30495c98758f1cb1d6e2c4386fe770f2d650faf9b1a44ffc5"
+ },
+ "P36": {
+  "changed": "direction",
+  "source": "ppr:PPR74968",
+  "before": "at least 50% more than prior estimates",
+  "after": "at least 50% fewer intact LINE-1 copies than earlier estimates",
+  "before_file_sha256": "7072a9dcb34d3b07913f4c64fae94b652eb79eced65f84b8519f2591f01d1553"
+ }
+}

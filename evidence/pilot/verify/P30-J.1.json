@@ -1,0 +1,16 @@
+{
+ "checks": [
+  {
+   "quote_index": 1,
+   "rating_index": 5,
+   "status": "found",
+   "where": "europepmc_abstract"
+  },
+  {
+   "quote_index": 2,
+   "rating_index": 5,
+   "status": "found",
+   "where": "fulltext"
+  }
+ ]
+}

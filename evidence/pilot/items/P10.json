@@ -1,0 +1,231 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "In Nepomorpha, the top candidate telomere repeat in archived short-read genome reads may be a derived 10-base unit in four of six superfamilies, whereas Nepoidea and Corixoidea might keep canonical TTAGG.",
+ "slots": {
+  "taxon": "Nepomorpha",
+  "entity": "candidate telomeric repeat motifs",
+  "phenomenon": "Derived 10-base telomere repeats replace the canonical TTAGG in later-branching superfamilies",
+  "direction_or_number": "derived 10-base repeats present in 4 of 6 superfamilies, versus TTAGG in the other two",
+  "secondary": []
+ },
+ "lineage": [
+  {
+   "taxid": 131567,
+   "name": "cellular organisms",
+   "rank": "cellular root"
+  },
+  {
+   "taxid": 2759,
+   "name": "Eukaryota",
+   "rank": "domain"
+  },
+  {
+   "taxid": 33154,
+   "name": "Opisthokonta",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33208,
+   "name": "Metazoa",
+   "rank": "kingdom"
+  },
+  {
+   "taxid": 6072,
+   "name": "Eumetazoa",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33213,
+   "name": "Bilateria",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33317,
+   "name": "Protostomia",
+   "rank": "clade"
+  },
+  {
+   "taxid": 1206794,
+   "name": "Ecdysozoa",
+   "rank": "clade"
+  },
+  {
+   "taxid": 88770,
+   "name": "Panarthropoda",
+   "rank": "clade"
+  },
+  {
+   "taxid": 6656,
+   "name": "Arthropoda",
+   "rank": "phylum"
+  },
+  {
+   "taxid": 197563,
+   "name": "Mandibulata",
+   "rank": "clade"
+  },
+  {
+   "taxid": 197562,
+   "name": "Pancrustacea",
+   "rank": "clade"
+  },
+  {
+   "taxid": 3701028,
+   "name": "Altocrustacea",
+   "rank": "clade"
+  },
+  {
+   "taxid": 3701030,
+   "name": "Allotriocarida",
+   "rank": "clade"
+  },
+  {
+   "taxid": 6960,
+   "name": "Hexapoda",
+   "rank": "subphylum"
+  },
+  {
+   "taxid": 50557,
+   "name": "Insecta",
+   "rank": "class"
+  },
+  {
+   "taxid": 85512,
+   "name": "Dicondylia",
+   "rank": "clade"
+  },
+  {
+   "taxid": 7496,
+   "name": "Pterygota",
+   "rank": "subclass"
+  },
+  {
+   "taxid": 33340,
+   "name": "Neoptera",
+   "rank": "infraclass"
+  },
+  {
+   "taxid": 3701061,
+   "name": "Eumetabola",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33342,
+   "name": "Paraneoptera",
+   "rank": "cohort"
+  },
+  {
+   "taxid": 7524,
+   "name": "Hemiptera",
+   "rank": "order"
+  },
+  {
+   "taxid": 33343,
+   "name": "Prosorrhyncha",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33345,
+   "name": "Heteroptera",
+   "rank": "suborder"
+  },
+  {
+   "taxid": 33347,
+   "name": "Euheteroptera",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33349,
+   "name": "Neoheteroptera",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33351,
+   "name": "Panheteroptera",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33352,
+   "name": "Nepomorpha",
+   "rank": "infraorder"
+  }
+ ],
+ "organisms": [
+  "Nepomorpha"
+ ],
+ "methods": [
+  "Within-read counts of tandem repeat units",
+  "Filtering archived read sets by length",
+  "Recovering TTAGG in previously probed Nepoidea"
+ ],
+ "key_numbers": [
+  "In 4 of 6 superfamilies candidates were derived 10-base units, versus TTAGG in Nepoidea and Corixoidea; two Naucoroidea read sets ranked likely satellites first.",
+  "All 10 Corixoidea read sets, covering 8 species in three families, ranked TTAGG first among 32 archived sets screened from 24 genera."
+ ],
+ "data_inputs": [
+  "PRJNA1367686",
+  "PRJNA636678",
+  "PRJNA272220",
+  "PRJNA272177",
+  "PRJNA683929",
+  "PRJNA453277"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1007/s10577-005-7721-0",
+   "title": "The evolutionary origin of insect telomeric repeats, (TTAGG)n."
+  },
+  {
+   "id": "doi:10.26508/lsa.202101163",
+   "title": "Profiles of telomeric repeats in Insecta reveal diverse forms of telomeric motifs in Hymenopterans."
+  },
+  {
+   "id": "doi:10.1038/s41598-021-92705-y",
+   "title": "Telomeric DNA sequences in beetle taxa vary with species richness."
+  },
+  {
+   "id": "doi:10.1016/j.febslet.2010.07.031",
+   "title": "Telomere biology in Metazoa."
+  },
+  {
+   "id": "doi:10.1093/nar/gkac1202",
+   "title": "Telomerase RNA in Hymenoptera (Insecta) switched to plant/ciliate-like biogenesis."
+  },
+  {
+   "id": "doi:10.1101/gr.6365107",
+   "title": "Drosophila telomeric retrotransposons derived from an ancestral element that was recruited to replace telomerase."
+  },
+  {
+   "id": "doi:10.1093/nar/gkad672",
+   "title": "TeloBase: a community-curated database of telomere sequences across the tree of life."
+  },
+  {
+   "id": "doi:10.1093/aob/mcab063",
+   "title": "Aiming off the target: recycling target capture sequencing reads for investigating repetitive DNA."
+  },
+  {
+   "id": "doi:10.1093/bioinformatics/btr011",
+   "title": "A fast, lock-free approach for efficient parallel counting of occurrences of k-mers."
+  },
+  {
+   "id": "doi:10.1093/nar/gkaf866",
+   "title": "Accurate detection of tandem repeats exposes ubiquitous reuse of biological sequences."
+  },
+  {
+   "id": "doi:10.3390/genes8090230",
+   "title": "Satellite DNA: An Evolving Topic."
+  },
+  {
+   "id": "doi:10.1007/s10577-020-09642-1",
+   "title": "Analysis of Holhymenia histrio genome provides insight into the satDNA evolution in an insect with holocentric chromosomes."
+  },
+  {
+   "id": "doi:10.1371/journal.pgen.1008918",
+   "title": "Holocentric chromosomes."
+  },
+  {
+   "id": "doi:10.1038/s41598-024-78224-6",
+   "title": "The discovery of an overseen pygmy backswimmer in Europe (Heteroptera, Nepomorpha, Pleidae)."
+  }
+ ],
+ "nonce": "f88097e94ed6aba6f32c88df83fd76fb"
+}}

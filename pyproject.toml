@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conjcheck"
+version = "0.1.0"
+description = "Independent audit tooling for a public catalog of candidate biology discoveries."
+requires-python = ">=3.13"
+dependencies = []  # standard library only; nothing that can call a paid API
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

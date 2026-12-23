@@ -1,0 +1,92 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Across Cetartiodactyla, the gene for aquaporin-10 may have decayed into a pseudogene separately in several lineages, affecting 42 of 51 species examined, whereas nine, such as pig, peccary and giraffes, retain it intact.",
+ "slots": {
+  "taxon": "Cetartiodactyla",
+  "entity": "aquaporin-10 gene (Aqp10)",
+  "phenomenon": "gene decays into a pseudogene separately in several lineages via disabling mutations",
+  "direction_or_number": "lost in 42 of 51 species from 17 families, intact in nine",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Cetartiodactyla",
+  "Bos taurus",
+  "Sus scrofa"
+ ],
+ "methods": [
+  "Similarity and gene-order search for Aqp10",
+  "Dot plot and alignment comparison of loci"
+ ],
+ "key_numbers": [
+  "Aqp10 looks pseudogenized in 42 of the 51 cetartiodactyls examined, which span 17 families, among them camelids, deer, bovids, hippos, cetaceans, warthog and okapi.",
+  "Nine of 51 species retain an apparently intact Aqp10 (giraffes, musk deer, mouse deer, pig, babirusa, peccary), though warthog and okapi do not."
+ ],
+ "data_inputs": [
+  "PRJNA1526283",
+  "PRJEB115722",
+  "PRJNA1565528",
+  "PRJNA1556925",
+  "PRJNA1492290",
+  "PRJNA1527126"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1086/302219",
+   "title": "When less is more: gene loss as an engine of evolutionary change."
+  },
+  {
+   "id": "doi:10.1038/nrg.2016.39",
+   "title": "Evolution by gene loss."
+  },
+  {
+   "id": "doi:10.3390/ijms17081213",
+   "title": "Aquaporins in Health and Disease: An Overview Focusing on the Gut of Different Species."
+  },
+  {
+   "id": "doi:10.1007/s00018-014-1773-2",
+   "title": "Aquaglyceroporins: implications in adipose biology and obesity."
+  },
+  {
+   "id": "doi:10.1016/j.crvi.2011.11.002",
+   "title": "Pattern and timing of diversification of Cetartiodactyla (Mammalia, Laurasiatheria), as revealed by a comprehensive analysis of mitochondrial genomes."
+  },
+  {
+   "id": "doi:10.1126/science.abn3943",
+   "title": "Evolutionary constraint and innovation across hundreds of placental mammals."
+  },
+  {
+   "id": "doi:10.1093/sysbio/syz068",
+   "title": "Phylogenomic Resolution of the Cetacean Tree of Life Using Target Sequence Capture."
+  },
+  {
+   "id": "doi:10.1126/science.abn3107",
+   "title": "Integrating gene annotation with orthology inference at scale."
+  },
+  {
+   "id": "doi:10.1126/sciadv.1602878",
+   "title": "Inactivation of thermogenic UCP1 as a historical contingency in multiple placental mammal clades."
+  },
+  {
+   "id": "doi:10.1093/molbev/msag009",
+   "title": "Pseudogenes document protracted parallel regression of oral anatomy in myrmecophagous mammals."
+  },
+  {
+   "id": "doi:10.1186/1471-2148-13-20",
+   "title": "Molecular decay of enamel matrix protein genes in turtles and other edentulous amniotes."
+  },
+  {
+   "id": "doi:10.1126/sciadv.aaw6671",
+   "title": "Genes lost during the transition from land to water in cetaceans highlight genomic changes associated with aquatic adaptations."
+  },
+  {
+   "id": "doi:10.1111/mec.16854",
+   "title": "Parallel duplication and loss of aquaporin-coding genes during the \"out of the sea\" transition as potential key drivers of animal terrestrialization."
+  },
+  {
+   "id": "doi:10.3389/fmolb.2017.00081",
+   "title": "A Matter of Taste: Lineage-Specific Loss of Function of Taste Receptor Genes in Vertebrates."
+  }
+ ],
+ "nonce": "d6e2d8df2b337ff3824b2ada1883f282",
+ "references_removed": 1
+}}

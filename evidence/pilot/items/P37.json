@@ -1,0 +1,87 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Among eight nitrogen-transforming pathways in marine microbial communities, ammonium assimilation may be spread most evenly across species and dissimilatory nitrate reduction least, an evenness that might track trait stability under simulated extinctions.",
+ "slots": {
+  "taxon": "microbial communities",
+  "entity": "nitrogen-transforming pathways",
+  "phenomenon": "how evenly species contribute to each pathway, read as functional redundancy",
+  "direction_or_number": "mean 0.44 plus or minus 0.08 for NH4+ assimilation, highest of eight pathways",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "microbial communities"
+ ],
+ "methods": [
+  "Evenness of each species' share in a trait",
+  "Simulated species extinctions tracking trait stability",
+  "Nitrogen marker genes counted in marine genomes"
+ ],
+ "key_numbers": [
+  "NH4+ assimilation had the highest mean evenness among eight nitrogen-transforming pathways, 0.44 plus or minus 0.08, where 1 means all species contribute equally.",
+  "Dissimilatory nitrate reduction scored lowest, mean 0.005 plus or minus 0.005, in 2,600 genomes from 47 marine sites."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1038/s41579-022-00687-z",
+   "title": "The marine nitrogen cycle: new developments and global change."
+  },
+  {
+   "id": "doi:10.1098/rstb.2013.0121",
+   "title": "The marine nitrogen cycle: recent discoveries, uncertainties and the potential relevance of climate change."
+  },
+  {
+   "id": "doi:10.1111/gcb.17256",
+   "title": "Denitrification dominates dissimilatory nitrate reduction across global natural ecosystems."
+  },
+  {
+   "id": "doi:10.1038/s41396-019-0386-z",
+   "title": "Untangling hidden nutrient dynamics: rapid ammonium cycling and single-cell ammonium assimilation in marine plankton communities."
+  },
+  {
+   "id": "doi:10.3390/microorganisms13050985",
+   "title": "Metagenome-Assembled Genomes (MAGs): Advances, Challenges, and Ecological Insights."
+  },
+  {
+   "id": "doi:10.1038/s43705-021-00030-2",
+   "title": "Novel metagenome-assembled genomes involved in the nitrogen cycle from a Pacific oxygen minimum zone."
+  },
+  {
+   "id": "doi:10.1038/s41597-024-03050-4",
+   "title": "Recovery of 1887 metagenome-assembled genomes from the South China Sea."
+  },
+  {
+   "id": "doi:10.1002/ece3.70275",
+   "title": "Diversity analysis: Richness versus evenness."
+  },
+  {
+   "id": "doi:10.1002/ece3.6974",
+   "title": "Severe limitations of the FEve metric of functional evenness and some alternative metrics."
+  },
+  {
+   "id": "doi:10.1093/bioinformatics/bty741",
+   "title": "NCycDB: a curated integrative database for fast and accurate metagenomic profiling of nitrogen cycling genes."
+  },
+  {
+   "id": "doi:10.1038/s41467-021-25507-5",
+   "title": "Universal scaling of robustness of ecosystem services to species loss."
+  },
+  {
+   "id": "doi:10.1038/s41559-025-02690-y",
+   "title": "Functional redundancy compensates for decline of dominant ant species."
+  },
+  {
+   "id": "doi:10.1098/rspb.2022.0440",
+   "title": "Does functional redundancy determine the ecological severity of a mass extinction event?"
+  },
+  {
+   "id": "doi:10.1038/s41586-018-0138-7",
+   "title": "Long-term effects of species loss on community properties across contrasting ecosystems."
+  },
+  {
+   "id": "doi:10.1128/aem.02368-24",
+   "title": "Microbiome metabolic capacity is buffered against phylotype losses by functional redundancy."
+  }
+ ],
+ "nonce": "71748f0346160cc671ae5ea4ed393e3c"
+}}

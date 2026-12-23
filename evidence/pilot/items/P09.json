@@ -1,0 +1,74 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "In mouse embryonic stem cells, G-quadruplex peaks and RNA-DNA hybrid R-loop peaks may overlap across the genome far less often than chance predicts, sharing 4,000 sites with an odds ratio of 0.17.",
+ "slots": {
+  "taxon": "Mus musculus",
+  "entity": "G-quadruplex (G4) and R-loop peaks",
+  "phenomenon": "G4 and R-loop peak sites falling at the same positions genome-wide",
+  "direction_or_number": "3,984 shared peak sites; overlap depleted against chance expectation, odds ratio 0.173",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Mus musculus"
+ ],
+ "methods": [
+  "Counting shared G4 and R-loop peak sites",
+  "Fisher's exact test of overlap versus chance"
+ ],
+ "key_numbers": [
+  "Across re-analysed public CUT&RUN peak sets from mouse embryonic stem cells, G4 and R-loop peaks fell together at 4,000 shared genomic sites.",
+  "Fisher's exact test of that overlap gave an odds ratio of 0.17, so shared sites were fewer than independent placement would predict."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1016/j.molcel.2012.01.017",
+   "title": "R-loop formation is a distinctive characteristic of unmethylated human CpG island promoters."
+  },
+  {
+   "id": "doi:10.1016/j.molcel.2016.05.032",
+   "title": "Prevalent, Dynamic, and Conserved R-Loop Structures Associate with Specific Epigenomic Signatures in Mammals."
+  },
+  {
+   "id": "doi:10.1016/j.molcel.2017.10.008",
+   "title": "R-ChIP Using Inactive RNase H Reveals Dynamic Coupling of R-loops with Transcriptional Pausing at Gene Promoters."
+  },
+  {
+   "id": "doi:10.1038/ng.3662",
+   "title": "G-quadruplex structures mark human regulatory chromatin."
+  },
+  {
+   "id": "doi:10.1038/s41594-018-0131-8",
+   "title": "DNA G-quadruplex structures mold the DNA methylome."
+  },
+  {
+   "id": "doi:10.1038/s41588-018-0306-6",
+   "title": "GADD45A binds R-loops and recruits TET1 to CpG island promoters."
+  },
+  {
+   "id": "doi:10.1093/nar/gkab1073",
+   "title": "Genome-wide mapping of G-quadruplex structures with CUT&Tag."
+  },
+  {
+   "id": "doi:10.1016/j.molcel.2023.07.009",
+   "title": "G-quadruplexes associated with R-loops promote CTCF binding."
+  },
+  {
+   "id": "doi:10.1186/s13072-019-0287-4",
+   "title": "Peak calling by Sparse Enrichment Analysis for CUT&RUN chromatin profiling."
+  },
+  {
+   "id": "doi:10.1186/s13059-023-03027-3",
+   "title": "The CUT&RUN suspect list of problematic regions of the genome."
+  },
+  {
+   "id": "doi:10.1093/bioinformatics/btv562",
+   "title": "regioneR: an R/Bioconductor package for the association analysis of genomic regions based on permutation tests."
+  },
+  {
+   "id": "doi:10.1016/j.cell.2014.11.021",
+   "title": "A 3D map of the human genome at kilobase resolution reveals principles of chromatin looping."
+  }
+ ],
+ "nonce": "08f45a45d800d0d9d1f4790427f8e564"
+}}

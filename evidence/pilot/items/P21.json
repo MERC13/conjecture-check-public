@@ -1,0 +1,73 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "In Arabidopsis thaliana genes with low initiation rates, slowing the first nine codons may cut translation rate more than slowing later codons, by amounts tracking the initiation-to-mean-elongation rate ratio (r = -0.95).",
+ "slots": {
+  "taxon": "Arabidopsis thaliana",
+  "entity": "first nine codons of open reading frames",
+  "phenomenon": "slowing these codons alters translation rate most, tracking initiation-to-mean-elongation rate ratio",
+  "direction_or_number": "r = -0.95 between start-region sensitivity and initiation-to-mean-elongation rate ratio at low initiation",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Arabidopsis thaliana"
+ ],
+ "methods": [
+  "Stochastic ribosome traffic simulation, each codon slowed singly",
+  "Rank correlation of sensitivity with ratio, length, abundance"
+ ],
+ "key_numbers": [
+  "At low initiation, first-nine-codon sensitivity correlated at r = -0.95 with initiation rate divided by mean elongation rate; at high initiation, internal codons dominated.",
+  "Start-region sensitivity under low initiation also correlated with open-reading-frame length at r = 0.6, and less strongly with protein abundance at r = 0.45."
+ ],
+ "data_inputs": [
+  "PRJNA1469247",
+  "PRJNA1442361",
+  "PRJDB40863",
+  "PRJEB130759",
+  "PRJNA1466486",
+  "PRJDB18844"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1038/srep12795",
+   "title": "Sensitivity of mRNA Translation."
+  },
+  {
+   "id": "doi:10.1371/journal.pcbi.1002866",
+   "title": "Ribosome traffic on mRNAs maps to gene ontology: genome-wide quantification of translation initiation rates and polysome size regulation."
+  },
+  {
+   "id": "doi:10.1093/nar/gkaa678",
+   "title": "Inferring efficiency of translation initiation and elongation from ribosome profiling."
+  },
+  {
+   "id": "doi:10.1016/j.cels.2025.101490",
+   "title": "Translation elongation as a rate-limiting step of protein production."
+  },
+  {
+   "id": "doi:10.1038/s42003-026-09991-3",
+   "title": "Genome-wide ribosome profiling reveals a dynamic translational landscape in Arabidopsis seedling roots under simulated microgravity."
+  },
+  {
+   "id": "doi:10.1038/s41467-024-51258-0",
+   "title": "Calibrated ribosome profiling assesses the dynamics of ribosomal flux on transcripts."
+  },
+  {
+   "id": "doi:10.1038/s41598-017-17618-1",
+   "title": "Gene length as a regulator for ribosome recruitment and protein synthesis: theoretical insights."
+  },
+  {
+   "id": "doi:10.1534/g3.117.040626",
+   "title": "The Evolutionary Basis of Translational Accuracy in Plants."
+  },
+  {
+   "id": "doi:10.7554/elife.32536",
+   "title": "Non-invasive measurement of mRNA decay reveals translation initiation as the major determinant of mRNA stability."
+  },
+  {
+   "id": "doi:10.1111/tpj.70647",
+   "title": "Translational control in plants: from basic mechanisms to environmental and developmental responses."
+  }
+ ],
+ "nonce": "30a7821a8ee8362fd47f7c1c73b016c0"
+}}

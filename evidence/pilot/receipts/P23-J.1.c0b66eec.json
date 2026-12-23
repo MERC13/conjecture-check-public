@@ -1,0 +1,119 @@
+{
+ "attempt": 1,
+ "attempt_key": "P23-J.1.c0b66eec",
+ "audit": "P23-J",
+ "effort": {
+  "citation_calls": 0,
+  "lookups": 0,
+  "opens": 6,
+  "records_dropped": {
+   "after_cutoff": 0,
+   "undated": 0,
+   "withheld_screen": 0
+  },
+  "searches": 0,
+  "searches_by_route_template": {},
+  "works_listed": 6,
+  "works_opened": 6
+ },
+ "item": "P23",
+ "item_sha256": "a70d16e55c1ee01b2f256dad36ee478b4fd9862e756792a18763c6aa07d68ccb",
+ "label": "close",
+ "label_text": "close prior report found",
+ "not_searched": [
+  "patents",
+  "paywalled full text",
+  "non-English work",
+  "sources outside the routes listed"
+ ],
+ "ratings": [
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "we improved the annotation of the Leishmania donovani (strain HU3) genome using publicly available data from the deep sequencing of ribosome-protected mRNA fragments"
+    },
+    {
+     "slots": [
+      "entity",
+      "direction"
+     ],
+     "text": "As a result of this analysis, we uncovered 70 previously non-annotated protein-coding genes and improved the annotation of around 600 genes"
+    },
+    {
+     "slots": [
+      "phenomenon",
+      "direction"
+     ],
+     "text": "Those transcripts in which Ribo-Seq reads mapped evenly on a possible ORF were postulated to be potential protein-coding genes"
+    }
+   ],
+   "rating": "close",
+   "slots": {
+    "direction": "same",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "same"
+   },
+   "version": "doi:10.3390/genes14081637",
+   "work": "doi:10.3390/genes14081637"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1016/j.jare.2023.05.004"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "A Proteogenomic Approach to Unravel New Proteins Encoded in the Leishmania donovani (HU3) Genome"
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "when the proteomics data were searched against all possible open reading frames existing in the L. donovani genome, twenty new protein-coding genes could be annotated"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_stated",
+    "entity": "same",
+    "phenomenon": "different",
+    "taxon": "same"
+   },
+   "version": "doi:10.3390/genes15060775",
+   "work": "doi:10.3390/genes15060775"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1016/j.jprot.2013.04.021"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1016/j.molbiopara.2015.09.002"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1007/s00284-026-05095-7"
+  }
+ ],
+ "receipt_check": "passed",
+ "recognition": null,
+ "role": "adjudicator",
+ "route_status": null,
+ "sentence": "This label reports what our search found in the sources listed. It is not a judgement of whether the claim is true, and not a judgement of eligibility for any grant. The search may have missed relevant work, for the reasons listed under not_searched.",
+ "stop_rule": null,
+ "stopped_by": "adjudication",
+ "submitted": "2026-12-23T01:09:49.481806+00:00",
+ "synonyms": {},
+ "unlisted_opens": [],
+ "would_change_label": [],
+ "would_change_label_text": []
+}

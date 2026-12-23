@@ -1,0 +1,87 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Fifteen of 20 genomes recovered from a lignocellulose-fed community grown from Andean soil might be undescribed bacterial species, and together they may encode 27 candidate PET-active hydrolases.",
+ "slots": {
+  "taxon": "Bacteria",
+  "entity": "genomes assembled from consortium T6, a lignocellulose enrichment of Andean soil",
+  "phenomenon": "recovered genomes belong to bacterial species not described before",
+  "direction_or_number": "15 of 20 single-contig high-quality genomes are novel species",
+  "secondary": []
+ },
+ "lineage": [
+  {
+   "taxid": 131567,
+   "name": "cellular organisms",
+   "rank": "cellular root"
+  },
+  {
+   "taxid": 2,
+   "name": "Bacteria",
+   "rank": "domain"
+  }
+ ],
+ "organisms": [
+  "Andeanibacterium colombiense",
+  "Pseudobacter hemicellulosilyticus",
+  "Caenibius",
+  "Sphingomonadaceae",
+  "Sphingobacteriaceae",
+  "Bacteria"
+ ],
+ "methods": [
+  "Assembling single-contig genomes from enrichment culture DNA",
+  "Comparing nucleotide and amino-acid identity, plus genome trees"
+ ],
+ "key_numbers": [
+  "15 of 20 single-contig, high-quality genomes may be bacterial species not yet described; one may form a new genus near Caenibius, in Sphingomonadaceae.",
+  "27 putative PET-active alpha/beta-fold hydrolases, matched to verified plastic-active enzymes, may occur across genomes; MAG_3858 carries the most, five, and Andeanibacterium colombiense two."
+ ],
+ "data_inputs": [
+  "PRJNA1579921",
+  "PRJNA1577322",
+  "PRJNA1578948",
+  "PRJNA1577063"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1007/s00248-026-02738-x",
+   "title": "Soil Microbial Diversity in Páramos Wetland of the Colombian Andes Reveals Novel and Unique Features Within a Global Wetland Database."
+  },
+  {
+   "id": "doi:10.1128/aem.02231-18",
+   "title": "Focused Metabolism of β-Glucans by the Soil Bacteroidetes Species Chitinophaga pinensis."
+  },
+  {
+   "id": "doi:10.1093/ismejo/wraf121",
+   "title": "Widespread distribution of bacteria containing PETases with a functional motif across global oceans."
+  },
+  {
+   "id": "doi:10.1007/s42770-024-01362-6",
+   "title": "Phylum-level studies of bacterial cutinases for unravelling enzymatic specificity toward PET degradation: an in silico approach."
+  },
+  {
+   "id": "doi:10.1186/s40793-026-00952-1",
+   "title": "Accurate MAG reconstruction from a complex soil microbiome through combined short- and HiFi long-reads metagenomics."
+  },
+  {
+   "id": "doi:10.3389/fmicb.2026.1884628",
+   "title": "Rethinking metagenome-assembled genome completeness: are we truly recovering complete genomes?"
+  },
+  {
+   "id": "doi:10.1038/s41467-018-07641-9",
+   "title": "High throughput ANI analysis of 90K prokaryotic genomes reveals clear species boundaries."
+  },
+  {
+   "id": "doi:10.1128/mbio.02475-19",
+   "title": "A Genus Definition for Bacteria and Archaea Based on a Standard Genome Relatedness Index."
+  },
+  {
+   "id": "doi:10.1016/j.syapm.2025.126643",
+   "title": "A practical guide on environmental genomics for prokaryotic systematics."
+  },
+  {
+   "id": "doi:10.1099/mgen.0.001814",
+   "title": "Predicting the plastic biodegradation potential within microbial lineages and across global ecosystems."
+  }
+ ],
+ "nonce": "8512dc6a14127b2797cd7a04560b4d01"
+}}

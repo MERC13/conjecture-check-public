@@ -1,0 +1,264 @@
+{
+ "attempt": 1,
+ "attempt_key": "P20-B.1.322d092d",
+ "audit": "P20-B",
+ "effort": {
+  "citation_calls": 8,
+  "lookups": 9,
+  "opens": 1,
+  "records_dropped": {
+   "after_cutoff": 0,
+   "undated": 0,
+   "withheld_screen": 51
+  },
+  "searches": 35,
+  "searches_by_route_template": {
+   "R1:T1": 1,
+   "R1:T2": 1,
+   "R1:T5": 1,
+   "R1:T6.1": 1,
+   "R1:T6.2": 1,
+   "R1:T6.3": 1,
+   "R1:T7": 1,
+   "R1:free": 11,
+   "R2:T1": 1,
+   "R2:T2": 1,
+   "R2:free": 3,
+   "R3:T1": 1,
+   "R4:T1": 3,
+   "R4:free": 2,
+   "R6:free": 6
+  },
+  "works_listed": 674,
+  "works_opened": 10
+ },
+ "item": "P20",
+ "item_sha256": "9ddffb089fbe53c97b12ea6dac200d98732f3e2c2b474a587767a4c9b4e71edc",
+ "label": "related",
+ "label_text": "related prior work found",
+ "not_searched": [
+  "patents",
+  "paywalled full text",
+  "non-English work",
+  "sources outside the routes listed"
+ ],
+ "ratings": [
+  {
+   "basis": "attributed",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "the encoded enzyme (ORF2p) nicks the target DNA to prime reverse transcription of its own or non-self RNAs"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "broader",
+    "taxon": "not_stated"
+   },
+   "version": "doi:10.1038/s41586-023-06933-5",
+   "work": "doi:10.1038/s41586-023-06933-5"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1371/journal.pgen.0020205"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "Using comparative genomics across mammals, Law and Burns uncover hundreds of LINE-1 insertions fused with diverse host RNAs, including previously unrecognized chimeras with Alu, small RNA, and mRNA sequences"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "broader",
+    "taxon": "not_stated"
+   },
+   "version": "pmcid:PMC13174262",
+   "work": "doi:10.1016/j.xgen.2026.101165"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "our study has identified an oocyte-specific piRNA family with distinct features and provides valuable resources for studying small RNAs in primate oocytes"
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "the os-piRNAs have a strong 1U/10 A bias and are enriched on the antisense strands of recently evolved transposable elements"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "different",
+    "taxon": "same"
+   },
+   "version": "doi:10.1038/s41467-019-11312-8",
+   "work": "doi:10.1038/s41467-019-11312-8"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1186/s13059-024-03214-w"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1101/gr.219022.116"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1101/gad.1803909"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1126/sciadv.1501482"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1101/gr.180802.114"
+  },
+  {
+   "basis": "background_uncited",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "In mammalian genomes, most retrocopies emerged via the L1 retrotransposition machinery"
+    },
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "The other recognized microRNA retrotransposition events are primate-specific with mir-373 and mir-498 as their parental genes"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "broader",
+    "taxon": "same"
+   },
+   "version": "doi:10.1038/s41598-020-77381-8",
+   "work": "doi:10.1038/s41598-020-77381-8"
+  }
+ ],
+ "receipt_check": "passed",
+ "recognition": {
+  "pointer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "recognised": false
+ },
+ "role": "auditor",
+ "route_status": {
+  "R1": {
+   "failed": 0,
+   "ok": 7,
+   "planned": 7,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R2": {
+   "failed": 0,
+   "ok": 2,
+   "planned": 2,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R3": {
+   "failed": 0,
+   "ok": 1,
+   "planned": 1,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R4": {
+   "failed": 0,
+   "ok": 0,
+   "planned": 1,
+   "rate_limited": 1,
+   "skipped_budget": 0,
+   "status": "rate_limited"
+  },
+  "R5": {
+   "failed": 0,
+   "ok": 9,
+   "planned": 9,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok",
+   "withheld": 0
+  },
+  "R6": {
+   "failed": 0,
+   "ok": 6,
+   "planned": 6,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R7": {
+   "calls": 8,
+   "ok": 8,
+   "planned": 8,
+   "status": "ok"
+  }
+ },
+ "sentence": "This label reports what our search found in the sources listed. It is not a judgement of whether the claim is true, and not a judgement of eligibility for any grant. The search may have missed relevant work, for the reasons listed under not_searched.",
+ "stop_rule": {
+  "counted": 14,
+  "first_met_after": 5,
+  "met": true,
+  "overshoot": 9
+ },
+ "stopped_by": "rule",
+ "submitted": "2026-12-22T22:47:50.209808+00:00",
+ "synonyms": {
+  "entity": [
+   "L1 retrotransposon",
+   "oocyte piRNAs",
+   "PIWI-interacting RNA"
+  ],
+  "phenomenon": [
+   "piRNA-derived genomic insertions",
+   "small RNA retrocopies",
+   "retrotransposed small RNAs"
+  ],
+  "taxon": [
+   "mouse lemur",
+   "Cavia porcellus",
+   "primate"
+  ]
+ },
+ "unlisted_opens": [],
+ "would_change_label": [
+  "same_phenomenon_publication",
+  "broader_narrower_group_publication"
+ ],
+ "would_change_label_text": [
+  "a publication or preprint reporting the same egg piRNAs reverse transcribed back into genomic DNA as short inserts in primates and guinea pigs",
+  "a publication reporting egg piRNAs reverse transcribed back into genomic DNA as short inserts in a broader or narrower group than primates and guinea pigs"
+ ]
+}

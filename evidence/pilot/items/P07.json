@@ -1,0 +1,70 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Paenibacillus dauci may be one species with Paenibacillus shenyangensis, its name a later heterotypic synonym, as type-strain genomes might share 98 to 98 % nucleotide identity and 89 % in-silico DNA-DNA hybridization.",
+ "slots": {
+  "taxon": "Paenibacillus dauci",
+  "entity": "H9T type-strain genome, paired with Paenibacillus shenyangensis type strain A9T",
+  "phenomenon": "genomes so similar that the two names may denote one species",
+  "direction_or_number": "97.88 to 98.08 % on three nucleotide-identity measures between the A9T and H9T type-strain genomes",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Paenibacillus dauci",
+  "Paenibacillus shenyangensis",
+  "Paenibacillus"
+ ],
+ "methods": [
+  "Pairwise whole-genome identity and digital hybridization scores",
+  "Marker-gene and core-proteome trees checked for agreement"
+ ],
+ "key_numbers": [
+  "Type strains A9T and H9T scored 98 to 98 % on ANI, gANI and OrthoANI; phylogenies made them the genus's closest type-strain pair.",
+  "Digital DNA-DNA hybridization between type strains reached 89 %, and recA, recN, gyrB, rpoB and 16S rRNA identities were each 99 % or above."
+ ],
+ "data_inputs": [
+  "PRJNA279435"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1186/1471-2105-14-60",
+   "title": "Genome sequence-based species delimitation with confidence intervals and improved distance functions."
+  },
+  {
+   "id": "doi:10.1099/ijsem.0.006300",
+   "title": "Update on the proposed minimal standards for the use of genome data for the taxonomy of prokaryotes."
+  },
+  {
+   "id": "doi:10.1038/s41467-018-07641-9",
+   "title": "High throughput ANI analysis of 90K prokaryotic genomes reveals clear species boundaries."
+  },
+  {
+   "id": "doi:10.1038/s41467-025-64947-1",
+   "title": "Introgression impacts the evolution of bacteria, but species borders are rarely fuzzy."
+  },
+  {
+   "id": "doi:10.1007/s10529-015-1990-2",
+   "title": "Genome sequence analysis of a flocculant-producing bacterium, Paenibacillus shenyangensis."
+  },
+  {
+   "id": "doi:10.1016/j.gdata.2015.06.010",
+   "title": "Draft genome sequence of Paenibacillus dauci sp. nov., a carrot-associated endophytic actinobacteria."
+  },
+  {
+   "id": "doi:10.1099/ijsem.0.004140",
+   "title": "Genome-based reclassification of Paenibacillus jamilae Aguilera et al. 2001 as a later heterotypic synonym of Paenibacillus polymyxa (Prazmowski 1880) Ash et al. 1994."
+  },
+  {
+   "id": "doi:10.1186/s12864-024-10610-w",
+   "title": "Genomic diversity in Paenibacillus polymyxa: unveiling distinct species groups and functional variability."
+  },
+  {
+   "id": "doi:10.1038/s41598-020-59114-z",
+   "title": "Transcriptome analysis of polysaccharide-based microbial flocculant MBFA9 biosynthesis regulated by nitrogen source."
+  },
+  {
+   "id": "doi:10.3390/ijms262412089",
+   "title": "Exploring the Multifunctional Role of Paenibacillus Metabolites in Various Fields."
+  }
+ ],
+ "nonce": "c37ece9d44a035c7d51a754905303450"
+}}

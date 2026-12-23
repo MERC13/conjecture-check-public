@@ -1,0 +1,186 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Nephelium lappaceum may carry a mitochondrial genome of 460,000 bp encoding 39 protein-coding genes, 18 tRNAs and 3 rRNAs, with roughly 430 predicted RNA editing sites in its protein-coding genes.",
+ "slots": {
+  "taxon": "Nephelium lappaceum",
+  "entity": "mitochondrial genome",
+  "phenomenon": "genome size and gene content",
+  "direction_or_number": "460,603 bp",
+  "secondary": []
+ },
+ "lineage": [
+  {
+   "taxid": 131567,
+   "name": "cellular organisms",
+   "rank": "cellular root"
+  },
+  {
+   "taxid": 2759,
+   "name": "Eukaryota",
+   "rank": "domain"
+  },
+  {
+   "taxid": 33090,
+   "name": "Viridiplantae",
+   "rank": "kingdom"
+  },
+  {
+   "taxid": 35493,
+   "name": "Streptophyta",
+   "rank": "phylum"
+  },
+  {
+   "taxid": 131221,
+   "name": "Streptophytina",
+   "rank": "subphylum"
+  },
+  {
+   "taxid": 3193,
+   "name": "Embryophyta",
+   "rank": "clade"
+  },
+  {
+   "taxid": 58023,
+   "name": "Tracheophyta",
+   "rank": "clade"
+  },
+  {
+   "taxid": 78536,
+   "name": "Euphyllophyta",
+   "rank": "clade"
+  },
+  {
+   "taxid": 58024,
+   "name": "Spermatophyta",
+   "rank": "clade"
+  },
+  {
+   "taxid": 3398,
+   "name": "Magnoliopsida",
+   "rank": "class"
+  },
+  {
+   "taxid": 1437183,
+   "name": "Mesangiospermae",
+   "rank": "clade"
+  },
+  {
+   "taxid": 71240,
+   "name": "eudicotyledons",
+   "rank": "clade"
+  },
+  {
+   "taxid": 91827,
+   "name": "Gunneridae",
+   "rank": "clade"
+  },
+  {
+   "taxid": 1437201,
+   "name": "Pentapetalae",
+   "rank": "clade"
+  },
+  {
+   "taxid": 71275,
+   "name": "rosids",
+   "rank": "clade"
+  },
+  {
+   "taxid": 91836,
+   "name": "malvids",
+   "rank": "clade"
+  },
+  {
+   "taxid": 41937,
+   "name": "Sapindales",
+   "rank": "order"
+  },
+  {
+   "taxid": 23672,
+   "name": "Sapindaceae",
+   "rank": "family"
+  },
+  {
+   "taxid": 151070,
+   "name": "Nephelium",
+   "rank": "genus"
+  },
+  {
+   "taxid": 151071,
+   "name": "Nephelium lappaceum",
+   "rank": "species"
+  }
+ ],
+ "organisms": [
+  "Nephelium lappaceum",
+  "Sapindus mukorossi",
+  "Xanthoceras sorbifolium"
+ ],
+ "methods": [
+  "GetOrganelle organelle read enrichment",
+  "Unicycler hybrid short and long read assembly",
+  "RNA editing site prediction"
+ ],
+ "key_numbers": [
+  "The assembled rambutan mitochondrial genome measured 460,000 bp with 46% GC and held 39 protein-coding, 18 tRNA and 3 rRNA genes.",
+  "Prediction recovered 430 RNA editing sites across protein-coding genes, mostly nonsynonymous, and 20 kb of sequence appeared transferred from the chloroplast."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.3390/plants10020283",
+   "title": "Chloroplast Genome of Rambutan and Comparative Analyses in Sapindaceae."
+  },
+  {
+   "id": "doi:10.1038/s41598-026-53883-9",
+   "title": "Complete mitochondrial genome sequence of Koelreuteria paniculata (Sapindaceae) and comparative analysis within the family Sapindaceae."
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-8259668/v1",
+   "title": "Comparative Genomic Analysis of Mitochondrial Genomes from Two Lychee Cultivars"
+  },
+  {
+   "id": "doi:10.3390/ijms27156984",
+   "title": "A Compact Multipartite Mitogenome of Clausena lansium 'Ji Xin' Highlights Structural Diversity Within Rutaceae."
+  },
+  {
+   "id": "doi:10.3389/fpls.2025.1649951",
+   "title": "Assembly and comparative analysis of the first complete mitochondrial genome of Citrus medica (Rutaceae)."
+  },
+  {
+   "id": "doi:10.1186/s12864-023-09150-6",
+   "title": "Sequencing and analysis of the complete mitochondrial genomes of Toona sinensis and Toona ciliata reveal evolutionary features of Toona."
+  },
+  {
+   "id": "doi:10.1038/s41598-025-06816-x",
+   "title": "Structural and phylogenetic comparisons of the complete mitochondrial genomes among taxa in genus Toona."
+  },
+  {
+   "id": "doi:10.1080/23802359.2022.2102442",
+   "title": "Complete mitochondrial genome sequence of Acer miaotaiense (Aceraceae)."
+  },
+  {
+   "id": "doi:10.1186/s12864-026-13078-y",
+   "title": "Characterization of mitochondrial genomes from three medicinal species of rutaceae and comparative analysis within the family: insights into evolution."
+  },
+  {
+   "id": "doi:10.3389/fpls.2026.2006229",
+   "title": "Long-read assembly and comparative analysis of the Rhus chinensis mitochondrial genome reveal multipartite organization and repeat-associated structural heterogeneity."
+  },
+  {
+   "id": "doi:10.1016/j.gene.2024.149031",
+   "title": "De novo assembly and characterization of the complete mitochondrial genome of Phellodendron amurense reveals three repeat-mediated recombination."
+  },
+  {
+   "id": "doi:10.3390/ijms26041581",
+   "title": "Unraveling the Ancient Introgression History of Xanthoceras (Sapindaceae): Insights from Phylogenomic Analysis."
+  },
+  {
+   "id": "doi:10.1080/23802359.2020.1778556",
+   "title": "Complete plastome sequence of Nephelium topengii (Merr.) H. S. Lo (Sapindaceae): an endemic species in Hainan."
+  },
+  {
+   "id": "doi:10.12688/wellcomeopenres.24795.2",
+   "title": "The genome sequence of field maple, Acer campestre L. (Sapindales: Sapindaceae)."
+  }
+ ],
+ "nonce": "1ffc2433cfd9f95db57f5c23bf6cffcb"
+}}

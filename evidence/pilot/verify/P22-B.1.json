@@ -1,0 +1,82 @@
+{
+ "checks": [
+  {
+   "quote_index": 1,
+   "rating_index": 0,
+   "status": "found",
+   "where": "europepmc_abstract"
+  },
+  {
+   "quote_index": 2,
+   "rating_index": 0,
+   "status": "found",
+   "where": "europepmc_abstract"
+  },
+  {
+   "quote_index": 3,
+   "rating_index": 0,
+   "status": "found",
+   "where": "fulltext"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 3,
+   "status": "found",
+   "where": "title"
+  },
+  {
+   "quote_index": 2,
+   "rating_index": 3,
+   "status": "found",
+   "where": "europepmc_abstract"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 4,
+   "status": "found",
+   "where": "title"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 5,
+   "status": "found",
+   "where": "europepmc_abstract"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 20,
+   "status": "found",
+   "where": "europepmc_abstract"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 22,
+   "status": "found",
+   "where": "title"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 23,
+   "status": "found",
+   "where": "title"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 24,
+   "status": "found",
+   "where": "europepmc_abstract"
+  },
+  {
+   "quote_index": 1,
+   "rating_index": 25,
+   "status": "found",
+   "where": "title"
+  },
+  {
+   "quote_index": 2,
+   "rating_index": 25,
+   "status": "found",
+   "where": "europepmc_abstract"
+  }
+ ]
+}

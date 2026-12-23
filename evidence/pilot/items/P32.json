@@ -1,0 +1,77 @@
+{
+ "claim": "An additional V-D-J locus present in several shark species, and lost from others, may be somatically rearranged to make either a fifth chain resembling a TCR or a V-domain-bearing pre-T alpha relative.",
+ "data_inputs": [
+  "PRJDB14248",
+  "PRJEB14721",
+  "PRJNA1378720",
+  "PRJNA628965",
+  "GSE313154"
+ ],
+ "key_numbers": [
+  "Five sevengill runs: locus 7 of 59 rearranged, TCR J cluster 27 of 56; all six runs: locus 7 of 78; sixth-run cluster: one junction.",
+  "Because out-of-frame transcripts are degraded, a locus never used for protein might still yield 48-85% in-frame junctions among spliced transcripts."
+ ],
+ "lineage": null,
+ "methods": [
+  "Annotation-independent search of shark genome assemblies",
+  "Searching bony vertebrates for the domain-anchor architecture",
+  "Phylogenetic placement of the constant domain"
+ ],
+ "nonce": "37cc5ed10167d2e4a3223e7dcaef6c58",
+ "organisms": [
+  "Squalus acanthias",
+  "Carcharias taurus",
+  "Squalus suckleyi",
+  "Chlamydoselachus anguineus",
+  "white shark",
+  "sevengill shark",
+  "Greenland shark",
+  "tope"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1073/pnas.0609106104"
+  },
+  {
+   "id": "doi:10.1007/s00251-023-01320-w"
+  },
+  {
+   "id": "doi:10.3389/fimmu.2024.1524471"
+  },
+  {
+   "id": "doi:10.4049/jimmunol.0902774"
+  },
+  {
+   "id": "doi:10.1073/pnas.0507074103"
+  },
+  {
+   "id": "doi:10.1007/s00251-020-01183-5"
+  },
+  {
+   "id": "doi:10.1073/pnas.1010166107"
+  },
+  {
+   "id": "doi:10.1371/journal.pbio.0060157"
+  },
+  {
+   "id": "doi:10.1093/gbe/evad028"
+  },
+  {
+   "id": "doi:10.1038/s41598-026-67205-6"
+  },
+  {
+   "id": "doi:10.1126/science.abe7070"
+  },
+  {
+   "id": "doi:10.1073/pnas.1600674113"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "Rearranged in 14 of 447 J-spanning DNA molecules; transcripts in at least seven species",
+  "entity": "extra V-D-J locus",
+  "phenomenon": "Somatic rearrangement producing a fifth TCR-like chain or V-bearing pre-T alpha relative",
+  "secondary": [],
+  "taxon": "sharks"
+ },
+ "references_removed": 1
+}

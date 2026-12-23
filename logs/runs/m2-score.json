@@ -1,0 +1,456 @@
+{
+ "command": [
+  "scripts/m2_score.py score",
+  "scripts/m2_score.py judges",
+  "scripts/m2_score.py final",
+  "scripts/m2_extras.py"
+ ],
+ "exploratory_not_prespecified": {
+  "controls_listed_by_scripted_templates": {
+   "A": 12,
+   "B": 12,
+   "audits_with_source_at_rank_1_to_3": 22,
+   "best_ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    3,
+    6,
+    7
+   ],
+   "either_auditor": 13
+  },
+  "independent_recount_primary": 14,
+  "labels_using_verified_quotes_only": {
+   "control_close": {
+    "drops_to_related": 1,
+    "still_close": 14
+   },
+   "negative_related": {
+    "drops_to_unrelated": 2,
+    "still_related": 8
+   },
+   "real_related": {
+    "drops_to_unrelated": 3,
+    "one_auditor_only": 2,
+    "still_related": 8
+   },
+   "real_unrelated": {
+    "still_unrelated": 2
+   }
+  },
+  "quote_slot_checks": {
+   "not_supported": 290,
+   "total": 1094,
+   "unverified": 43,
+   "verified": 761
+  }
+ },
+ "extras": {
+  "effort": {
+   "audits": 80,
+   "median_citation_calls": 8.0,
+   "median_searches": 27.0,
+   "median_works_listed": 517.5,
+   "median_works_opened": 17.0
+  },
+  "full_coverage": "7 of 7 audits found the source",
+  "full_coverage_ignoring_R4": "28 of 30 audits found the source",
+  "overlap": {
+   "above": "6 of 7",
+   "at_or_below": "8 of 8",
+   "median": 0.458,
+   "unknown": 0
+  },
+  "real_references": {
+   "references": 187,
+   "resolved": 185,
+   "resolved_with_abstract": 183,
+   "unresolved": 2
+  },
+  "recognised_audits": {
+   "control": 11,
+   "negative": 2
+  },
+  "route_status": {
+   "control-A": {
+    "R1:ok": 15,
+    "R2:ok": 15,
+    "R3:ok": 15,
+    "R4:ok": 3,
+    "R4:rate_limited": 12,
+    "R5:ok": 15,
+    "R6:not_applicable": 5,
+    "R6:ok": 10,
+    "R7:ok": 15
+   },
+   "control-B": {
+    "R1:ok": 15,
+    "R2:ok": 15,
+    "R3:ok": 15,
+    "R4:ok": 4,
+    "R4:rate_limited": 11,
+    "R5:ok": 15,
+    "R6:not_applicable": 5,
+    "R6:ok": 10,
+    "R7:ok": 15
+   },
+   "negative-A": {
+    "R1:ok": 10,
+    "R2:ok": 10,
+    "R3:ok": 10,
+    "R4:ok": 4,
+    "R4:rate_limited": 6,
+    "R5:ok": 10,
+    "R6:not_applicable": 4,
+    "R6:ok": 6,
+    "R7:ok": 10
+   },
+   "negative-B": {
+    "R1:ok": 10,
+    "R2:ok": 10,
+    "R3:ok": 10,
+    "R4:ok": 4,
+    "R4:rate_limited": 6,
+    "R5:ok": 10,
+    "R6:not_applicable": 4,
+    "R6:ok": 6,
+    "R7:ok": 9,
+    "R7:partial": 1
+   },
+   "real-A": {
+    "R1:ok": 15,
+    "R2:ok": 15,
+    "R3:ok": 15,
+    "R4:ok": 6,
+    "R4:rate_limited": 9,
+    "R5:ok": 14,
+    "R5:partial": 1,
+    "R6:not_applicable": 3,
+    "R6:ok": 12,
+    "R7:not_applicable": 3,
+    "R7:ok": 12
+   },
+   "real-B": {
+    "R1:ok": 15,
+    "R2:ok": 15,
+    "R3:ok": 15,
+    "R4:ok": 5,
+    "R4:rate_limited": 10,
+    "R5:ok": 14,
+    "R5:partial": 1,
+    "R6:not_applicable": 3,
+    "R6:ok": 12,
+    "R7:not_applicable": 2,
+    "R7:ok": 13
+   }
+  },
+  "shared_reference": {
+   "by_chaining_only": 0,
+   "catches_it_surfaced": 1,
+   "controls_with_one": 6,
+   "recall_with": "6 of 6",
+   "recall_without": "8 of 9"
+  },
+  "unopenable": {
+   "recall_without_them": "14 of 15",
+   "sources": 0,
+   "unchecked": 0
+  }
+ },
+ "freeze_commit": "7ec6ada",
+ "judges": {
+  "agents": 9,
+  "model": "claude-opus-5-6",
+  "note": "session model; the judges are not the pinned audit agent",
+  "run": "wf_5158334b-7db",
+  "subagent_tokens": 616317
+ },
+ "key_extension_A9": {
+  "scores_changed": 0,
+  "versions_added": 2
+ },
+ "recognition": {
+  "audits_with_a_pointer": 13,
+  "controls_recognised": {
+   "older": "4 of 7",
+   "recent": "0 of 8"
+  },
+  "negatives_recognised": 1,
+  "pointer_is_other_work": 7,
+  "pointer_is_source": 6,
+  "primary_recall_not_recognised": "11 of 11",
+  "primary_recall_recognised": "3 of 4",
+  "rule": "an item counts if either auditor's pointer is the source; classified by the coordinator after the freeze"
+ },
+ "scored_tokens_total": 12400962,
+ "summary": {
+  "adjudicated": {
+   "control": 7,
+   "negative": 0,
+   "practice": 0,
+   "real": 2
+  },
+  "agreement": {
+   "control": {
+    "kappa": null,
+    "n": 15,
+    "pabak": 1.0,
+    "raw": 1.0,
+    "table": {
+     "close": {
+      "close": 15,
+      "related": 0,
+      "unrelated": 0
+     },
+     "related": {
+      "close": 0,
+      "related": 0,
+      "unrelated": 0
+     },
+     "unrelated": {
+      "close": 0,
+      "related": 0,
+      "unrelated": 0
+     }
+    }
+   },
+   "negative": {
+    "kappa": null,
+    "n": 10,
+    "pabak": 1.0,
+    "raw": 1.0,
+    "table": {
+     "close": {
+      "close": 0,
+      "related": 0,
+      "unrelated": 0
+     },
+     "related": {
+      "close": 0,
+      "related": 10,
+      "unrelated": 0
+     },
+     "unrelated": {
+      "close": 0,
+      "related": 0,
+      "unrelated": 0
+     }
+    }
+   },
+   "pooled": {
+    "kappa": 0.908,
+    "n": 40,
+    "pabak": 0.925,
+    "raw": 0.95,
+    "table": {
+     "close": {
+      "close": 15,
+      "related": 1,
+      "unrelated": 0
+     },
+     "related": {
+      "close": 0,
+      "related": 21,
+      "unrelated": 0
+     },
+     "unrelated": {
+      "close": 0,
+      "related": 1,
+      "unrelated": 2
+     }
+    }
+   },
+   "real": {
+    "kappa": 0.605,
+    "n": 15,
+    "pabak": 0.8,
+    "raw": 0.867,
+    "table": {
+     "close": {
+      "close": 0,
+      "related": 1,
+      "unrelated": 0
+     },
+     "related": {
+      "close": 0,
+      "related": 11,
+      "unrelated": 0
+     },
+     "unrelated": {
+      "close": 0,
+      "related": 1,
+      "unrelated": 2
+     }
+    }
+   }
+  },
+  "close_by_taxon": {
+   "control": {
+    "same": 15
+   },
+   "negative": {},
+   "real": {}
+  },
+  "control_labels": {
+   "close": 15
+  },
+  "controls": {
+   "A": {
+    "hi": 0.988,
+    "k": 14,
+    "lo": 0.702,
+    "n": 15
+   },
+   "B": {
+    "hi": 0.988,
+    "k": 14,
+    "lo": 0.702,
+    "n": 15
+   },
+   "any_valid": {
+    "hi": 0.988,
+    "k": 14,
+    "lo": 0.702,
+    "n": 15
+   },
+   "either": {
+    "hi": 0.988,
+    "k": 14,
+    "lo": 0.702,
+    "n": 15
+   },
+   "hits_only": {
+    "hi": 0.988,
+    "k": 14,
+    "lo": 0.702,
+    "n": 15
+   },
+   "lenient": {
+    "hi": 0.988,
+    "k": 14,
+    "lo": 0.702,
+    "n": 15
+   },
+   "primary": {
+    "hi": 0.988,
+    "k": 14,
+    "lo": 0.702,
+    "n": 15
+   },
+   "secondary": {
+    "hi": 0.988,
+    "k": 14,
+    "lo": 0.702,
+    "n": 15
+   }
+  },
+  "go_rule": {
+   "close_on_negative_at_most_1": true,
+   "recall_at_least_11": true
+  },
+  "judge_answers": {
+   "match:neither": 4,
+   "match:same_finding": 3,
+   "match:version": 2
+  },
+  "key_extensions_needed": 2,
+  "lineage": {
+   "False": {
+    "hi": 0.982,
+    "k": 9,
+    "lo": 0.596,
+    "n": 10
+   },
+   "True": {
+    "hi": 1.0,
+    "k": 5,
+    "lo": 0.566,
+    "n": 5
+   }
+  },
+  "negatives": {
+   "close": 0,
+   "close_of_all": 0,
+   "exempt": 0,
+   "labels": {
+    "related": 10
+   },
+   "non_exempt": 10,
+   "wilson": [
+    0.0,
+    0.2775328030260577
+   ]
+  },
+  "primary_older": {
+   "hi": 0.974,
+   "k": 6,
+   "lo": 0.487,
+   "n": 7
+  },
+  "primary_recent": {
+   "hi": 1.0,
+   "k": 8,
+   "lo": 0.676,
+   "n": 8
+  },
+  "real_labels": {
+   "related": 13,
+   "unrelated": 2
+  },
+  "recognised": {
+   "control": 7,
+   "negative": 2,
+   "practice": 0,
+   "real": 0
+  },
+  "route_status": {
+   "R1:ok": 80,
+   "R2:ok": 80,
+   "R3:ok": 80,
+   "R4:ok": 26,
+   "R4:rate_limited": 54,
+   "R5:ok": 78,
+   "R5:partial": 2,
+   "R6:not_applicable": 24,
+   "R6:ok": 56,
+   "R7:not_applicable": 5,
+   "R7:ok": 74,
+   "R7:partial": 1
+  },
+  "routes_with_source": {
+   "R1": 15,
+   "R2": 10,
+   "R3": 12,
+   "R4": 2,
+   "R7": 9
+  },
+  "site_sentence": "In a blinded pilot, our search found the published source for 14 of 15 restated findings (95% interval 0.70–0.99; recent 8/8, older 6/7) and labelled 0 of 10 near-miss restatements as close. The restated findings are computational results stated in the abstracts of works indexed by Europe PMC; the figure does not cover work outside the sources searched, results stated only in full text, or highly cited older work.",
+  "stages": {
+   "cited_with_quotes": 15,
+   "final_close": 14,
+   "in_hits": 15,
+   "opened": 15,
+   "rated_close_by_auditor": 15
+  },
+  "unlisted_only": 0
+ }
+}

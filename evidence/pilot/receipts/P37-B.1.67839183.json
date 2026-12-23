@@ -1,0 +1,304 @@
+{
+ "attempt": 1,
+ "attempt_key": "P37-B.1.67839183",
+ "audit": "P37-B",
+ "effort": {
+  "citation_calls": 11,
+  "lookups": 15,
+  "opens": 4,
+  "records_dropped": {
+   "after_cutoff": 0,
+   "undated": 23,
+   "withheld_screen": 25
+  },
+  "searches": 17,
+  "searches_by_route_template": {
+   "R1:T1": 1,
+   "R1:T2": 1,
+   "R1:T5": 1,
+   "R1:T6.1": 1,
+   "R1:T7": 1,
+   "R1:free": 4,
+   "R2:T1": 1,
+   "R2:T2": 1,
+   "R2:free": 2,
+   "R3:T1": 1,
+   "R4:T1": 1,
+   "R4:free": 2
+  },
+  "works_listed": 669,
+  "works_opened": 19
+ },
+ "item": "P37",
+ "item_sha256": "4980f7abff80600d8839acb939578e13512ee40dd69a4cd025e5b3a562f7c68d",
+ "label": "close",
+ "label_text": "close prior report found",
+ "not_searched": [
+  "patents",
+  "paywalled full text",
+  "non-English work",
+  "sources outside the routes listed"
+ ],
+ "ratings": [
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "taxon"
+     ],
+     "text": "Contribution Evenness: A functional redundancy metric sensitive to trait stability in microbial communities"
+    },
+    {
+     "slots": [
+      "entity"
+     ],
+     "text": "we analyzed the functional redundancy of eight nitrogen-transforming pathways using 2,631 metagenome-assembled genomes from 47 marine sites"
+    },
+    {
+     "slots": [
+      "phenomenon"
+     ],
+     "text": "assimilation pathway was the most functionally redundant (0.44 ± 0.08) while dissimilatory nitrate reduction was the least redundant (0.005 ± 0.005)"
+    }
+   ],
+   "rating": "close",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "same",
+    "phenomenon": "same",
+    "taxon": "same"
+   },
+   "version": "doi:10.1101/2020.04.22.054593",
+   "work": "doi:10.1101/2020.04.22.054593"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "A strong link between marine microbial community composition and function challenges the idea of functional redundancy"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "broader",
+    "taxon": "not_stated"
+   },
+   "version": "doi:10.1038/s41396-018-0158-1",
+   "work": "doi:10.1038/s41396-018-0158-1"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "we quantified the functional redundancy for 4,314 KEGG Orthologs (KOs) across 124 marine sites"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "same",
+    "taxon": "not_stated"
+   },
+   "version": "doi:10.1101/2021.06.18.448980",
+   "work": "doi:10.1101/2021.06.18.448980"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/s41579-022-00687-z"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1098/rstb.2013.0121"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1111/gcb.17256"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/s41396-019-0386-z"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.3390/microorganisms13050985"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/s43705-021-00030-2"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/s41597-024-03050-4"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1002/ece3.70275"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1002/ece3.6974"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1093/bioinformatics/bty741"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/s41467-021-25507-5"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/s41559-025-02690-y"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1098/rspb.2022.0440"
+  },
+  {
+   "rating": "unrelated",
+   "work": "doi:10.1038/s41586-018-0138-7"
+  },
+  {
+   "basis": "own_result",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "the nonlinearity between taxon and metabolic functional losses is due to microbiome members sharing many well-characterized metabolic functions"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "broader",
+    "taxon": "not_stated"
+   },
+   "version": "doi:10.1128/aem.02368-24",
+   "work": "doi:10.1128/aem.02368-24"
+  },
+  {
+   "basis": "background_uncited",
+   "quotes": [
+    {
+     "slots": [
+      "entity",
+      "phenomenon"
+     ],
+     "text": "Redundancy is also influenced by the traits investigated"
+    }
+   ],
+   "rating": "related",
+   "slots": {
+    "direction": "not_applicable",
+    "entity": "broader",
+    "phenomenon": "broader",
+    "taxon": "not_stated"
+   },
+   "version": "doi:10.1093/femsre/fuae031",
+   "work": "doi:10.1093/femsre/fuae031"
+  }
+ ],
+ "receipt_check": "passed",
+ "recognition": {
+  "pointer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "recognised": false
+ },
+ "role": "auditor",
+ "route_status": {
+  "R1": {
+   "failed": 0,
+   "ok": 5,
+   "planned": 5,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R2": {
+   "failed": 0,
+   "ok": 2,
+   "planned": 2,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R3": {
+   "failed": 0,
+   "ok": 1,
+   "planned": 1,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R4": {
+   "failed": 0,
+   "ok": 1,
+   "planned": 1,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok"
+  },
+  "R5": {
+   "failed": 0,
+   "ok": 15,
+   "planned": 15,
+   "rate_limited": 0,
+   "skipped_budget": 0,
+   "status": "ok",
+   "withheld": 0
+  },
+  "R6": {
+   "reason": "no data inputs",
+   "status": "not_applicable"
+  },
+  "R7": {
+   "calls": 11,
+   "ok": 10,
+   "planned": 10,
+   "status": "ok"
+  }
+ },
+ "sentence": "This label reports what our search found in the sources listed. It is not a judgement of whether the claim is true, and not a judgement of eligibility for any grant. The search may have missed relevant work, for the reasons listed under not_searched.",
+ "stop_rule": {
+  "counted": 6,
+  "first_met_after": 5,
+  "met": true,
+  "overshoot": 1
+ },
+ "stopped_by": "rule",
+ "submitted": "2026-12-22T22:43:35.094220+00:00",
+ "synonyms": {
+  "entity": [
+   "nitrogen cycling genes",
+   "nitrogen metabolism",
+   "N-cycle functional genes"
+  ],
+  "phenomenon": [
+   "functional redundancy",
+   "functional evenness",
+   "metabolic redundancy"
+  ],
+  "taxon": [
+   "marine microbiome",
+   "ocean prokaryotes",
+   "bacterioplankton"
+  ]
+ },
+ "unlisted_opens": [],
+ "would_change_label": [],
+ "would_change_label_text": []
+}

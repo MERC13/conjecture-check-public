@@ -1,0 +1,87 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "When two near-homozygous long-read human assemblies are pooled, one diploid genome may hold at least 50% fewer intact LINE-1 copies than earlier counts, namely 290 copies at 190 loci.",
+ "slots": {
+  "taxon": "Homo sapiens",
+  "entity": "intact LINE-1 retrotransposons",
+  "phenomenon": "how many intact LINE-1 copies one diploid human genome holds",
+  "direction_or_number": "at least 50% fewer intact LINE-1 copies than earlier estimates",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Homo sapiens"
+ ],
+ "methods": [
+  "Finding intact LINE-1 copies in long-read assemblies",
+  "Comparing intact LINE-1 alleles across both assemblies",
+  "Estimating the age of each intact LINE-1"
+ ],
+ "key_numbers": [
+  "At least 50% fewer intact LINE-1s than earlier estimates: two pooled assemblies gave one diploid genome 290 intact copies at 190 loci.",
+  "Taken one at a time, the two near-homozygous assemblies contained 150 and 140 intact LINE-1s; many intact copies were over 6 million years old."
+ ],
+ "data_inputs": [
+  "PRJNA1571821",
+  "PRJNA1579911",
+  "PRJNA1570061",
+  "PRJNA1569760",
+  "PRJNA1569912",
+  "PRJNA1580451"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1101/gr.180893.114",
+   "title": "Single haplotype assembly of the human genome from a hydatidiform mole."
+  },
+  {
+   "id": "doi:10.1126/science.abj6987",
+   "title": "The complete sequence of a human genome."
+  },
+  {
+   "id": "doi:10.1038/s41587-019-0217-9",
+   "title": "Accurate circular consensus long-read sequencing improves variant detection and assembly of a human genome."
+  },
+  {
+   "id": "doi:10.1038/s41586-023-05896-x",
+   "title": "A draft human pangenome reference."
+  },
+  {
+   "id": "doi:10.1038/s41592-020-01056-5",
+   "title": "Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm."
+  },
+  {
+   "id": "doi:10.1016/0092-8674(93)90078-5",
+   "title": "Reverse transcription of R2Bm RNA is primed by a nick at the chromosomal target site: a mechanism for non-LTR retrotransposition."
+  },
+  {
+   "id": "doi:10.1093/emboj/17.2.590",
+   "title": "An actively retrotransposing, novel subfamily of mouse L1 elements."
+  },
+  {
+   "id": "doi:10.1186/1759-8753-4-3",
+   "title": "Revisiting the evolution of mouse LINE-1 in the genomic era."
+  },
+  {
+   "id": "doi:10.1186/s13100-020-00230-y",
+   "title": "The Dfam community resource of transposable element families, sequence models, and genome annotations."
+  },
+  {
+   "id": "doi:10.1038/nature21683",
+   "title": "KRAB zinc-finger proteins contribute to the evolution of gene regulatory networks."
+  },
+  {
+   "id": "doi:10.1038/nature10531",
+   "title": "Somatic retrotransposition alters the genetic landscape of the human brain."
+  },
+  {
+   "id": "doi:10.1186/s12859-022-04907-4",
+   "title": "Pattern matching for high precision detection of LINE-1s in human genomes."
+  },
+  {
+   "id": "doi:10.1093/nar/gkz1173",
+   "title": "Identification and characterization of occult human-specific LINE-1 insertions using long-read sequencing technology."
+  }
+ ],
+ "nonce": "c1f1e36557ab7d7edfa0fabb3011c415",
+ "references_removed": 1
+}}

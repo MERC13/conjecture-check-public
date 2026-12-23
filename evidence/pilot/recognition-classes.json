@@ -1,0 +1,15 @@
+{
+ "P05-A": "source",
+ "P13-A": "source",
+ "P13-B": "source",
+ "P15-A": "source",
+ "P15-B": "other_source",
+ "P21-A": "other_source",
+ "P23-A": "other_source",
+ "P23-B": "source",
+ "P29-B": "other_source",
+ "P31-A": "source",
+ "P38-A": "other_source",
+ "P39-A": "other_source",
+ "P39-B": "other_source"
+}

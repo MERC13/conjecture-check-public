@@ -1,0 +1,66 @@
+{
+ "claim": "α- and β-tubulins of a marine Opitutales bacterium, the β-tubulin being 91% identical to an animal homolog, may fold and pair into dimers without needing the CCT chaperonin.",
+ "data_inputs": [
+  "PRJNA1307277",
+  "PRJNA438384",
+  "PRJNA858609",
+  "PRJNA870680"
+ ],
+ "key_numbers": [
+  "The predicted β-tubulin matches its nearest animal relatives at 91% identity, and the α-tubulin matches a divergent Hydractinia homolog at 77%.",
+  "Draft-genome searches turned up no CCT or cofactor genes while recovering 76 of 86 single-copy completeness markers (88%), so the assembly is incomplete."
+ ],
+ "lineage": null,
+ "methods": [
+  "Screening metagenome tubulins for GTP-site substitutions",
+  "Counting read pairs spanning the tubulin locus",
+  "16S rRNA search among contigs binned with locus"
+ ],
+ "nonce": "8c27573d34328095ea8045f08b346b46",
+ "organisms": [
+  "Opitutales bacterium",
+  "epixenosomes"
+ ],
+ "references": [
+  {
+   "id": "doi:10.7554/elife.08811"
+  },
+  {
+   "id": "doi:10.1186/1745-6150-7-10"
+  },
+  {
+   "id": "doi:10.1073/pnas.030438197"
+  },
+  {
+   "id": "doi:10.1038/s41467-019-08463-z"
+  },
+  {
+   "id": "doi:10.1073/pnas.012516899"
+  },
+  {
+   "id": "doi:10.1126/sciadv.aeh1082"
+  },
+  {
+   "id": "doi:10.7554/elife.10113"
+  },
+  {
+   "id": "doi:10.1073/pnas.1705062114"
+  },
+  {
+   "id": "doi:10.1074/jbc.273.1.167"
+  },
+  {
+   "id": "doi:10.1038/s41467-025-68142-0"
+  },
+  {
+   "id": "doi:10.1073/pnas.0502859102"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "predicted β-tubulin 91% identical to its nearest animal homolog",
+  "entity": "eukaryote-like α- and β-tubulins",
+  "phenomenon": "Tubulins fold and form dimers with no help from CCT",
+  "secondary": [],
+  "taxon": "marine Opitutales bacterium"
+ }
+}

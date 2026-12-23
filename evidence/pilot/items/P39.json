@@ -1,0 +1,77 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Excluding touches with close neighbours, whisking phase may lift unseen-trial prediction of touch spike counts in mouse excitatory layer 4 neurons by 1.5 percentage points, 0.8 after movement terms.",
+ "slots": {
+  "taxon": "Mus musculus",
+  "entity": "excitatory layer 4 neurons",
+  "phenomenon": "whisking phase slightly improves predicting touch spike counts on unseen trials",
+  "direction_or_number": "1.5 percentage points higher spike-count prediction than timing and task predictors alone",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Mus musculus"
+ ],
+ "methods": [
+  "Recounting touch spikes in 10-50 ms windows",
+  "Comparing unseen-trial prediction with and without phase"
+ ],
+ "key_numbers": [
+  "Whisking phase lifted unseen-trial prediction 1.5 percentage points over timing and task variables, 0.8 with movement terms, varying with analysis settings and subject labels.",
+  "Of 20,000 touches across 41 loose-seal recordings, 13,000 lacked another onset within 50 ms either side; 12,000 of these entered prediction models."
+ ],
+ "data_inputs": [
+  "PRJNA1574531",
+  "PRJNA1566639",
+  "PRJNA1566381",
+  "PRJDB42866",
+  "PRJNA1581004",
+  "PRJNA1566415"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1523/jneurosci.1410-20.2021",
+   "title": "Interactions of Whisking and Touch Signals in the Rat Brainstem."
+  },
+  {
+   "id": "doi:10.1371/journal.pbio.1002253",
+   "title": "Vibrissa Self-Motion and Touch Are Reliably Encoded along the Same Somatosensory Pathway from Brainstem through Thalamus."
+  },
+  {
+   "id": "doi:10.1523/jneurosci.3506-05.2006",
+   "title": "Balanced excitation and inhibition determine spike timing during frequency adaptation."
+  },
+  {
+   "id": "doi:10.1016/j.neuron.2011.02.022",
+   "title": "Synaptic mechanisms underlying sparse coding of active touch."
+  },
+  {
+   "id": "doi:10.1038/nn.3838",
+   "title": "Big data from small data: data-sharing in the 'long tail' of neuroscience."
+  },
+  {
+   "id": "doi:10.1152/jn.00697.2004",
+   "title": "A point process framework for relating neural spiking activity to spiking history, neural ensemble, and extrinsic covariate effects."
+  },
+  {
+   "id": "doi:10.1162/neco_a_01138",
+   "title": "Omitted Variable Bias in GLMs of Neural Spiking Activity."
+  },
+  {
+   "id": "doi:10.1371/journal.pcbi.1008927",
+   "title": "Embedding optimization reveals long-lasting history dependence in neural spiking activity."
+  },
+  {
+   "id": "doi:10.1038/s41593-019-0502-4",
+   "title": "Single-trial neural dynamics are dominated by richly varied movements."
+  },
+  {
+   "id": "doi:10.1088/1741-2552/adc2d4",
+   "title": "Biomimetic stimulation patterns drive natural artificial touch percepts using intracortical microstimulation in humans."
+  },
+  {
+   "id": "doi:10.1523/eneuro.0486-24.2025",
+   "title": "Open Data In Neurophysiology: Advancements, Solutions & Challenges."
+  }
+ ],
+ "nonce": "79b77672b4d5f3b8b6a347784eadf22a"
+}}

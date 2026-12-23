@@ -1,0 +1,77 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "In teleost fishes, cold exposure may shift expression in the same direction for only 32 of 6,400 mapped one-to-one ortholog pairs between Nile tilapia midbrain and zebrafish larvae at 24 hours, with six pairs shifting oppositely.",
+ "slots": {
+  "taxon": "teleost fishes",
+  "entity": "one-to-one orthologous gene pairs shared by Nile tilapia and zebrafish",
+  "phenomenon": "same-direction differential expression after 24 hours of low-temperature exposure",
+  "direction_or_number": "32 of 6,383 pairs concordant, 6 discordant",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Oreochromis niloticus",
+  "Danio rerio",
+  "Cyprinus carpio",
+  "teleost fishes"
+ ],
+ "methods": [
+  "Differential expression reanalysis of replicated public RNA-seq",
+  "Ensembl one-to-one orthology cross-species comparison"
+ ],
+ "key_numbers": [
+  "32 of 6,400 mapped one-to-one ortholog pairs shifted expression in the same direction in both tilapia and zebrafish at the 24-hour point; six shifted oppositely.",
+  "In common carp brain and heart, 11 of those 32 pairs had same-direction support, three responded oppositely, and eighteen lacked strong support."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1038/s41597-024-04025-1",
+   "title": "The mRNA and protein datasets after cold stress of red tilapia."
+  },
+  {
+   "id": "doi:10.1016/j.gene.2015.01.038",
+   "title": "Analysis of differential gene expression under low-temperature stress in Nile tilapia (Oreochromis niloticus) using digital gene expression."
+  },
+  {
+   "id": "doi:10.3390/ijms252413372",
+   "title": "Integrated Analysis of Transcriptome and Metabolome in the Brain After Cold Stress of Red Tilapia During Overwintering."
+  },
+  {
+   "id": "doi:10.1007/s44154-025-00277-y",
+   "title": "Integrative epigenomic and transcriptomic profiling reveals organ-specific and coordinated cold stress responses in the brain and gill of Nile tilapia."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0037209",
+   "title": "Transcriptomic characterization of temperature stress responses in larval zebrafish."
+  },
+  {
+   "id": "doi:10.1186/1471-2164-14-612",
+   "title": "Transcriptomic characterization of cold acclimation in larval zebrafish."
+  },
+  {
+   "id": "doi:10.1186/s12864-016-3239-4",
+   "title": "MicroRNAs regulate gene plasticity during cold shock in zebrafish larvae."
+  },
+  {
+   "id": "doi:10.1186/s12864-015-1560-y",
+   "title": "Transcriptional events co-regulated by hypoxia and cold stresses in Zebrafish larvae."
+  },
+  {
+   "id": "doi:10.1093/nar/gkv780",
+   "title": "Global identification of the genetic networks and cis-regulatory elements of the cold response in zebrafish."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0130526",
+   "title": "Transcriptome Analysis to Identify Cold-Responsive Genes in Amur Carp (Cyprinus carpio haematopterus)."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0239730",
+   "title": "Global gene expression profile under low-temperature conditions in the brain of the grass carp (Ctenopharyngodon idellus)."
+  },
+  {
+   "id": "doi:10.1186/s12864-020-06946-8",
+   "title": "Transcriptomic profiling revealed key signaling pathways for cold tolerance and acclimation of two carp species."
+  }
+ ],
+ "nonce": "4d8237b4d1bfd34b4b8c498b93356989"
+}}

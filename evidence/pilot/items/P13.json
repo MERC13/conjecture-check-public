@@ -1,0 +1,76 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "In 220 bacterial and archaeal genomes recovered from cow rumen metagenomic reads, more than 90% of over 13,000 predicted carbohydrate-metabolism proteins might lack any close sequence match in public protein databases.",
+ "slots": {
+  "taxon": "rumen bacteria and archaea",
+  "entity": "proteins predicted to act in carbohydrate metabolism, encoded by 220 rumen metagenome-assembled genomes",
+  "phenomenon": "predicted proteins have no close match among sequences in public protein databases",
+  "direction_or_number": "over 90% of over 13,000 predicted carbohydrate-metabolism proteins from 220 genomes lacking a close public-database match",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Bacteria",
+  "Archaea"
+ ],
+ "methods": [
+  "Assembling genomes directly from rumen metagenomic reads",
+  "Matching predicted proteins against public protein databases"
+ ],
+ "key_numbers": [
+  "More than 90% of over 13,000 proteins predicted for carbohydrate metabolism across the 220 assembled genomes had no close match in public protein databases.",
+  "Metagenomic read classification improved 2-3-fold with the 220 genomes included, in the 770 gigabases used for assembly and in other public rumen datasets."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1016/s0168-6445(03)00072-x",
+   "title": "Opportunities to improve fiber degradation in the rumen: microbiology, ecology, and genomics."
+  },
+  {
+   "id": "doi:10.1038/srep14567",
+   "title": "Rumen microbial community composition varies with diet and host, but a core microbiome is found across a wide geographical range."
+  },
+  {
+   "id": "doi:10.1038/nrmicro1817",
+   "title": "Polysaccharide utilization by gut bacteria: potential for new insights from genomic analysis."
+  },
+  {
+   "id": "doi:10.1128/jb.00860-16",
+   "title": "Polysaccharide Utilization Loci: Fueling Microbial Communities."
+  },
+  {
+   "id": "doi:10.1038/nrmicro3050",
+   "title": "The abundance and variety of carbohydrate-active enzymes in the human gut microbiota."
+  },
+  {
+   "id": "doi:10.1038/nbt.3893",
+   "title": "Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea."
+  },
+  {
+   "id": "doi:10.1093/nar/gky418",
+   "title": "dbCAN2: a meta server for automated carbohydrate-active enzyme annotation."
+  },
+  {
+   "id": "doi:10.1093/nar/gkab1045",
+   "title": "The carbohydrate-active enzyme database: functions and literature."
+  },
+  {
+   "id": "doi:10.1093/bioinformatics/btz848",
+   "title": "GTDB-Tk: a toolkit to classify genomes with the Genome Taxonomy Database."
+  },
+  {
+   "id": "doi:10.1038/s41564-017-0012-7",
+   "title": "Recovery of nearly 8,000 metagenome-assembled genomes substantially expands the tree of life."
+  },
+  {
+   "id": "doi:10.1038/nature06269",
+   "title": "Metagenomic and functional analysis of hindgut microbiota of a wood-feeding higher termite."
+  },
+  {
+   "id": "doi:10.1073/pnas.0806191105",
+   "title": "Gene-centric metagenomics of the fiber-adherent bovine rumen microbiome reveals forage specific glycoside hydrolases."
+  }
+ ],
+ "nonce": "131a5b4ce1482f2a29b975be9e0e1f43",
+ "references_removed": 3
+}}

@@ -1,0 +1,74 @@
+{
+ "claim": "Some somatic cells of naidid worms, possibly neurons and ciliated sensory cells, may precisely cut out the DNA lying between paired direct repeats, creating deletions that recur at specific sites.",
+ "data_inputs": [
+  "PRJEB42310",
+  "PRJEB55913",
+  "PRJNA1440630",
+  "GSE230505",
+  "SRP250768",
+  "SRP685607"
+ ],
+ "key_numbers": [
+  "Within single Pristina loci, 14 of 16 testable loci showed segment loss more often in nerve-cell than other-cell transcripts (z = 10).",
+  "Olavius geniculatus showed 1,500 deletion sites, each seen in more than one of the sequenced worms."
+ ],
+ "lineage": null,
+ "methods": [
+  "Search of worm contigs for exact direct repeats",
+  "k-mer counting across deletion junctions"
+ ],
+ "nonce": "c97b61d8c9c9cbd56a9a663428ce7e35",
+ "organisms": [
+  "Olavius algarvensis",
+  "Pristina leidyi",
+  "Tubifex tubifex",
+  "Olavius geniculatus",
+  "Olavius ilvae",
+  "Olavius sp. 4",
+  "Inanidrilus",
+  "Inanidrilus leukodermatus"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1186/1471-2164-15-186"
+  },
+  {
+   "id": "doi:10.1101/gad.245811.114"
+  },
+  {
+   "id": "doi:10.1126/sciadv.adv7530"
+  },
+  {
+   "id": "doi:10.1016/j.neuron.2016.02.004"
+  },
+  {
+   "id": "doi:10.1126/science.1213307"
+  },
+  {
+   "id": "doi:10.64898/2026.12.03.771182"
+  },
+  {
+   "id": "doi:10.1186/s13059-021-02411-1"
+  },
+  {
+   "id": "doi:10.1038/s41467-024-47401-6"
+  },
+  {
+   "id": "doi:10.1371/journal.pbio.3001309"
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0156034"
+  },
+  {
+   "id": "doi:10.1016/0092-8674(89)90584-9"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "segment loss more frequent in nerve-cell transcripts at 14 of 16 loci",
+  "entity": "DNA between direct repeats",
+  "phenomenon": "precise removal of short repeat-bounded DNA segments in somatic cells",
+  "secondary": [],
+  "taxon": "naidid worms"
+ },
+ "references_removed": 1
+}

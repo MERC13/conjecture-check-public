@@ -1,0 +1,113 @@
+{
+ "claim": "A marine ciliate may have made an aerobic bacterium into an organelle, sending it proteins bearing a shared N-terminal tag that replace enzymes the bacterium lost.",
+ "data_inputs": [
+  "PRJDB19282",
+  "PRJEB14154",
+  "PRJEB33354",
+  "PRJEB76940",
+  "PRJEB9691",
+  "PRJEB9740"
+ ],
+ "key_numbers": [
+  "Tagged ciliate copies exist for 7 of 8 synthetases the bacterium lacks versus none of 12 retained; only 5 of those 12 were checkable.",
+  "Limiting the comparison to the five retained synthetases whose ciliate N terminus was recovered, the difference held at P = 0.005."
+ ],
+ "lineage": [
+  {
+   "name": "cellular organisms",
+   "rank": "cellular root",
+   "taxid": 131567
+  },
+  {
+   "name": "Eukaryota",
+   "rank": "domain",
+   "taxid": 2759
+  },
+  {
+   "name": "Sar",
+   "rank": "clade",
+   "taxid": 2698737
+  },
+  {
+   "name": "Alveolata",
+   "rank": "clade",
+   "taxid": 33630
+  },
+  {
+   "name": "Ciliophora",
+   "rank": "phylum",
+   "taxid": 5878
+  },
+  {
+   "name": "Intramacronucleata",
+   "rank": "subphylum",
+   "taxid": 431838
+  },
+  {
+   "name": "Phyllopharyngea",
+   "rank": "class",
+   "taxid": 37471
+  }
+ ],
+ "methods": [
+  "Circular genome assembly searched for synthetase, ligase genes",
+  "Raw-read scan for missing and retained genes"
+ ],
+ "nonce": "6a63186d2c9a06e1a57b47ea384a7ffd",
+ "organisms": [
+  "unnamed, wall-less bacterium",
+  "Pithites-like ciliate"
+ ],
+ "references": [
+  {
+   "id": "doi:10.1038/s41586-021-03297-6"
+  },
+  {
+   "id": "doi:10.1016/j.cub.2017.08.010"
+  },
+  {
+   "id": "doi:10.1126/science.adk1075"
+  },
+  {
+   "id": "doi:10.1101/2021.08.23.457307"
+  },
+  {
+   "id": "doi:10.64898/2026.10.18.759926"
+  },
+  {
+   "id": "doi:10.1038/s41467-024-54047-x"
+  },
+  {
+   "id": "doi:10.1128/mbio.01950-18"
+  },
+  {
+   "id": "doi:10.3389/fmicb.2021.674758"
+  },
+  {
+   "id": "doi:10.1371/journal.pbio.3002577"
+  },
+  {
+   "id": "doi:10.1371/journal.pgen.1011512"
+  },
+  {
+   "id": "doi:10.1093/gbe/evv172"
+  },
+  {
+   "id": "doi:10.1002/jez.b.21354"
+  },
+  {
+   "id": "doi:10.1093/nar/29.20.4125"
+  },
+  {
+   "id": "doi:10.1038/s41467-023-40354-2"
+  }
+ ],
+ "slots": {
+  "direction_or_number": "7 of 8 missing synthetases tagged; none of 12 retained, though only 5 checkable",
+  "entity": "shared N-terminal sequence (the tag)",
+  "phenomenon": "Tag-directed host enzyme import converts the bacterium into an organelle",
+  "secondary": [],
+  "taxon": "Phyllopharyngea"
+ },
+ "references_removed": 1
+}

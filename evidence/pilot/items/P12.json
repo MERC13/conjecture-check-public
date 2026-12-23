@@ -1,0 +1,76 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Of 250 species-level representative genomes rebuilt from 460 high-temperature Daqu metagenomes, roughly 82 % might already be present in existing food microbiome genome databases worldwide, leaving about 18 % unmatched.",
+ "slots": {
+  "taxon": "high-temperature Daqu microbiome",
+  "entity": "species-level representative metagenome-assembled genomes",
+  "phenomenon": "Daqu species genomes lacking any counterpart in worldwide food microbiome databases",
+  "direction_or_number": "82 % of 252 representative species present in existing global food microbiome databases",
+  "secondary": []
+ },
+ "lineage": null,
+ "organisms": [
+  "Bacillota",
+  "Actinomycetota"
+ ],
+ "methods": [
+  "Recovering draft genomes from Daqu metagenomes by binning",
+  "Grouping genomes into species, then checking food databases",
+  "Predicting biosynthetic gene clusters, counting novel ones"
+ ],
+ "key_numbers": [
+  "About 82 % of 250 species-level representative genomes, dereplicated from 4,300 draft genomes, matched existing food microbiome databases; about 18 % did not.",
+  "The 460 metagenomes yielded 4,300 draft genomes and 17,000 biosynthetic gene clusters, 63 % of clusters novel."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1038/s41467-018-07641-9",
+   "title": "High throughput ANI analysis of 90K prokaryotic genomes reveals clear species boundaries."
+  },
+  {
+   "id": "doi:10.1038/s41564-017-0012-7",
+   "title": "Recovery of nearly 8,000 metagenome-assembled genomes substantially expands the tree of life."
+  },
+  {
+   "id": "doi:10.1093/nar/gkad1086",
+   "title": "ABC-HuMi: the Atlas of Biosynthetic Gene Clusters in the Human Microbiome."
+  },
+  {
+   "id": "doi:10.1007/s00253-022-11917-y",
+   "title": "A rapid and efficient strategy to identify and recover biosynthetic gene clusters from soil metagenomes."
+  },
+  {
+   "id": "doi:10.1016/j.cell.2024.07.039",
+   "title": "Unexplored microbial diversity from 2,500 food metagenomes and links with the human microbiome."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-71929-4",
+   "title": "A microbiome catalog of Chinese traditional artisanal cheeses provides insights into functional and microbial diversity."
+  },
+  {
+   "id": "doi:10.1016/j.cell.2019.01.001",
+   "title": "Extensive Unexplored Human Microbiome Diversity Revealed by Over 150,000 Genomes from Metagenomes Spanning Age, Geography, and Lifestyle."
+  },
+  {
+   "id": "doi:10.1038/s41522-025-00805-8",
+   "title": "Prokaryotic evolution shapes specialized communities in long term engineered pit mud ecosystem."
+  },
+  {
+   "id": "doi:10.1016/j.syapm.2025.126667",
+   "title": "Metagenome-assembled genomes reveal Pseudogracilibacillus amylolyticus sp. nov., a functional uncultured microorganism in high-temperature Daqu."
+  },
+  {
+   "id": "doi:10.1016/j.ijfoodmicro.2025.111498",
+   "title": "Revealing the key core microbiota of high-temperature daqu and the contact-dependent characteristics of growth promotion."
+  },
+  {
+   "id": "doi:10.1128/aem.01550-17",
+   "title": "Bio-Heat Is a Key Environmental Driver Shaping the Microbial Community of Medium-Temperature Daqu."
+  },
+  {
+   "id": "doi:10.1016/j.lwt.2019.04.098",
+   "title": "Alteration of microbial community for improving flavor character of Daqu by inoculation with Bacillus velezensis and Bacillus subtilis"
+  }
+ ],
+ "nonce": "9a1e847d093e888b3af0ed2877370a4f"
+}}

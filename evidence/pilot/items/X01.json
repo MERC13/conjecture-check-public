@@ -1,0 +1,236 @@
+{"synthetic": true, "kind_note": "test statement written for the pilot; not a finding", "item": {
+ "claim": "Among annotated satellite DNA elements in human cell lines, 410 may carry nominally different H3K9me3 enrichment in cancer versus normal lines, with the mark generally lower in cancer, including a 120-kb GSATII cluster on chromosome 12.",
+ "slots": {
+  "taxon": "Homo sapiens",
+  "entity": "annotated satellite DNA elements",
+  "phenomenon": "altered H3K9me3 level in cancer versus normal cell lines",
+  "direction_or_number": "407 elements, lower in cancer cell lines",
+  "secondary": []
+ },
+ "lineage": [
+  {
+   "taxid": 131567,
+   "name": "cellular organisms",
+   "rank": "cellular root"
+  },
+  {
+   "taxid": 2759,
+   "name": "Eukaryota",
+   "rank": "domain"
+  },
+  {
+   "taxid": 33154,
+   "name": "Opisthokonta",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33208,
+   "name": "Metazoa",
+   "rank": "kingdom"
+  },
+  {
+   "taxid": 6072,
+   "name": "Eumetazoa",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33213,
+   "name": "Bilateria",
+   "rank": "clade"
+  },
+  {
+   "taxid": 33511,
+   "name": "Deuterostomia",
+   "rank": "clade"
+  },
+  {
+   "taxid": 7711,
+   "name": "Chordata",
+   "rank": "phylum"
+  },
+  {
+   "taxid": 89593,
+   "name": "Craniata",
+   "rank": "subphylum"
+  },
+  {
+   "taxid": 7742,
+   "name": "Vertebrata",
+   "rank": "clade"
+  },
+  {
+   "taxid": 7776,
+   "name": "Gnathostomata",
+   "rank": "clade"
+  },
+  {
+   "taxid": 117570,
+   "name": "Teleostomi",
+   "rank": "clade"
+  },
+  {
+   "taxid": 117571,
+   "name": "Euteleostomi",
+   "rank": "clade"
+  },
+  {
+   "taxid": 8287,
+   "name": "Sarcopterygii",
+   "rank": "superclass"
+  },
+  {
+   "taxid": 1338369,
+   "name": "Dipnotetrapodomorpha",
+   "rank": "clade"
+  },
+  {
+   "taxid": 32523,
+   "name": "Tetrapoda",
+   "rank": "clade"
+  },
+  {
+   "taxid": 32524,
+   "name": "Amniota",
+   "rank": "clade"
+  },
+  {
+   "taxid": 40674,
+   "name": "Mammalia",
+   "rank": "class"
+  },
+  {
+   "taxid": 32525,
+   "name": "Theria",
+   "rank": "clade"
+  },
+  {
+   "taxid": 9347,
+   "name": "Eutheria",
+   "rank": "clade"
+  },
+  {
+   "taxid": 1437010,
+   "name": "Boreoeutheria",
+   "rank": "clade"
+  },
+  {
+   "taxid": 314146,
+   "name": "Euarchontoglires",
+   "rank": "superorder"
+  },
+  {
+   "taxid": 9443,
+   "name": "Primates",
+   "rank": "order"
+  },
+  {
+   "taxid": 376913,
+   "name": "Haplorrhini",
+   "rank": "suborder"
+  },
+  {
+   "taxid": 314293,
+   "name": "Simiiformes",
+   "rank": "infraorder"
+  },
+  {
+   "taxid": 9526,
+   "name": "Catarrhini",
+   "rank": "parvorder"
+  },
+  {
+   "taxid": 314295,
+   "name": "Hominoidea",
+   "rank": "superfamily"
+  },
+  {
+   "taxid": 9604,
+   "name": "Hominidae",
+   "rank": "family"
+  },
+  {
+   "taxid": 207598,
+   "name": "Homininae",
+   "rank": "subfamily"
+  },
+  {
+   "taxid": 9605,
+   "name": "Homo",
+   "rank": "genus"
+  },
+  {
+   "taxid": 9606,
+   "name": "Homo sapiens",
+   "rank": "species"
+  }
+ ],
+ "organisms": [
+  "Homo sapiens",
+  "Mus musculus"
+ ],
+ "methods": [
+  "ChIP-Seq signal fold change over input",
+  "Welch two-sample t-test per element"
+ ],
+ "key_numbers": [
+  "410 satellite elements showed nominal H3K9me3 differences (unadjusted p below 0.05) between cancer and normal human cell lines, though none survived Bonferroni correction.",
+  "At those elements, mean log2 fold change over input reached 0.89 in normal cells against 0.31 in cancer cells, roughly threefold higher."
+ ],
+ "data_inputs": [],
+ "references": [
+  {
+   "id": "doi:10.1038/nature10371",
+   "title": "BRCA1 tumour suppression occurs via heterochromatin-mediated silencing."
+  },
+  {
+   "id": "doi:10.1016/j.celrep.2017.02.072",
+   "title": "Demethylated HSATII DNA and HSATII RNA Foci Sequester PRC1 and MeCP2 into Cancer-Specific Nuclear Bodies."
+  },
+  {
+   "id": "doi:10.4161/cc.7.22.7062",
+   "title": "KDM2A represses transcription of centromeric satellite repeats and maintains the heterochromatic state."
+  },
+  {
+   "id": "doi:10.4161/epi.21107",
+   "title": "Cancer-linked satellite 2 DNA hypomethylation does not regulate Sat2 non-coding RNA expression and is initiated by heat shock pathway activation."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0165873",
+   "title": "Transcriptional Activation of Pericentromeric Satellite Repeats and Disruption of Centromeric Clustering upon Proteasome Inhibition."
+  },
+  {
+   "id": "doi:10.1186/s13072-021-00400-z",
+   "title": "Losing DNA methylation at repetitive elements and breaking bad."
+  },
+  {
+   "id": "doi:10.1038/s41580-022-00483-w",
+   "title": "Establishment of H3K9-methylated heterochromatin and its functions in tissue differentiation and maintenance."
+  },
+  {
+   "id": "doi:10.1080/17501911.2026.2751852",
+   "title": "CTCF contributes with α-satellite and satellite 2 expression in cancer cells: implications for centromeric chromatin organisation."
+  },
+  {
+   "id": "doi:10.1186/s13059-025-03681-9",
+   "title": "HELLS is required for maintaining proper DNA modification at human satellite repeats."
+  },
+  {
+   "id": "doi:10.1016/j.bpj.2021.01.002",
+   "title": "Differentiating cancer cells reveal early large-scale genome regulation by pericentric domains."
+  },
+  {
+   "id": "doi:10.1038/s41467-022-31198-3",
+   "title": "Satellite repeat transcripts modulate heterochromatin condensates and safeguard chromosome stability in mouse embryonic stem cells."
+  },
+  {
+   "id": "doi:10.1097/01.ju.0000141577.98902.49",
+   "title": "DNA hypomethylation on pericentromeric satellite regions significantly correlates with loss of heterozygosity on chromosome 9 in urothelial carcinomas."
+  },
+  {
+   "id": "doi:10.1038/s41576-025-00923-1",
+   "title": "A genomic and epigenomic view of human centromeres."
+  }
+ ],
+ "nonce": "0d09c8412555642dd34b965119c86667",
+ "references_removed": 2
+}}

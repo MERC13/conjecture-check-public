@@ -1,0 +1,47 @@
+[
+ {
+  "credited": false,
+  "id": "q1",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 7,
+  "slot": "entity",
+  "work": "pmcid:PMC13269548"
+ },
+ {
+  "credited": false,
+  "id": "q2",
+  "outcome": "not_supported",
+  "quote_index": 1,
+  "rating_index": 7,
+  "slot": "phenomenon",
+  "work": "pmcid:PMC13269548"
+ },
+ {
+  "credited": false,
+  "id": "q3",
+  "outcome": "verified",
+  "quote_index": 1,
+  "rating_index": 15,
+  "slot": "taxon",
+  "work": "doi:10.1016/j.biortech.2026.135297"
+ },
+ {
+  "credited": false,
+  "id": "q4",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 15,
+  "slot": "entity",
+  "work": "doi:10.1016/j.biortech.2026.135297"
+ },
+ {
+  "credited": false,
+  "id": "q5",
+  "outcome": "verified",
+  "quote_index": 2,
+  "rating_index": 15,
+  "slot": "phenomenon",
+  "work": "doi:10.1016/j.biortech.2026.135297"
+ }
+]
